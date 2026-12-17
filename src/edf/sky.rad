@@ -1,0 +1,19 @@
+#@rfluxmtx h=u
+void glow ground
+0
+0
+4 1 1 1 0
+ground source ground_dome
+0
+0
+4 0 0 -1 180
+
+#@rfluxmtx h=r1 u=Y
+void glow sky
+0
+0
+4 1 1 1 0
+sky source sky_dome
+0
+0
+4 0 0 1 180

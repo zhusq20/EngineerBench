@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "engineering-data-factory"
+version = "0.1.0"
+description = "Generate and independently replay SWMM and Radiance retrofit briefs"
+readme = "README.md"
+requires-python = ">=3.10,<3.13"
+dependencies = [
+    "numpy==2.2.6",
+    "openpyxl==3.1.5",
+    "swmm-toolkit==0.15.5",
+    "pyradiance==1.3.1",
+    "pyarrow==19.0.1",
+    "shapely==2.1.2",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8,<9", "ruff>=0.11,<1"]
+
+[project.scripts]
+edf = "edf.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+edf = ["*.rad"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "I"]
