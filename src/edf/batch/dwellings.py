@@ -30,6 +30,7 @@ def extract(raw):
             for split in ("train", "test")
         ]
     )
+    t = t.combine_chunks()
     ids = {k: t[k].to_numpy() for k in ("id", "site_id", "building_id", "plan_id")}
     stats = {k: len(np.unique(v)) for k, v in ids.items()}
     keys = np.argsort(ids["id"], kind="stable")
