@@ -8,7 +8,7 @@ import pyarrow.parquet as pq
 import shapely as sh
 
 
-def extract(raw):
+def candidates(raw):
     t = pa.concat_tables(
         [
             pq.read_table(
@@ -155,6 +155,12 @@ def extract(raw):
                 )
             )
     counts["sites_with_room"] = len(by_site)
+    stats.update(counts)
+    return by_site, stats
+
+
+def extract(raw):
+    by_site, stats = candidates(raw)
     selected = []
     seen = set()
     for site, examples in sorted(by_site.items()):
@@ -165,5 +171,4 @@ def extract(raw):
                 selected.append(candidate)
                 seen.add(key)
                 break
-    stats.update(counts)
     return selected, stats

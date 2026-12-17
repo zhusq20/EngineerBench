@@ -27,7 +27,7 @@ edf = "edf.cli:main"
 where = ["src"]
 
 [tool.setuptools.package-data]
-edf = ["*.rad", "batch/*.md"]
+edf = ["*.rad", "batch/*.md", "retrofit/*.md"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]

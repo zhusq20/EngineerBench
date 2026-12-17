@@ -165,7 +165,7 @@ def visibility(g, p, pts, dirs):
     return visible
 
 
-def simulate(site, plan, w):
+def simulate(site, plan, w, *, sampling=((2, 768), (3, 2048))):
     g = site["geometry"]
     scene, pts, rot = room(g, plan)
     prep = w.parent / "prep"
@@ -194,7 +194,7 @@ def simulate(site, plan, w):
     result["beam_error"] = int(np.count_nonzero(lit != (flux > 0.02)))
     (w / "visibility.bin").write_bytes(np.packbits(lit).tobytes())
     (w / "rays.bin").write_bytes(np.packbits(flux > 0.02).tobytes())
-    for tag, ab, ad in [("regular", 2, 768), ("fine", 3, 2048)]:
+    for tag, (ab, ad) in zip(("regular", "fine"), sampling, strict=True):
         data = rad(
             w,
             [

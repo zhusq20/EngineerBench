@@ -1,0 +1,45 @@
+{
+  "count": 100,
+  "catalog_sha256": "b03fe9f7654f9459a2becc4997f83163d34ea4c436b8465ac9a561477e6301c4",
+  "signature": {
+    "files": {
+      "facade.py": "fda2e085c8d997fa4bb023ce87ddc1f0597c95292822cc638fc81e8621b9a837",
+      "storm.py": "b795ece0bbb47e6a244c67aa9a391c256be1cebaa41fc445e28f1e8ef6c65d08",
+      "judge.py": "26962b102614c01ffd517ebcfebe775847282ebd390149666817174632d69dfa",
+      "release.py": "bec1d516dfefeba563e341992844bfcd6236a9edeccd7597223ae8b7fbdb46ca",
+      "light.md": "723c61fc6bdaa6431751aaa8d9f292b206a409aafc047a83891d05d6e50a2fef",
+      "water.md": "f9823b2e6508d9dff7e6ec81291dc15faa4343cb8dfe8e0b44f6c3049dc9ee49",
+      "../batch/solar.py": "1464f3d912468a2ff80a1a93a532668e0ba85a425f15c29b1d3a5a7850c7f8ea",
+      "../batch/drainage.py": "56048e4b5cfed191adfa28588c6940acdc2e86b2003dbfb5590d89115c38c2c4",
+      "../batch/sources.py": "e4bb8cfef87d7a458953946bcc87f7bce38bc729e8d1c6396639062d63c4867b",
+      "../light.py": "83ee05e695be77b058bbb8cba3611630137f53fca7ef705c3645c345d6dcae99",
+      "../sky.rad": "2c326b15304b7797ce565931971e78fb01c1204087088ebcbc420599b3a954cd",
+      "../core.py": "1bac7459e0a098c9a66aec84cdd6fe8e5c16dba4b01f23ca88475a61a28590fb"
+    },
+    "versions": {
+      "numpy": "2.2.6",
+      "pyradiance": "1.3.1",
+      "swmm-toolkit": "0.15.5",
+      "shapely": "2.1.2",
+      "pyarrow": "19.0.1"
+    }
+  },
+  "sources": {
+    "train.parquet": {
+      "url": "https://huggingface.co/datasets/philippds/modified-swiss-dwellings-enriched/resolve/fcf10091b7f8133a984cd5eb7778d48579f87673/geometries/train-00000-of-00001.parquet",
+      "sha256": "39e7ef663a8f03642a35dda02210af02cd9673e0e10c663a13aca92f9f150d53"
+    },
+    "test.parquet": {
+      "url": "https://huggingface.co/datasets/philippds/modified-swiss-dwellings-enriched/resolve/fcf10091b7f8133a984cd5eb7778d48579f87673/geometries/test-00000-of-00001.parquet",
+      "sha256": "307fb472cf92fe01d15d58141e967117ef6a8a41bf5ec8181614298719a1a67b"
+    },
+    "zh.zip": {
+      "url": "https://climate.onebuilding.org/WMO_Region_6_Europe/CHE_Switzerland/ZH_Zurich/CHE_ZH_Zurich.Affoltern.066640_TMYx.2009-2023.zip",
+      "sha256": "bea51f1ef7d45d669c4294bf233f88ababa6fff37c6334aff62a5f0197b8f267"
+    },
+    "canada.zip": {
+      "url": "https://codeload.github.com/Zhonghao1995/SWMMCanada/zip/70658dada223cab139dbfe33f8ef9c4285a38057",
+      "sha256": "d0bdd585de9b6c600dc9ed53c7cdb4740029212b686986f54d1ce4f19a8107a9"
+    }
+  }
+}

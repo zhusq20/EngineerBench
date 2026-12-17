@@ -1,0 +1,2019 @@
+{
+  "all": {
+    "direct": {
+      "rounds": [
+        {
+          "n": 100,
+          "legal": 20,
+          "status": {
+            "FAIL": 20,
+            "BUDGET": 78,
+            "ERROR": 2
+          },
+          "no_work": 0,
+          "active_legal": 20,
+          "repeated": 0,
+          "passed": 0,
+          "scored_gaps": 20,
+          "mean_gap": 39.2875883,
+          "median_gap": 18.688905,
+          "truncated": 0
+        }
+      ],
+      "ever": 0,
+      "lost": 0,
+      "trials": 100,
+      "prompts": 215275,
+      "generated": 9348,
+      "legal_calls": 20,
+      "fresh_calls": 20,
+      "changed": 0,
+      "legal_before_last": 0,
+      "distinct_valid_counts": {
+        "1": 20,
+        "0": 80
+      },
+      "after_failure": {
+        "n": 0,
+        "same": 0,
+        "invalid": 0,
+        "other_valid": 0,
+        "improved": 0,
+        "tied": 0,
+        "worse": 0
+      },
+      "progress": null
+    },
+    "code": {
+      "rounds": [
+        {
+          "n": 100,
+          "legal": 65,
+          "status": {
+            "FAIL": 65,
+            "BUDGET": 20,
+            "ERROR": 15
+          },
+          "no_work": 45,
+          "active_legal": 20,
+          "repeated": 0,
+          "passed": 0,
+          "scored_gaps": 65,
+          "mean_gap": 49.044494538461535,
+          "median_gap": 24.62873,
+          "truncated": 0
+        },
+        {
+          "n": 100,
+          "legal": 77,
+          "status": {
+            "FAIL": 77,
+            "BUDGET": 15,
+            "ERROR": 8
+          },
+          "no_work": 36,
+          "active_legal": 41,
+          "repeated": 41,
+          "passed": 0,
+          "scored_gaps": 77,
+          "mean_gap": 45.15604123376623,
+          "median_gap": 23.585586,
+          "truncated": 0
+        },
+        {
+          "n": 100,
+          "legal": 85,
+          "status": {
+            "FAIL": 85,
+            "BUDGET": 11,
+            "ERROR": 4
+          },
+          "no_work": 40,
+          "active_legal": 45,
+          "repeated": 71,
+          "passed": 0,
+          "scored_gaps": 85,
+          "mean_gap": 43.14054816470588,
+          "median_gap": 23.175966,
+          "truncated": 0
+        },
+        {
+          "n": 100,
+          "legal": 85,
+          "status": {
+            "FAIL": 85,
+            "BUDGET": 10,
+            "ERROR": 5
+          },
+          "no_work": 40,
+          "active_legal": 45,
+          "repeated": 81,
+          "passed": 0,
+          "scored_gaps": 85,
+          "mean_gap": 44.144426411764705,
+          "median_gap": 23.175966,
+          "truncated": 0
+        },
+        {
+          "n": 100,
+          "legal": 88,
+          "status": {
+            "FAIL": 88,
+            "BUDGET": 10,
+            "ERROR": 2
+          },
+          "no_work": 39,
+          "active_legal": 49,
+          "repeated": 81,
+          "passed": 0,
+          "scored_gaps": 88,
+          "mean_gap": 42.92950159090909,
+          "median_gap": 22.761607499999997,
+          "truncated": 0
+        }
+      ],
+      "ever": 0,
+      "lost": 0,
+      "trials": 500,
+      "prompts": 1509113,
+      "generated": 263992,
+      "legal_calls": 400,
+      "fresh_calls": 126,
+      "changed": 59,
+      "legal_before_last": 89,
+      "distinct_valid_counts": {
+        "1": 62,
+        "0": 8,
+        "2": 26,
+        "3": 4
+      },
+      "after_failure": {
+        "n": 312,
+        "same": 271,
+        "invalid": 8,
+        "other_valid": 33,
+        "improved": 22,
+        "tied": 276,
+        "worse": 6
+      },
+      "progress": {
+        "scored_drafts": 65,
+        "ever_beats_draft": 22,
+        "final_beats_draft": 20,
+        "final_matches_best_improvement": 19,
+        "improved_then_invalid": 1,
+        "improved_then_lost": 1,
+        "final_same_as_legal_draft": 37
+      }
+    },
+    "sim": {
+      "rounds": [
+        {
+          "n": 100,
+          "legal": 65,
+          "status": {
+            "FAIL": 65,
+            "BUDGET": 20,
+            "ERROR": 15
+          },
+          "no_work": 45,
+          "active_legal": 20,
+          "repeated": 0,
+          "passed": 0,
+          "scored_gaps": 65,
+          "mean_gap": 49.044494538461535,
+          "median_gap": 24.62873,
+          "truncated": 0
+        },
+        {
+          "n": 100,
+          "legal": 74,
+          "status": {
+            "FAIL": 74,
+            "BUDGET": 22,
+            "ERROR": 4
+          },
+          "no_work": 44,
+          "active_legal": 30,
+          "repeated": 45,
+          "passed": 0,
+          "scored_gaps": 74,
+          "mean_gap": 43.85357891891892,
+          "median_gap": 22.889711499999997,
+          "truncated": 0
+        },
+        {
+          "n": 100,
+          "legal": 79,
+          "status": {
+            "FAIL": 79,
+            "BUDGET": 14,
+            "ERROR": 7
+          },
+          "no_work": 42,
+          "active_legal": 37,
+          "repeated": 65,
+          "passed": 0,
+          "scored_gaps": 79,
+          "mean_gap": 40.942806784810124,
+          "median_gap": 22.511333,
+          "truncated": 0
+        },
+        {
+          "n": 100,
+          "legal": 85,
+          "status": {
+            "FAIL": 85,
+            "BUDGET": 9,
+            "ERROR": 6
+          },
+          "no_work": 40,
+          "active_legal": 45,
+          "repeated": 69,
+          "passed": 0,
+          "scored_gaps": 85,
+          "mean_gap": 40.35791618823529,
+          "median_gap": 21.328546,
+          "truncated": 0
+        },
+        {
+          "n": 100,
+          "legal": 86,
+          "status": {
+            "FAIL": 86,
+            "BUDGET": 7,
+            "ERROR": 7
+          },
+          "no_work": 39,
+          "active_legal": 47,
+          "repeated": 80,
+          "passed": 0,
+          "scored_gaps": 86,
+          "mean_gap": 39.23649919767442,
+          "median_gap": 21.412212,
+          "truncated": 0
+        }
+      ],
+      "ever": 0,
+      "lost": 0,
+      "trials": 500,
+      "prompts": 1643955,
+      "generated": 269420,
+      "legal_calls": 389,
+      "fresh_calls": 130,
+      "changed": 56,
+      "legal_before_last": 92,
+      "distinct_valid_counts": {
+        "1": 65,
+        "0": 8,
+        "2": 18,
+        "3": 7,
+        "4": 2
+      },
+      "after_failure": {
+        "n": 303,
+        "same": 253,
+        "invalid": 12,
+        "other_valid": 38,
+        "improved": 23,
+        "tied": 257,
+        "worse": 11
+      },
+      "progress": {
+        "scored_drafts": 65,
+        "ever_beats_draft": 18,
+        "final_beats_draft": 15,
+        "final_matches_best_improvement": 13,
+        "improved_then_invalid": 1,
+        "improved_then_lost": 2,
+        "final_same_as_legal_draft": 39
+      }
+    },
+    "sim_vs_code": {
+      "both_pass": 0,
+      "first_only": 0,
+      "second_only": 0,
+      "neither": 100,
+      "mcnemar_p": null,
+      "first_legal_only": 10,
+      "second_legal_only": 12,
+      "identical_legal": 35,
+      "common_gap_n": 76,
+      "improved": 19,
+      "tied": 40,
+      "worse": 17,
+      "sign_p": 0.8679394004284404,
+      "mean_first": 41.63987911842105,
+      "mean_second": 42.97359372368421,
+      "median_change": 0.0
+    },
+    "sim_vs_draft": {
+      "both_pass": 0,
+      "first_only": 0,
+      "second_only": 0,
+      "neither": 100,
+      "mcnemar_p": null,
+      "first_legal_only": 26,
+      "second_legal_only": 5,
+      "identical_legal": 39,
+      "common_gap_n": 60,
+      "improved": 15,
+      "tied": 42,
+      "worse": 3,
+      "sign_p": 0.007537841796875,
+      "mean_first": 45.8158421,
+      "mean_second": 50.3936047,
+      "median_change": 0.0
+    },
+    "code_vs_draft": {
+      "both_pass": 0,
+      "first_only": 0,
+      "second_only": 0,
+      "neither": 100,
+      "mcnemar_p": null,
+      "first_legal_only": 27,
+      "second_legal_only": 4,
+      "identical_legal": 37,
+      "common_gap_n": 61,
+      "improved": 20,
+      "tied": 38,
+      "worse": 3,
+      "sign_p": 0.00048828125,
+      "mean_first": 45.90279859016393,
+      "mean_second": 50.72288608196721,
+      "median_change": 0.0
+    },
+    "draft_vs_direct": {
+      "both_pass": 0,
+      "first_only": 0,
+      "second_only": 0,
+      "neither": 100,
+      "mcnemar_p": null,
+      "first_legal_only": 51,
+      "second_legal_only": 6,
+      "identical_legal": 0,
+      "common_gap_n": 14,
+      "improved": 1,
+      "tied": 0,
+      "worse": 13,
+      "sign_p": 0.0018310546875,
+      "mean_first": 114.43983635714285,
+      "mean_second": 49.55373257142857,
+      "median_change": 16.723647
+    },
+    "code_vs_direct": {
+      "both_pass": 0,
+      "first_only": 0,
+      "second_only": 0,
+      "neither": 100,
+      "mcnemar_p": null,
+      "first_legal_only": 69,
+      "second_legal_only": 1,
+      "identical_legal": 0,
+      "common_gap_n": 19,
+      "improved": 5,
+      "tied": 0,
+      "worse": 14,
+      "sign_p": 0.063568115234375,
+      "mean_first": 91.5127732631579,
+      "mean_second": 40.18830805263158,
+      "median_change": 14.845274
+    },
+    "sim_vs_direct": {
+      "both_pass": 0,
+      "first_only": 0,
+      "second_only": 0,
+      "neither": 100,
+      "mcnemar_p": null,
+      "first_legal_only": 70,
+      "second_legal_only": 4,
+      "identical_legal": 0,
+      "common_gap_n": 16,
+      "improved": 4,
+      "tied": 0,
+      "worse": 12,
+      "sign_p": 0.076812744140625,
+      "mean_first": 91.02787574999999,
+      "mean_second": 44.4321769375,
+      "median_change": 12.731005000000001
+    },
+    "common_draft_and_finals": {
+      "n": 56,
+      "sim_vs_code": {
+        "both_pass": 0,
+        "first_only": 0,
+        "second_only": 0,
+        "neither": 56,
+        "mcnemar_p": null,
+        "first_legal_only": 0,
+        "second_legal_only": 0,
+        "identical_legal": 27,
+        "common_gap_n": 56,
+        "improved": 12,
+        "tied": 31,
+        "worse": 13,
+        "sign_p": 1,
+        "mean_first": 47.52442264285714,
+        "mean_second": 47.52236425,
+        "median_change": 0.0
+      },
+      "sim_vs_draft": {
+        "both_pass": 0,
+        "first_only": 0,
+        "second_only": 0,
+        "neither": 56,
+        "mcnemar_p": null,
+        "first_legal_only": 0,
+        "second_legal_only": 0,
+        "identical_legal": 37,
+        "common_gap_n": 56,
+        "improved": 14,
+        "tied": 39,
+        "worse": 3,
+        "sign_p": 0.012725830078125,
+        "mean_first": 47.52442264285714,
+        "mean_second": 52.31821764285714,
+        "median_change": 0.0
+      },
+      "code_vs_draft": {
+        "both_pass": 0,
+        "first_only": 0,
+        "second_only": 0,
+        "neither": 56,
+        "mcnemar_p": null,
+        "first_legal_only": 0,
+        "second_legal_only": 0,
+        "identical_legal": 34,
+        "common_gap_n": 56,
+        "improved": 18,
+        "tied": 35,
+        "worse": 3,
+        "sign_p": 0.0014896392822265625,
+        "mean_first": 47.52236425,
+        "mean_second": 52.31821764285714,
+        "median_change": 0.0
+      }
+    },
+    "active_draft_and_finals": {
+      "n": 15,
+      "sim_vs_code": {
+        "both_pass": 0,
+        "first_only": 0,
+        "second_only": 0,
+        "neither": 15,
+        "mcnemar_p": null,
+        "first_legal_only": 0,
+        "second_legal_only": 0,
+        "identical_legal": 7,
+        "common_gap_n": 15,
+        "improved": 5,
+        "tied": 8,
+        "worse": 2,
+        "sign_p": 0.453125,
+        "mean_first": 90.22206793333334,
+        "mean_second": 93.02551613333333,
+        "median_change": 0.0
+      },
+      "sim_vs_draft": {
+        "both_pass": 0,
+        "first_only": 0,
+        "second_only": 0,
+        "neither": 15,
+        "mcnemar_p": null,
+        "first_legal_only": 0,
+        "second_legal_only": 0,
+        "identical_legal": 9,
+        "common_gap_n": 15,
+        "improved": 5,
+        "tied": 9,
+        "worse": 1,
+        "sign_p": 0.21875,
+        "mean_first": 90.22206793333334,
+        "mean_second": 98.39859573333334,
+        "median_change": 0.0
+      },
+      "code_vs_draft": {
+        "both_pass": 0,
+        "first_only": 0,
+        "second_only": 0,
+        "neither": 15,
+        "mcnemar_p": null,
+        "first_legal_only": 0,
+        "second_legal_only": 0,
+        "identical_legal": 11,
+        "common_gap_n": 15,
+        "improved": 3,
+        "tied": 11,
+        "worse": 1,
+        "sign_p": 0.625,
+        "mean_first": 93.02551613333333,
+        "mean_second": 98.39859573333334,
+        "median_change": 0.0
+      }
+    },
+    "all_rounds_legal": {
+      "code": [
+        {
+          "n": 50,
+          "legal": 50,
+          "status": {
+            "FAIL": 50
+          },
+          "no_work": 34,
+          "active_legal": 16,
+          "repeated": 0,
+          "passed": 0,
+          "scored_gaps": 50,
+          "mean_gap": 53.5673369,
+          "median_gap": 24.226527,
+          "truncated": 0
+        },
+        {
+          "n": 50,
+          "legal": 50,
+          "status": {
+            "FAIL": 50
+          },
+          "no_work": 24,
+          "active_legal": 26,
+          "repeated": 34,
+          "passed": 0,
+          "scored_gaps": 50,
+          "mean_gap": 48.8986353,
+          "median_gap": 23.023794,
+          "truncated": 0
+        },
+        {
+          "n": 50,
+          "legal": 50,
+          "status": {
+            "FAIL": 50
+          },
+          "no_work": 25,
+          "active_legal": 25,
+          "repeated": 47,
+          "passed": 0,
+          "scored_gaps": 50,
+          "mean_gap": 49.1576306,
+          "median_gap": 23.023794,
+          "truncated": 0
+        },
+        {
+          "n": 50,
+          "legal": 50,
+          "status": {
+            "FAIL": 50
+          },
+          "no_work": 25,
+          "active_legal": 25,
+          "repeated": 48,
+          "passed": 0,
+          "scored_gaps": 50,
+          "mean_gap": 49.27538844,
+          "median_gap": 23.023794,
+          "truncated": 0
+        },
+        {
+          "n": 50,
+          "legal": 50,
+          "status": {
+            "FAIL": 50
+          },
+          "no_work": 23,
+          "active_legal": 27,
+          "repeated": 47,
+          "passed": 0,
+          "scored_gaps": 50,
+          "mean_gap": 48.8424495,
+          "median_gap": 22.691477499999998,
+          "truncated": 0
+        }
+      ],
+      "sim": [
+        {
+          "n": 50,
+          "legal": 50,
+          "status": {
+            "FAIL": 50
+          },
+          "no_work": 34,
+          "active_legal": 16,
+          "repeated": 0,
+          "passed": 0,
+          "scored_gaps": 50,
+          "mean_gap": 53.5673369,
+          "median_gap": 24.226527,
+          "truncated": 0
+        },
+        {
+          "n": 50,
+          "legal": 50,
+          "status": {
+            "FAIL": 50
+          },
+          "no_work": 31,
+          "active_legal": 19,
+          "repeated": 38,
+          "passed": 0,
+          "scored_gaps": 50,
+          "mean_gap": 50.03403496,
+          "median_gap": 23.041883499999997,
+          "truncated": 0
+        },
+        {
+          "n": 50,
+          "legal": 50,
+          "status": {
+            "FAIL": 50
+          },
+          "no_work": 30,
+          "active_legal": 20,
+          "repeated": 46,
+          "passed": 0,
+          "scored_gaps": 50,
+          "mean_gap": 48.796411400000004,
+          "median_gap": 22.889711499999997,
+          "truncated": 0
+        },
+        {
+          "n": 50,
+          "legal": 50,
+          "status": {
+            "FAIL": 50
+          },
+          "no_work": 26,
+          "active_legal": 24,
+          "repeated": 45,
+          "passed": 0,
+          "scored_gaps": 50,
+          "mean_gap": 48.41462088,
+          "median_gap": 22.691477499999998,
+          "truncated": 0
+        },
+        {
+          "n": 50,
+          "legal": 50,
+          "status": {
+            "FAIL": 50
+          },
+          "no_work": 25,
+          "active_legal": 25,
+          "repeated": 47,
+          "passed": 0,
+          "scored_gaps": 50,
+          "mean_gap": 49.1914656,
+          "median_gap": 22.691477499999998,
+          "truncated": 0
+        }
+      ]
+    }
+  },
+  "water": {
+    "direct": {
+      "rounds": [
+        {
+          "n": 19,
+          "legal": 9,
+          "status": {
+            "FAIL": 9,
+            "BUDGET": 10
+          },
+          "no_work": 0,
+          "active_legal": 9,
+          "repeated": 0,
+          "passed": 0,
+          "scored_gaps": 9,
+          "mean_gap": 71.93770611111111,
+          "median_gap": 29.721519,
+          "truncated": 0
+        }
+      ],
+      "ever": 0,
+      "lost": 0,
+      "trials": 19,
+      "prompts": 28811,
+      "generated": 1970,
+      "legal_calls": 9,
+      "fresh_calls": 9,
+      "changed": 0,
+      "legal_before_last": 0,
+      "distinct_valid_counts": {
+        "1": 9,
+        "0": 10
+      },
+      "after_failure": {
+        "n": 0,
+        "same": 0,
+        "invalid": 0,
+        "other_valid": 0,
+        "improved": 0,
+        "tied": 0,
+        "worse": 0
+      },
+      "progress": null
+    },
+    "code": {
+      "rounds": [
+        {
+          "n": 19,
+          "legal": 12,
+          "status": {
+            "FAIL": 12,
+            "BUDGET": 2,
+            "ERROR": 5
+          },
+          "no_work": 1,
+          "active_legal": 11,
+          "repeated": 0,
+          "passed": 0,
+          "scored_gaps": 12,
+          "mean_gap": 143.46161575,
+          "median_gap": 109.255932,
+          "truncated": 0
+        },
+        {
+          "n": 19,
+          "legal": 15,
+          "status": {
+            "FAIL": 15,
+            "BUDGET": 2,
+            "ERROR": 2
+          },
+          "no_work": 2,
+          "active_legal": 13,
+          "repeated": 11,
+          "passed": 0,
+          "scored_gaps": 15,
+          "mean_gap": 137.82604606666666,
+          "median_gap": 116.704762,
+          "truncated": 0
+        },
+        {
+          "n": 19,
+          "legal": 15,
+          "status": {
+            "FAIL": 15,
+            "BUDGET": 2,
+            "ERROR": 2
+          },
+          "no_work": 2,
+          "active_legal": 13,
+          "repeated": 15,
+          "passed": 0,
+          "scored_gaps": 15,
+          "mean_gap": 137.82604606666666,
+          "median_gap": 116.704762,
+          "truncated": 0
+        },
+        {
+          "n": 19,
+          "legal": 16,
+          "status": {
+            "FAIL": 16,
+            "BUDGET": 1,
+            "ERROR": 2
+          },
+          "no_work": 3,
+          "active_legal": 13,
+          "repeated": 15,
+          "passed": 0,
+          "scored_gaps": 16,
+          "mean_gap": 135.8318045625,
+          "median_gap": 111.31147200000001,
+          "truncated": 0
+        },
+        {
+          "n": 19,
+          "legal": 17,
+          "status": {
+            "FAIL": 17,
+            "BUDGET": 2
+          },
+          "no_work": 3,
+          "active_legal": 14,
+          "repeated": 16,
+          "passed": 0,
+          "scored_gaps": 17,
+          "mean_gap": 128.97499576470588,
+          "median_gap": 105.918182,
+          "truncated": 0
+        }
+      ],
+      "ever": 0,
+      "lost": 0,
+      "trials": 95,
+      "prompts": 217594,
+      "generated": 37287,
+      "legal_calls": 75,
+      "fresh_calls": 18,
+      "changed": 7,
+      "legal_before_last": 16,
+      "distinct_valid_counts": {
+        "1": 16,
+        "0": 2,
+        "2": 1
+      },
+      "after_failure": {
+        "n": 58,
+        "same": 57,
+        "invalid": 0,
+        "other_valid": 1,
+        "improved": 1,
+        "tied": 57,
+        "worse": 0
+      },
+      "progress": {
+        "scored_drafts": 12,
+        "ever_beats_draft": 1,
+        "final_beats_draft": 1,
+        "final_matches_best_improvement": 1,
+        "improved_then_invalid": 0,
+        "improved_then_lost": 0,
+        "final_same_as_legal_draft": 11
+      }
+    },
+    "sim": {
+      "rounds": [
+        {
+          "n": 19,
+          "legal": 12,
+          "status": {
+            "FAIL": 12,
+            "BUDGET": 2,
+            "ERROR": 5
+          },
+          "no_work": 1,
+          "active_legal": 11,
+          "repeated": 0,
+          "passed": 0,
+          "scored_gaps": 12,
+          "mean_gap": 143.46161575,
+          "median_gap": 109.255932,
+          "truncated": 0
+        },
+        {
+          "n": 19,
+          "legal": 15,
+          "status": {
+            "FAIL": 15,
+            "BUDGET": 3,
+            "ERROR": 1
+          },
+          "no_work": 2,
+          "active_legal": 13,
+          "repeated": 7,
+          "passed": 0,
+          "scored_gaps": 15,
+          "mean_gap": 119.15729173333334,
+          "median_gap": 103.805195,
+          "truncated": 0
+        },
+        {
+          "n": 19,
+          "legal": 15,
+          "status": {
+            "FAIL": 15,
+            "BUDGET": 3,
+            "ERROR": 1
+          },
+          "no_work": 2,
+          "active_legal": 13,
+          "repeated": 12,
+          "passed": 0,
+          "scored_gaps": 15,
+          "mean_gap": 116.3006546,
+          "median_gap": 95.454545,
+          "truncated": 0
+        },
+        {
+          "n": 19,
+          "legal": 15,
+          "status": {
+            "FAIL": 15,
+            "BUDGET": 3,
+            "ERROR": 1
+          },
+          "no_work": 2,
+          "active_legal": 13,
+          "repeated": 12,
+          "passed": 0,
+          "scored_gaps": 15,
+          "mean_gap": 122.11785326666667,
+          "median_gap": 103.931507,
+          "truncated": 0
+        },
+        {
+          "n": 19,
+          "legal": 15,
+          "status": {
+            "FAIL": 15,
+            "BUDGET": 2,
+            "ERROR": 2
+          },
+          "no_work": 1,
+          "active_legal": 14,
+          "repeated": 14,
+          "passed": 0,
+          "scored_gaps": 15,
+          "mean_gap": 116.55873153333333,
+          "median_gap": 103.805195,
+          "truncated": 0
+        }
+      ],
+      "ever": 0,
+      "lost": 0,
+      "trials": 95,
+      "prompts": 228181,
+      "generated": 40670,
+      "legal_calls": 72,
+      "fresh_calls": 27,
+      "changed": 11,
+      "legal_before_last": 16,
+      "distinct_valid_counts": {
+        "1": 8,
+        "0": 3,
+        "2": 5,
+        "3": 3
+      },
+      "after_failure": {
+        "n": 57,
+        "same": 42,
+        "invalid": 2,
+        "other_valid": 13,
+        "improved": 8,
+        "tied": 42,
+        "worse": 5
+      },
+      "progress": {
+        "scored_drafts": 12,
+        "ever_beats_draft": 6,
+        "final_beats_draft": 4,
+        "final_matches_best_improvement": 3,
+        "improved_then_invalid": 0,
+        "improved_then_lost": 2,
+        "final_same_as_legal_draft": 6
+      }
+    },
+    "sim_vs_code": {
+      "both_pass": 0,
+      "first_only": 0,
+      "second_only": 0,
+      "neither": 19,
+      "mcnemar_p": null,
+      "first_legal_only": 1,
+      "second_legal_only": 3,
+      "identical_legal": 8,
+      "common_gap_n": 14,
+      "improved": 5,
+      "tied": 8,
+      "worse": 1,
+      "sign_p": 0.21875,
+      "mean_first": 123.69161142857143,
+      "mean_second": 134.71995814285714,
+      "median_change": 0.0
+    },
+    "sim_vs_draft": {
+      "both_pass": 0,
+      "first_only": 0,
+      "second_only": 0,
+      "neither": 19,
+      "mcnemar_p": null,
+      "first_legal_only": 4,
+      "second_legal_only": 1,
+      "identical_legal": 6,
+      "common_gap_n": 11,
+      "improved": 4,
+      "tied": 6,
+      "worse": 1,
+      "sign_p": 0.375,
+      "mean_first": 142.0173210909091,
+      "mean_second": 153.14251736363636,
+      "median_change": 0.0
+    },
+    "code_vs_draft": {
+      "both_pass": 0,
+      "first_only": 0,
+      "second_only": 0,
+      "neither": 19,
+      "mcnemar_p": null,
+      "first_legal_only": 5,
+      "second_legal_only": 0,
+      "identical_legal": 11,
+      "common_gap_n": 12,
+      "improved": 1,
+      "tied": 11,
+      "worse": 0,
+      "sign_p": 1,
+      "mean_first": 137.18110983333332,
+      "mean_second": 143.46161575,
+      "median_change": 0.0
+    },
+    "draft_vs_direct": {
+      "both_pass": 0,
+      "first_only": 0,
+      "second_only": 0,
+      "neither": 19,
+      "mcnemar_p": null,
+      "first_legal_only": 4,
+      "second_legal_only": 1,
+      "identical_legal": 0,
+      "common_gap_n": 8,
+      "improved": 1,
+      "tied": 0,
+      "worse": 7,
+      "sign_p": 0.0703125,
+      "mean_first": 182.226534125,
+      "mean_second": 78.5402135,
+      "median_change": 36.5103965
+    },
+    "code_vs_direct": {
+      "both_pass": 0,
+      "first_only": 0,
+      "second_only": 0,
+      "neither": 19,
+      "mcnemar_p": null,
+      "first_legal_only": 8,
+      "second_legal_only": 0,
+      "identical_legal": 0,
+      "common_gap_n": 9,
+      "improved": 2,
+      "tied": 0,
+      "worse": 7,
+      "sign_p": 0.1796875,
+      "mean_first": 171.78353733333333,
+      "mean_second": 71.93770611111111,
+      "median_change": 53.431506999999996
+    },
+    "sim_vs_direct": {
+      "both_pass": 0,
+      "first_only": 0,
+      "second_only": 0,
+      "neither": 19,
+      "mcnemar_p": null,
+      "first_legal_only": 8,
+      "second_legal_only": 2,
+      "identical_legal": 0,
+      "common_gap_n": 7,
+      "improved": 2,
+      "tied": 0,
+      "worse": 5,
+      "sign_p": 0.453125,
+      "mean_first": 182.085432,
+      "mean_second": 86.829841,
+      "median_change": 53.431506999999996
+    },
+    "common_draft_and_finals": {
+      "n": 11,
+      "sim_vs_code": {
+        "both_pass": 0,
+        "first_only": 0,
+        "second_only": 0,
+        "neither": 11,
+        "mcnemar_p": null,
+        "first_legal_only": 0,
+        "second_legal_only": 0,
+        "identical_legal": 6,
+        "common_gap_n": 11,
+        "improved": 4,
+        "tied": 6,
+        "worse": 1,
+        "sign_p": 0.375,
+        "mean_first": 142.0173210909091,
+        "mean_second": 146.29105636363636,
+        "median_change": 0.0
+      },
+      "sim_vs_draft": {
+        "both_pass": 0,
+        "first_only": 0,
+        "second_only": 0,
+        "neither": 11,
+        "mcnemar_p": null,
+        "first_legal_only": 0,
+        "second_legal_only": 0,
+        "identical_legal": 6,
+        "common_gap_n": 11,
+        "improved": 4,
+        "tied": 6,
+        "worse": 1,
+        "sign_p": 0.375,
+        "mean_first": 142.0173210909091,
+        "mean_second": 153.14251736363636,
+        "median_change": 0.0
+      },
+      "code_vs_draft": {
+        "both_pass": 0,
+        "first_only": 0,
+        "second_only": 0,
+        "neither": 11,
+        "mcnemar_p": null,
+        "first_legal_only": 0,
+        "second_legal_only": 0,
+        "identical_legal": 10,
+        "common_gap_n": 11,
+        "improved": 1,
+        "tied": 10,
+        "worse": 0,
+        "sign_p": 1,
+        "mean_first": 146.29105636363636,
+        "mean_second": 153.14251736363636,
+        "median_change": 0.0
+      }
+    },
+    "active_draft_and_finals": {
+      "n": 10,
+      "sim_vs_code": {
+        "both_pass": 0,
+        "first_only": 0,
+        "second_only": 0,
+        "neither": 10,
+        "mcnemar_p": null,
+        "first_legal_only": 0,
+        "second_legal_only": 0,
+        "identical_legal": 5,
+        "common_gap_n": 10,
+        "improved": 4,
+        "tied": 5,
+        "worse": 1,
+        "sign_p": 0.375,
+        "mean_first": 126.11026199999999,
+        "mean_second": 130.8113708,
+        "median_change": 0.0
+      },
+      "sim_vs_draft": {
+        "both_pass": 0,
+        "first_only": 0,
+        "second_only": 0,
+        "neither": 10,
+        "mcnemar_p": null,
+        "first_legal_only": 0,
+        "second_legal_only": 0,
+        "identical_legal": 5,
+        "common_gap_n": 10,
+        "improved": 4,
+        "tied": 5,
+        "worse": 1,
+        "sign_p": 0.375,
+        "mean_first": 126.11026199999999,
+        "mean_second": 138.3479779,
+        "median_change": 0.0
+      },
+      "code_vs_draft": {
+        "both_pass": 0,
+        "first_only": 0,
+        "second_only": 0,
+        "neither": 10,
+        "mcnemar_p": null,
+        "first_legal_only": 0,
+        "second_legal_only": 0,
+        "identical_legal": 9,
+        "common_gap_n": 10,
+        "improved": 1,
+        "tied": 9,
+        "worse": 0,
+        "sign_p": 1,
+        "mean_first": 130.8113708,
+        "mean_second": 138.3479779,
+        "median_change": 0.0
+      }
+    },
+    "all_rounds_legal": {
+      "code": [
+        {
+          "n": 10,
+          "legal": 10,
+          "status": {
+            "FAIL": 10
+          },
+          "no_work": 1,
+          "active_legal": 9,
+          "repeated": 0,
+          "passed": 0,
+          "scored_gaps": 10,
+          "mean_gap": 164.624901,
+          "median_gap": 139.403815,
+          "truncated": 0
+        },
+        {
+          "n": 10,
+          "legal": 10,
+          "status": {
+            "FAIL": 10
+          },
+          "no_work": 1,
+          "active_legal": 9,
+          "repeated": 9,
+          "passed": 0,
+          "scored_gaps": 10,
+          "mean_gap": 157.0882939,
+          "median_gap": 134.07939,
+          "truncated": 0
+        },
+        {
+          "n": 10,
+          "legal": 10,
+          "status": {
+            "FAIL": 10
+          },
+          "no_work": 1,
+          "active_legal": 9,
+          "repeated": 10,
+          "passed": 0,
+          "scored_gaps": 10,
+          "mean_gap": 157.0882939,
+          "median_gap": 134.07939,
+          "truncated": 0
+        },
+        {
+          "n": 10,
+          "legal": 10,
+          "status": {
+            "FAIL": 10
+          },
+          "no_work": 1,
+          "active_legal": 9,
+          "repeated": 10,
+          "passed": 0,
+          "scored_gaps": 10,
+          "mean_gap": 157.0882939,
+          "median_gap": 134.07939,
+          "truncated": 0
+        },
+        {
+          "n": 10,
+          "legal": 10,
+          "status": {
+            "FAIL": 10
+          },
+          "no_work": 1,
+          "active_legal": 9,
+          "repeated": 10,
+          "passed": 0,
+          "scored_gaps": 10,
+          "mean_gap": 157.0882939,
+          "median_gap": 134.07939,
+          "truncated": 0
+        }
+      ],
+      "sim": [
+        {
+          "n": 10,
+          "legal": 10,
+          "status": {
+            "FAIL": 10
+          },
+          "no_work": 1,
+          "active_legal": 9,
+          "repeated": 0,
+          "passed": 0,
+          "scored_gaps": 10,
+          "mean_gap": 164.624901,
+          "median_gap": 139.403815,
+          "truncated": 0
+        },
+        {
+          "n": 10,
+          "legal": 10,
+          "status": {
+            "FAIL": 10
+          },
+          "no_work": 2,
+          "active_legal": 8,
+          "repeated": 6,
+          "passed": 0,
+          "scored_gaps": 10,
+          "mean_gap": 151.3373376,
+          "median_gap": 134.07939,
+          "truncated": 0
+        },
+        {
+          "n": 10,
+          "legal": 10,
+          "status": {
+            "FAIL": 10
+          },
+          "no_work": 2,
+          "active_legal": 8,
+          "repeated": 7,
+          "passed": 0,
+          "scored_gaps": 10,
+          "mean_gap": 147.0523819,
+          "median_gap": 133.8676225,
+          "truncated": 0
+        },
+        {
+          "n": 10,
+          "legal": 10,
+          "status": {
+            "FAIL": 10
+          },
+          "no_work": 1,
+          "active_legal": 9,
+          "repeated": 9,
+          "passed": 0,
+          "scored_gaps": 10,
+          "mean_gap": 147.4115094,
+          "median_gap": 134.07939,
+          "truncated": 0
+        },
+        {
+          "n": 10,
+          "legal": 10,
+          "status": {
+            "FAIL": 10
+          },
+          "no_work": 1,
+          "active_legal": 9,
+          "repeated": 9,
+          "passed": 0,
+          "scored_gaps": 10,
+          "mean_gap": 152.3871851,
+          "median_gap": 134.07939,
+          "truncated": 0
+        }
+      ]
+    }
+  },
+  "light": {
+    "direct": {
+      "rounds": [
+        {
+          "n": 81,
+          "legal": 11,
+          "status": {
+            "BUDGET": 68,
+            "FAIL": 11,
+            "ERROR": 2
+          },
+          "no_work": 0,
+          "active_legal": 11,
+          "repeated": 0,
+          "passed": 0,
+          "scored_gaps": 11,
+          "mean_gap": 12.573855545454546,
+          "median_gap": 12.277992,
+          "truncated": 0
+        }
+      ],
+      "ever": 0,
+      "lost": 0,
+      "trials": 81,
+      "prompts": 186464,
+      "generated": 7378,
+      "legal_calls": 11,
+      "fresh_calls": 11,
+      "changed": 0,
+      "legal_before_last": 0,
+      "distinct_valid_counts": {
+        "0": 70,
+        "1": 11
+      },
+      "after_failure": {
+        "n": 0,
+        "same": 0,
+        "invalid": 0,
+        "other_valid": 0,
+        "improved": 0,
+        "tied": 0,
+        "worse": 0
+      },
+      "progress": null
+    },
+    "code": {
+      "rounds": [
+        {
+          "n": 81,
+          "legal": 53,
+          "status": {
+            "FAIL": 53,
+            "BUDGET": 18,
+            "ERROR": 10
+          },
+          "no_work": 44,
+          "active_legal": 9,
+          "repeated": 0,
+          "passed": 0,
+          "scored_gaps": 53,
+          "mean_gap": 27.66703313207547,
+          "median_gap": 22.907801,
+          "truncated": 0
+        },
+        {
+          "n": 81,
+          "legal": 62,
+          "status": {
+            "FAIL": 62,
+            "BUDGET": 13,
+            "ERROR": 6
+          },
+          "no_work": 34,
+          "active_legal": 28,
+          "repeated": 30,
+          "passed": 0,
+          "scored_gaps": 62,
+          "mean_gap": 22.735878774193548,
+          "median_gap": 20.992218,
+          "truncated": 0
+        },
+        {
+          "n": 81,
+          "legal": 70,
+          "status": {
+            "FAIL": 70,
+            "BUDGET": 9,
+            "ERROR": 2
+          },
+          "no_work": 38,
+          "active_legal": 32,
+          "repeated": 56,
+          "passed": 0,
+          "scored_gaps": 70,
+          "mean_gap": 22.850798614285715,
+          "median_gap": 21.187177,
+          "truncated": 0
+        },
+        {
+          "n": 81,
+          "legal": 69,
+          "status": {
+            "FAIL": 69,
+            "BUDGET": 9,
+            "ERROR": 3
+          },
+          "no_work": 37,
+          "active_legal": 32,
+          "repeated": 66,
+          "passed": 0,
+          "scored_gaps": 69,
+          "mean_gap": 22.883585101449274,
+          "median_gap": 21.045808,
+          "truncated": 0
+        },
+        {
+          "n": 81,
+          "legal": 71,
+          "status": {
+            "FAIL": 71,
+            "BUDGET": 8,
+            "ERROR": 2
+          },
+          "no_work": 36,
+          "active_legal": 35,
+          "repeated": 65,
+          "passed": 0,
+          "scored_gaps": 71,
+          "mean_gap": 22.32705932394366,
+          "median_gap": 20.938628,
+          "truncated": 0
+        }
+      ],
+      "ever": 0,
+      "lost": 0,
+      "trials": 405,
+      "prompts": 1291519,
+      "generated": 226705,
+      "legal_calls": 325,
+      "fresh_calls": 108,
+      "changed": 52,
+      "legal_before_last": 73,
+      "distinct_valid_counts": {
+        "2": 25,
+        "1": 46,
+        "3": 4,
+        "0": 6
+      },
+      "after_failure": {
+        "n": 254,
+        "same": 214,
+        "invalid": 8,
+        "other_valid": 32,
+        "improved": 21,
+        "tied": 219,
+        "worse": 6
+      },
+      "progress": {
+        "scored_drafts": 53,
+        "ever_beats_draft": 21,
+        "final_beats_draft": 19,
+        "final_matches_best_improvement": 18,
+        "improved_then_invalid": 1,
+        "improved_then_lost": 1,
+        "final_same_as_legal_draft": 26
+      }
+    },
+    "sim": {
+      "rounds": [
+        {
+          "n": 81,
+          "legal": 53,
+          "status": {
+            "FAIL": 53,
+            "BUDGET": 18,
+            "ERROR": 10
+          },
+          "no_work": 44,
+          "active_legal": 9,
+          "repeated": 0,
+          "passed": 0,
+          "scored_gaps": 53,
+          "mean_gap": 27.66703313207547,
+          "median_gap": 22.907801,
+          "truncated": 0
+        },
+        {
+          "n": 81,
+          "legal": 59,
+          "status": {
+            "FAIL": 59,
+            "BUDGET": 19,
+            "ERROR": 3
+          },
+          "no_work": 42,
+          "active_legal": 17,
+          "repeated": 38,
+          "passed": 0,
+          "scored_gaps": 59,
+          "mean_gap": 24.70856718644068,
+          "median_gap": 21.829268,
+          "truncated": 0
+        },
+        {
+          "n": 81,
+          "legal": 64,
+          "status": {
+            "FAIL": 64,
+            "BUDGET": 11,
+            "ERROR": 6
+          },
+          "no_work": 40,
+          "active_legal": 24,
+          "repeated": 53,
+          "passed": 0,
+          "scored_gaps": 64,
+          "mean_gap": 23.280811203125,
+          "median_gap": 21.187177,
+          "truncated": 0
+        },
+        {
+          "n": 81,
+          "legal": 70,
+          "status": {
+            "FAIL": 70,
+            "BUDGET": 6,
+            "ERROR": 5
+          },
+          "no_work": 38,
+          "active_legal": 32,
+          "repeated": 57,
+          "passed": 0,
+          "scored_gaps": 70,
+          "mean_gap": 22.837929671428572,
+          "median_gap": 20.7786875,
+          "truncated": 0
+        },
+        {
+          "n": 81,
+          "legal": 71,
+          "status": {
+            "FAIL": 71,
+            "ERROR": 5,
+            "BUDGET": 5
+          },
+          "no_work": 38,
+          "active_legal": 33,
+          "repeated": 66,
+          "passed": 0,
+          "scored_gaps": 71,
+          "mean_gap": 22.900816309859156,
+          "median_gap": 20.927835,
+          "truncated": 0
+        }
+      ],
+      "ever": 0,
+      "lost": 0,
+      "trials": 405,
+      "prompts": 1415774,
+      "generated": 228750,
+      "legal_calls": 317,
+      "fresh_calls": 103,
+      "changed": 45,
+      "legal_before_last": 76,
+      "distinct_valid_counts": {
+        "2": 13,
+        "1": 57,
+        "4": 2,
+        "3": 4,
+        "0": 5
+      },
+      "after_failure": {
+        "n": 246,
+        "same": 211,
+        "invalid": 10,
+        "other_valid": 25,
+        "improved": 15,
+        "tied": 215,
+        "worse": 6
+      },
+      "progress": {
+        "scored_drafts": 53,
+        "ever_beats_draft": 12,
+        "final_beats_draft": 11,
+        "final_matches_best_improvement": 10,
+        "improved_then_invalid": 1,
+        "improved_then_lost": 0,
+        "final_same_as_legal_draft": 33
+      }
+    },
+    "sim_vs_code": {
+      "both_pass": 0,
+      "first_only": 0,
+      "second_only": 0,
+      "neither": 81,
+      "mcnemar_p": null,
+      "first_legal_only": 9,
+      "second_legal_only": 9,
+      "identical_legal": 27,
+      "common_gap_n": 62,
+      "improved": 14,
+      "tied": 32,
+      "worse": 16,
+      "sign_p": 0.855535551905632,
+      "mean_first": 23.112068596774193,
+      "mean_second": 22.256672725806453,
+      "median_change": 0.0
+    },
+    "sim_vs_draft": {
+      "both_pass": 0,
+      "first_only": 0,
+      "second_only": 0,
+      "neither": 81,
+      "mcnemar_p": null,
+      "first_legal_only": 22,
+      "second_legal_only": 4,
+      "identical_legal": 33,
+      "common_gap_n": 49,
+      "improved": 11,
+      "tied": 36,
+      "worse": 2,
+      "sign_p": 0.0224609375,
+      "mean_first": 24.219591714285713,
+      "mean_second": 27.327522265306122,
+      "median_change": 0.0
+    },
+    "code_vs_draft": {
+      "both_pass": 0,
+      "first_only": 0,
+      "second_only": 0,
+      "neither": 81,
+      "mcnemar_p": null,
+      "first_legal_only": 22,
+      "second_legal_only": 4,
+      "identical_legal": 26,
+      "common_gap_n": 49,
+      "improved": 19,
+      "tied": 27,
+      "worse": 3,
+      "sign_p": 0.0008554458618164062,
+      "mean_first": 23.548926448979593,
+      "mean_second": 28.01136044897959,
+      "median_change": 0.0
+    },
+    "draft_vs_direct": {
+      "both_pass": 0,
+      "first_only": 0,
+      "second_only": 0,
+      "neither": 81,
+      "mcnemar_p": null,
+      "first_legal_only": 47,
+      "second_legal_only": 5,
+      "identical_legal": 0,
+      "common_gap_n": 6,
+      "improved": 0,
+      "tied": 0,
+      "worse": 6,
+      "sign_p": 0.03125,
+      "mean_first": 24.057572666666665,
+      "mean_second": 10.905091333333333,
+      "median_change": 13.0763475
+    },
+    "code_vs_direct": {
+      "both_pass": 0,
+      "first_only": 0,
+      "second_only": 0,
+      "neither": 81,
+      "mcnemar_p": null,
+      "first_legal_only": 61,
+      "second_legal_only": 1,
+      "identical_legal": 0,
+      "common_gap_n": 10,
+      "improved": 3,
+      "tied": 0,
+      "worse": 7,
+      "sign_p": 0.34375,
+      "mean_first": 19.2690856,
+      "mean_second": 11.6138498,
+      "median_change": 10.136323
+    },
+    "sim_vs_direct": {
+      "both_pass": 0,
+      "first_only": 0,
+      "second_only": 0,
+      "neither": 81,
+      "mcnemar_p": null,
+      "first_legal_only": 62,
+      "second_legal_only": 2,
+      "identical_legal": 0,
+      "common_gap_n": 9,
+      "improved": 2,
+      "tied": 0,
+      "worse": 7,
+      "sign_p": 0.1796875,
+      "mean_first": 20.205332,
+      "mean_second": 11.456216,
+      "median_change": 11.307421000000001
+    },
+    "common_draft_and_finals": {
+      "n": 45,
+      "sim_vs_code": {
+        "both_pass": 0,
+        "first_only": 0,
+        "second_only": 0,
+        "neither": 45,
+        "mcnemar_p": null,
+        "first_legal_only": 0,
+        "second_legal_only": 0,
+        "identical_legal": 21,
+        "common_gap_n": 45,
+        "improved": 8,
+        "tied": 25,
+        "worse": 12,
+        "sign_p": 0.5034446716308594,
+        "mean_first": 24.426158577777777,
+        "mean_second": 23.37890617777778,
+        "median_change": 0.0
+      },
+      "sim_vs_draft": {
+        "both_pass": 0,
+        "first_only": 0,
+        "second_only": 0,
+        "neither": 45,
+        "mcnemar_p": null,
+        "first_legal_only": 0,
+        "second_legal_only": 0,
+        "identical_legal": 31,
+        "common_gap_n": 45,
+        "improved": 10,
+        "tied": 33,
+        "worse": 2,
+        "sign_p": 0.03857421875,
+        "mean_first": 24.426158577777777,
+        "mean_second": 27.67227771111111,
+        "median_change": 0.0
+      },
+      "code_vs_draft": {
+        "both_pass": 0,
+        "first_only": 0,
+        "second_only": 0,
+        "neither": 45,
+        "mcnemar_p": null,
+        "first_legal_only": 0,
+        "second_legal_only": 0,
+        "identical_legal": 24,
+        "common_gap_n": 45,
+        "improved": 17,
+        "tied": 25,
+        "worse": 3,
+        "sign_p": 0.0025768280029296875,
+        "mean_first": 23.37890617777778,
+        "mean_second": 27.67227771111111,
+        "median_change": 0.0
+      }
+    },
+    "active_draft_and_finals": {
+      "n": 5,
+      "sim_vs_code": {
+        "both_pass": 0,
+        "first_only": 0,
+        "second_only": 0,
+        "neither": 5,
+        "mcnemar_p": null,
+        "first_legal_only": 0,
+        "second_legal_only": 0,
+        "identical_legal": 2,
+        "common_gap_n": 5,
+        "improved": 1,
+        "tied": 3,
+        "worse": 1,
+        "sign_p": 1,
+        "mean_first": 18.4456798,
+        "mean_second": 17.4538068,
+        "median_change": 0.0
+      },
+      "sim_vs_draft": {
+        "both_pass": 0,
+        "first_only": 0,
+        "second_only": 0,
+        "neither": 5,
+        "mcnemar_p": null,
+        "first_legal_only": 0,
+        "second_legal_only": 0,
+        "identical_legal": 4,
+        "common_gap_n": 5,
+        "improved": 1,
+        "tied": 4,
+        "worse": 0,
+        "sign_p": 1,
+        "mean_first": 18.4456798,
+        "mean_second": 18.499831399999998,
+        "median_change": 0.0
+      },
+      "code_vs_draft": {
+        "both_pass": 0,
+        "first_only": 0,
+        "second_only": 0,
+        "neither": 5,
+        "mcnemar_p": null,
+        "first_legal_only": 0,
+        "second_legal_only": 0,
+        "identical_legal": 2,
+        "common_gap_n": 5,
+        "improved": 2,
+        "tied": 2,
+        "worse": 1,
+        "sign_p": 1,
+        "mean_first": 17.4538068,
+        "mean_second": 18.499831399999998,
+        "median_change": 0.0
+      }
+    },
+    "all_rounds_legal": {
+      "code": [
+        {
+          "n": 40,
+          "legal": 40,
+          "status": {
+            "FAIL": 40
+          },
+          "no_work": 33,
+          "active_legal": 7,
+          "repeated": 0,
+          "passed": 0,
+          "scored_gaps": 40,
+          "mean_gap": 25.802945875,
+          "median_gap": 22.379262,
+          "truncated": 0
+        },
+        {
+          "n": 40,
+          "legal": 40,
+          "status": {
+            "FAIL": 40
+          },
+          "no_work": 23,
+          "active_legal": 17,
+          "repeated": 25,
+          "passed": 0,
+          "scored_gaps": 40,
+          "mean_gap": 21.85122065,
+          "median_gap": 20.9332315,
+          "truncated": 0
+        },
+        {
+          "n": 40,
+          "legal": 40,
+          "status": {
+            "FAIL": 40
+          },
+          "no_work": 24,
+          "active_legal": 16,
+          "repeated": 37,
+          "passed": 0,
+          "scored_gaps": 40,
+          "mean_gap": 22.174964775,
+          "median_gap": 20.9332315,
+          "truncated": 0
+        },
+        {
+          "n": 40,
+          "legal": 40,
+          "status": {
+            "FAIL": 40
+          },
+          "no_work": 24,
+          "active_legal": 16,
+          "repeated": 38,
+          "passed": 0,
+          "scored_gaps": 40,
+          "mean_gap": 22.322162075,
+          "median_gap": 20.9332315,
+          "truncated": 0
+        },
+        {
+          "n": 40,
+          "legal": 40,
+          "status": {
+            "FAIL": 40
+          },
+          "no_work": 22,
+          "active_legal": 18,
+          "repeated": 37,
+          "passed": 0,
+          "scored_gaps": 40,
+          "mean_gap": 21.7809884,
+          "median_gap": 20.916534,
+          "truncated": 0
+        }
+      ],
+      "sim": [
+        {
+          "n": 40,
+          "legal": 40,
+          "status": {
+            "FAIL": 40
+          },
+          "no_work": 33,
+          "active_legal": 7,
+          "repeated": 0,
+          "passed": 0,
+          "scored_gaps": 40,
+          "mean_gap": 25.802945875,
+          "median_gap": 22.379262,
+          "truncated": 0
+        },
+        {
+          "n": 40,
+          "legal": 40,
+          "status": {
+            "FAIL": 40
+          },
+          "no_work": 29,
+          "active_legal": 11,
+          "repeated": 32,
+          "passed": 0,
+          "scored_gaps": 40,
+          "mean_gap": 24.7082093,
+          "median_gap": 21.871534500000003,
+          "truncated": 0
+        },
+        {
+          "n": 40,
+          "legal": 40,
+          "status": {
+            "FAIL": 40
+          },
+          "no_work": 28,
+          "active_legal": 12,
+          "repeated": 39,
+          "passed": 0,
+          "scored_gaps": 40,
+          "mean_gap": 24.232418775,
+          "median_gap": 21.270843,
+          "truncated": 0
+        },
+        {
+          "n": 40,
+          "legal": 40,
+          "status": {
+            "FAIL": 40
+          },
+          "no_work": 25,
+          "active_legal": 15,
+          "repeated": 36,
+          "passed": 0,
+          "scored_gaps": 40,
+          "mean_gap": 23.66539875,
+          "median_gap": 20.992218,
+          "truncated": 0
+        },
+        {
+          "n": 40,
+          "legal": 40,
+          "status": {
+            "FAIL": 40
+          },
+          "no_work": 24,
+          "active_legal": 16,
+          "repeated": 38,
+          "passed": 0,
+          "scored_gaps": 40,
+          "mean_gap": 23.392535725,
+          "median_gap": 20.992218,
+          "truncated": 0
+        }
+      ]
+    }
+  },
+  "accounting": {
+    "decisions": 1000,
+    "model_calls": 1000,
+    "prompt_tokens": 3123268,
+    "completion_tokens": 478069,
+    "truncated": 0,
+    "status": {
+      "FAIL": 744,
+      "BUDGET": 196,
+      "ERROR": 60
+    },
+    "fresh_calls": 211,
+    "reused": 533
+  }
+}

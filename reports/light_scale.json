@@ -1,6 +1,6 @@
 {
   "domain": "light",
-  "created": "2026-12-17T01:07:40.559102+00:00",
+  "created": "2026-12-17T02:15:57.503680+00:00",
   "stats": {
     "id": 5372,
     "site_id": 1130,
@@ -56,7 +56,7 @@
   "rejected": {
     "UNVERIFIED illumination settings disagree": 59
   },
-  "elapsed_s": 121.68,
+  "elapsed_s": 160.18,
   "signature": {
     "versions": {
       "numpy": "2.2.6",
@@ -67,8 +67,8 @@
     "code": {
       "runner.py": "9af6e1bd40d832a1bccad6fba29178fb09a23454dc49f2015d7f173b481f4618",
       "sources.py": "e4bb8cfef87d7a458953946bcc87f7bce38bc729e8d1c6396639062d63c4867b",
-      "dwellings.py": "6b28455628d19c9de8c264860df686214b45dad1c67b4996509eea854c12b126",
-      "solar.py": "a998d8be5d3fc8bcad6dc93025c4e133e8d21c83f31306d28ec6196877c4908a",
+      "dwellings.py": "1e7325caadeb73867ac6fbdf67a2d4f28b0e87b2d1840e6fbfb352904180d282",
+      "solar.py": "1464f3d912468a2ff80a1a93a532668e0ba85a425f15c29b1d3a5a7850c7f8ea",
       "../sky.rad": "2c326b15304b7797ce565931971e78fb01c1204087088ebcbc420599b3a954cd",
       "../light.py": "83ee05e695be77b058bbb8cba3611630137f53fca7ef705c3645c345d6dcae99"
     },
@@ -96,8 +96,8 @@
   },
   "catalog_sha256": "fd353e5e66fe52c42cf4c2310a2b7e4f7c15306694a65d5143abba136d9495b8",
   "evidence": {
-    "evidence.zip": "433f50b6a981b2afacea57f3ec13eec0c9559834023757d91577ceda83cdf7b3",
-    "qualifications.jsonl": "9409894d3130a9c820083c1a62cdc6d3723bab278d5d2c122b235f393eac8465",
-    "controls.jsonl": "281fcb494c2b48107aa6e9e5c37280f8ab2a0cc78fe0857fa363f34afc238595"
+    "evidence.zip": "137cc0b51edef93efa4fe3de04402de236877c92dae12d7eee70e2926e76a889",
+    "qualifications.jsonl": "59da977e0b1dcc22db90c6d105a3b87b8af0764f4212a5d9833cf53c756c87da",
+    "controls.jsonl": "ef38cd438c3e08cbae61af4d0eb6ac1568e59030f66fabdd1a72312231843029"
   }
 }

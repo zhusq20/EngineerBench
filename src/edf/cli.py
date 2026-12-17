@@ -44,7 +44,10 @@ def main():
                 batch.build(root, domain, a.jobs)
             return 0
         try:
-            batch.family(a.task)
+            if a.task.startswith(("FL", "DR")):
+                from .retrofit import release as batch
+            else:
+                batch.family(a.task)
             if a.action == "export":
                 batch.export(root, a.task, a.directory)
                 return 0

@@ -1,14 +1,61 @@
 # EngineerBench
 
-给定一段城市排水管网，怎样在面积预算内布置雨水滞留设施，减少暴雨外排？给定一间房和一年的气象数据，怎样安装遮阳板，既减少直晒又保留采光？
-
 EngineerBench 将公开工程资料转换为改造任务。答题者提交 JSON 设计方案，评测程序 `edf` 检查施工约束，再用 SWMM 或 Radiance 重新模拟并判定是否达标。生成题目和验收方案都无需调用大模型或人工打分。
 
-[题面预览](docs/tasks.md) · [场地与题号索引](reports/site_catalog.csv) · [数据来源与筛选过程](reports/SCALE_zh.md) · [示例方案](examples/)
+[100 道联合改造题](#retrofit100) · [原有题面预览](docs/tasks.md) · [原有场地与题号索引](reports/site_catalog.csv) · [数据来源与筛选过程](reports/SCALE_zh.md) · [示例方案](examples/)
 
-## 当前进度
+<a id="retrofit100"></a>
+## 100 道联合改造题
 
-截至 2026 年 12 月 17 日，已生成 **1,027 个场地组、2,840 道开发题**。同一场地可以有多道关联题。尚未划分独立测试集，也未评测大模型或智能体。
+在同一张住宅图纸上，八间房共用一笔遮阳预算，怎样兼顾上午、下午的直晒和各房采光？一段排水管网面对两场雨，有限的可用地应分给哪些雨水花园和地下蓄渗设施？
+
+新题库包含 **81 道楼层采光题和 19 道道路雨洪题**，每个场地一题。[题面和原始几何索引](benchmarks/retrofit100/tasks.jsonl) 已随仓库提供。[逐题统计](reports/retrofit100.csv) 和[复算报告](reports/RETROFIT100_zh.md) 记录了合法方案数量、简单策略通过率和数值复核。独立复算的 100 份正例和 100 份合法反例全部符合预期。精确最大化总面积的策略通过 1/100，先做单项模拟再按收益贪心选择通过 22/100。
+
+[Agent 评测报告](reports/agents100/RESULTS_zh.md) · [逐题对照](reports/agents100/projects.csv) · [运行方法](experiments/agents100/README.md)
+
+Qwen3.6-35B-A3B Q8_0 在直接回答、编程计算和编程加仿真反馈三种模式中均通过 0/100。终稿中合规且实际采取改造措施的题数分别为 20、49、47。两个编程分支从同一初稿各修改四次。终稿均可仿真的 76 题中，仿真组最严重的指标偏差在 19 题更小、40 题持平、17 题更大。
+
+这些题与旧开发题共用母工程。若需要独立测试，划分时请按母工程隔离两个版本。每个楼层使用独立的单室模型，市政管段采用统一的汇水边界，施工成本和验收目标为模拟研究假设。
+
+### 直接试做
+
+按下方[快速开始](#快速开始)安装后，在仓库根目录执行。无需重建旧题库。雨洪题无需下载数据，采光题首次使用需要苏黎世气象压缩包。程序优先读取 `data/batch/raw/zh.zip`，本地缺少时下载至临时目录并核验摘要。
+
+```bash
+edf export DRABBOTSFORD build/export/DRABBOTSFORD
+edf export FL00025 build/export/FL00025
+cat build/export/FL00025/TASK.md
+cp build/export/FL00025/blank.json build/design.json
+# 按题面编辑 build/design.json，原样提交空白方案应返回 FAIL
+edf verify FL00025 build/design.json
+```
+
+每题从 TASK.md 开始，参照 RULES.md 试算，按 task.json 的 options 提交一个位置到产品代码的 JSON 对象。[采光规则](src/edf/retrofit/light.md) 和[雨洪规则](src/edf/retrofit/water.md) 详列物理指标、判定余量和复核条件。验收时会在 build/runs 下保存回执与原生模拟证据。返回码沿用下方的四种判定。
+
+### 导出整套题和复现审计
+
+```bash
+# 打包给答题者的 100 个独立目录，选择尚不存在的文件名
+python scripts/pack_retrofit.py build/retrofit100-public.zip
+
+# 从原始数据重建至新目录，保留私有证据，核对目录清单和逐题统计
+python scripts/build_retrofit.py --dest build/reproduced --jobs 16
+cmp benchmarks/retrofit100/tasks.jsonl build/reproduced/benchmarks/retrofit100/tasks.jsonl
+cmp reports/retrofit100.csv build/reproduced/reports/retrofit100.csv
+
+# 从正式验收入口逐题提交正反例，再次读取原生输出文件
+python scripts/replay_retrofit.py --audit build/reproduced/build/retrofit100/audit.json --jobs 8
+
+# 对新的随机雨洪方案及已核对的正反例做四档路由复核
+python scripts/check_routing.py --jobs 8
+python scripts/check_routing.py --replay build/reproduced/build/retrofit100/audit.json --jobs 8
+```
+
+复算结果在 build/retrofit100/evidence.zip 和 evidence.json 中。开发和复核目录含完整方案与单项模拟数据，只把公开压缩包里的单题目录提供给答题者。旧版采光批次的代码签名因共用几何筛选与采样接口而更新，已有旧缓存时可用 `edf batch --domain light` 刷新，旧版题面内容不变。
+
+## 原有 2,840 道开发题
+
+截至 2026 年 12 月 17 日，已生成 **1,027 个场地组、2,840 道开发题**。同一场地可以有多道关联题。原有开发题尚未划分独立测试集。上方的 Agent 评测仅使用 100 道联合改造题。
 
 | 领域 | 工程资料 | 场地组 | 题数 | 设计任务 |
 |---|---|---:|---:|---|
@@ -23,7 +70,7 @@ EngineerBench 将公开工程资料转换为改造任务。答题者提交 JSON 
 
 ## 快速开始
 
-仓库包含代码、示例方案和核验报告。原始数据、生成的题包和模拟输出保留在本地。首次构建会联网下载所需资料并核对 SHA-256。支持 Python 3.10–3.12，已在 Linux x86-64、Python 3.10 上验证。SWMM 和 Radiance 随依赖安装。
+仓库包含代码、示例方案、核验报告和 100 道联合改造题的目录清单。原始数据、按题导出的工程文件和模拟输出保留在本地。首次构建会联网下载所需资料并核对 SHA-256。支持 Python 3.10–3.12，已在 Linux x86-64、Python 3.10 上验证。SWMM 和 Radiance 随依赖安装。
 
 ```bash
 git clone https://github.com/zhusq20/EngineerBench.git
