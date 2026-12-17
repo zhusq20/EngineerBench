@@ -1,0 +1,678 @@
+{
+  "first": "gpt-6.2-astra",
+  "second": "gpt-6.3-astra",
+  "answers_sha256": "7493cb562ce211a06071dfe50b761d353f125395ae64e3e7115a4326f43e7f0a",
+  "controls_sha256": "410d717a0e8b11fc9b5d0f9fbba04108ca267629ca02fe33e85ed8a4f3e6469d",
+  "certificates_sha256": "ff494dd63d997ee817f5d7f8400f5d146b3843bc9decccf245fac5e8933bcd8b",
+  "tasks_sha256": "890e579ca0202088fe6592b9e27545513a3e84c84923eed0ec1f7acd87288a83",
+  "results": {
+    "stock6_original_catalog": {
+      "n": 81,
+      "scored": 81,
+      "missing": 0,
+      "passed": 71,
+      "unverified": 0,
+      "optimal": 65,
+      "within_1pct": 67,
+      "within_2pct": 69,
+      "within_5pct": 71,
+      "median_excess_pct_on_pass": 0.0
+    },
+    "pilot": {
+      "gpt-6.2-astra": {
+        "n": 20,
+        "scored": 20,
+        "missing": 0,
+        "passed": 20,
+        "unverified": 0
+      },
+      "gpt-6.3-astra": {
+        "n": 20,
+        "scored": 20,
+        "missing": 0,
+        "passed": 20,
+        "unverified": 0
+      },
+      "control": {
+        "n": 20,
+        "scored": 20,
+        "missing": 0,
+        "passed": 19,
+        "unverified": 0
+      },
+      "gpt-6.2-astra_vs_gpt-6.3-astra": {
+        "0": {
+          "n": 20,
+          "wins": 5,
+          "losses": 9,
+          "decided": 14,
+          "details": {
+            "cheaper_loss": 9,
+            "cheaper_win": 5,
+            "tie": 6
+          },
+          "sign_p": 0.4239501953125
+        },
+        "1": {
+          "n": 20,
+          "wins": 4,
+          "losses": 3,
+          "decided": 7,
+          "details": {
+            "cheaper_loss": 3,
+            "cheaper_win": 4,
+            "tie": 13
+          },
+          "sign_p": 1
+        },
+        "2": {
+          "n": 20,
+          "wins": 0,
+          "losses": 1,
+          "decided": 1,
+          "details": {
+            "cheaper_loss": 1,
+            "tie": 19
+          },
+          "sign_p": 1
+        },
+        "5": {
+          "n": 20,
+          "wins": 0,
+          "losses": 0,
+          "decided": 0,
+          "details": {
+            "tie": 20
+          },
+          "sign_p": 1
+        }
+      },
+      "gpt-6.2-astra_vs_control": {
+        "0": {
+          "n": 20,
+          "wins": 12,
+          "losses": 4,
+          "decided": 16,
+          "details": {
+            "cheaper_win": 11,
+            "cheaper_loss": 4,
+            "tie": 4,
+            "only_pass_win": 1
+          },
+          "sign_p": 0.076812744140625
+        },
+        "1": {
+          "n": 20,
+          "wins": 8,
+          "losses": 1,
+          "decided": 9,
+          "details": {
+            "tie": 11,
+            "cheaper_win": 7,
+            "only_pass_win": 1,
+            "cheaper_loss": 1
+          },
+          "sign_p": 0.0390625
+        },
+        "2": {
+          "n": 20,
+          "wins": 6,
+          "losses": 0,
+          "decided": 6,
+          "details": {
+            "tie": 14,
+            "cheaper_win": 5,
+            "only_pass_win": 1
+          },
+          "sign_p": 0.03125
+        },
+        "5": {
+          "n": 20,
+          "wins": 1,
+          "losses": 0,
+          "decided": 1,
+          "details": {
+            "tie": 19,
+            "only_pass_win": 1
+          },
+          "sign_p": 1
+        }
+      },
+      "gpt-6.3-astra_vs_control": {
+        "0": {
+          "n": 20,
+          "wins": 13,
+          "losses": 2,
+          "decided": 15,
+          "details": {
+            "cheaper_win": 12,
+            "tie": 5,
+            "only_pass_win": 1,
+            "cheaper_loss": 2
+          },
+          "sign_p": 0.00738525390625
+        },
+        "1": {
+          "n": 20,
+          "wins": 11,
+          "losses": 1,
+          "decided": 12,
+          "details": {
+            "cheaper_win": 10,
+            "tie": 8,
+            "only_pass_win": 1,
+            "cheaper_loss": 1
+          },
+          "sign_p": 0.00634765625
+        },
+        "2": {
+          "n": 20,
+          "wins": 8,
+          "losses": 0,
+          "decided": 8,
+          "details": {
+            "cheaper_win": 7,
+            "tie": 12,
+            "only_pass_win": 1
+          },
+          "sign_p": 0.0078125
+        },
+        "5": {
+          "n": 20,
+          "wins": 1,
+          "losses": 0,
+          "decided": 1,
+          "details": {
+            "tie": 19,
+            "only_pass_win": 1
+          },
+          "sign_p": 1
+        }
+      }
+    },
+    "pilot_light": {
+      "gpt-6.2-astra": {
+        "n": 16,
+        "scored": 16,
+        "missing": 0,
+        "passed": 16,
+        "unverified": 0,
+        "optimal": 7,
+        "within_1pct": 14,
+        "within_2pct": 15,
+        "within_5pct": 16,
+        "median_excess_pct_on_pass": 0.118758
+      },
+      "gpt-6.3-astra": {
+        "n": 16,
+        "scored": 16,
+        "missing": 0,
+        "passed": 16,
+        "unverified": 0,
+        "optimal": 8,
+        "within_1pct": 13,
+        "within_2pct": 15,
+        "within_5pct": 15,
+        "median_excess_pct_on_pass": 0.054289
+      },
+      "control": {
+        "n": 16,
+        "scored": 16,
+        "missing": 0,
+        "passed": 15,
+        "unverified": 0,
+        "optimal": 3,
+        "within_1pct": 6,
+        "within_2pct": 9,
+        "within_5pct": 15,
+        "median_excess_pct_on_pass": 1.194354
+      },
+      "gpt-6.2-astra_vs_gpt-6.3-astra": {
+        "0": {
+          "n": 16,
+          "wins": 4,
+          "losses": 7,
+          "decided": 11,
+          "details": {
+            "cheaper_win": 4,
+            "cheaper_loss": 7,
+            "tie": 5
+          },
+          "sign_p": 0.548828125
+        },
+        "1": {
+          "n": 16,
+          "wins": 3,
+          "losses": 1,
+          "decided": 4,
+          "details": {
+            "cheaper_win": 3,
+            "tie": 12,
+            "cheaper_loss": 1
+          },
+          "sign_p": 0.625
+        },
+        "2": {
+          "n": 16,
+          "wins": 0,
+          "losses": 0,
+          "decided": 0,
+          "details": {
+            "tie": 16
+          },
+          "sign_p": 1
+        },
+        "5": {
+          "n": 16,
+          "wins": 0,
+          "losses": 0,
+          "decided": 0,
+          "details": {
+            "tie": 16
+          },
+          "sign_p": 1
+        }
+      },
+      "gpt-6.2-astra_vs_control": {
+        "0": {
+          "n": 16,
+          "wins": 10,
+          "losses": 2,
+          "decided": 12,
+          "details": {
+            "cheaper_win": 9,
+            "cheaper_loss": 2,
+            "tie": 4,
+            "only_pass_win": 1
+          },
+          "sign_p": 0.03857421875
+        },
+        "1": {
+          "n": 16,
+          "wins": 7,
+          "losses": 0,
+          "decided": 7,
+          "details": {
+            "cheaper_win": 6,
+            "tie": 9,
+            "only_pass_win": 1
+          },
+          "sign_p": 0.015625
+        },
+        "2": {
+          "n": 16,
+          "wins": 5,
+          "losses": 0,
+          "decided": 5,
+          "details": {
+            "cheaper_win": 4,
+            "tie": 11,
+            "only_pass_win": 1
+          },
+          "sign_p": 0.0625
+        },
+        "5": {
+          "n": 16,
+          "wins": 1,
+          "losses": 0,
+          "decided": 1,
+          "details": {
+            "tie": 15,
+            "only_pass_win": 1
+          },
+          "sign_p": 1
+        }
+      },
+      "gpt-6.3-astra_vs_control": {
+        "0": {
+          "n": 16,
+          "wins": 11,
+          "losses": 1,
+          "decided": 12,
+          "details": {
+            "cheaper_win": 10,
+            "tie": 4,
+            "only_pass_win": 1,
+            "cheaper_loss": 1
+          },
+          "sign_p": 0.00634765625
+        },
+        "1": {
+          "n": 16,
+          "wins": 9,
+          "losses": 1,
+          "decided": 10,
+          "details": {
+            "cheaper_win": 8,
+            "tie": 6,
+            "only_pass_win": 1,
+            "cheaper_loss": 1
+          },
+          "sign_p": 0.021484375
+        },
+        "2": {
+          "n": 16,
+          "wins": 6,
+          "losses": 0,
+          "decided": 6,
+          "details": {
+            "cheaper_win": 5,
+            "tie": 10,
+            "only_pass_win": 1
+          },
+          "sign_p": 0.03125
+        },
+        "5": {
+          "n": 16,
+          "wins": 1,
+          "losses": 0,
+          "decided": 1,
+          "details": {
+            "tie": 15,
+            "only_pass_win": 1
+          },
+          "sign_p": 1
+        }
+      }
+    },
+    "pilot_water": {
+      "gpt-6.2-astra": {
+        "n": 4,
+        "scored": 4,
+        "missing": 0,
+        "passed": 4,
+        "unverified": 0
+      },
+      "gpt-6.3-astra": {
+        "n": 4,
+        "scored": 4,
+        "missing": 0,
+        "passed": 4,
+        "unverified": 0
+      },
+      "control": {
+        "n": 4,
+        "scored": 4,
+        "missing": 0,
+        "passed": 4,
+        "unverified": 0
+      },
+      "gpt-6.2-astra_vs_gpt-6.3-astra": {
+        "0": {
+          "n": 4,
+          "wins": 1,
+          "losses": 2,
+          "decided": 3,
+          "details": {
+            "cheaper_loss": 2,
+            "cheaper_win": 1,
+            "tie": 1
+          },
+          "sign_p": 1
+        },
+        "1": {
+          "n": 4,
+          "wins": 1,
+          "losses": 2,
+          "decided": 3,
+          "details": {
+            "cheaper_loss": 2,
+            "cheaper_win": 1,
+            "tie": 1
+          },
+          "sign_p": 1
+        },
+        "2": {
+          "n": 4,
+          "wins": 0,
+          "losses": 1,
+          "decided": 1,
+          "details": {
+            "cheaper_loss": 1,
+            "tie": 3
+          },
+          "sign_p": 1
+        },
+        "5": {
+          "n": 4,
+          "wins": 0,
+          "losses": 0,
+          "decided": 0,
+          "details": {
+            "tie": 4
+          },
+          "sign_p": 1
+        }
+      },
+      "gpt-6.2-astra_vs_control": {
+        "0": {
+          "n": 4,
+          "wins": 2,
+          "losses": 2,
+          "decided": 4,
+          "details": {
+            "cheaper_win": 2,
+            "cheaper_loss": 2
+          },
+          "sign_p": 1
+        },
+        "1": {
+          "n": 4,
+          "wins": 1,
+          "losses": 1,
+          "decided": 2,
+          "details": {
+            "tie": 2,
+            "cheaper_win": 1,
+            "cheaper_loss": 1
+          },
+          "sign_p": 1
+        },
+        "2": {
+          "n": 4,
+          "wins": 1,
+          "losses": 0,
+          "decided": 1,
+          "details": {
+            "tie": 3,
+            "cheaper_win": 1
+          },
+          "sign_p": 1
+        },
+        "5": {
+          "n": 4,
+          "wins": 0,
+          "losses": 0,
+          "decided": 0,
+          "details": {
+            "tie": 4
+          },
+          "sign_p": 1
+        }
+      },
+      "gpt-6.3-astra_vs_control": {
+        "0": {
+          "n": 4,
+          "wins": 2,
+          "losses": 1,
+          "decided": 3,
+          "details": {
+            "cheaper_win": 2,
+            "tie": 1,
+            "cheaper_loss": 1
+          },
+          "sign_p": 1
+        },
+        "1": {
+          "n": 4,
+          "wins": 2,
+          "losses": 0,
+          "decided": 2,
+          "details": {
+            "cheaper_win": 2,
+            "tie": 2
+          },
+          "sign_p": 0.5
+        },
+        "2": {
+          "n": 4,
+          "wins": 2,
+          "losses": 0,
+          "decided": 2,
+          "details": {
+            "cheaper_win": 2,
+            "tie": 2
+          },
+          "sign_p": 0.5
+        },
+        "5": {
+          "n": 4,
+          "wins": 0,
+          "losses": 0,
+          "decided": 0,
+          "details": {
+            "tie": 4
+          },
+          "sign_p": 1
+        }
+      }
+    },
+    "light": {
+      "stock6": {
+        "n": 81,
+        "scored": 81,
+        "missing": 0,
+        "passed": 71,
+        "unverified": 0,
+        "optimal": 8,
+        "within_1pct": 14,
+        "within_2pct": 22,
+        "within_5pct": 52,
+        "median_excess_pct_on_pass": 3.360371
+      },
+      "custom7": {
+        "n": 81,
+        "scored": 81,
+        "missing": 0,
+        "passed": 71,
+        "unverified": 0,
+        "optimal": 13,
+        "within_1pct": 20,
+        "within_2pct": 34,
+        "within_5pct": 61,
+        "median_excess_pct_on_pass": 2.176871
+      },
+      "stock6_vs_custom7": {
+        "0": {
+          "n": 81,
+          "wins": 0,
+          "losses": 29,
+          "decided": 29,
+          "details": {
+            "tie": 42,
+            "cheaper_loss": 29,
+            "both_failed": 10
+          },
+          "sign_p": 3.725290298461914e-09
+        },
+        "1": {
+          "n": 81,
+          "wins": 0,
+          "losses": 23,
+          "decided": 23,
+          "details": {
+            "tie": 48,
+            "cheaper_loss": 23,
+            "both_failed": 10
+          },
+          "sign_p": 2.384185791015625e-07
+        },
+        "2": {
+          "n": 81,
+          "wins": 0,
+          "losses": 17,
+          "decided": 17,
+          "details": {
+            "tie": 54,
+            "cheaper_loss": 17,
+            "both_failed": 10
+          },
+          "sign_p": 1.52587890625e-05
+        },
+        "5": {
+          "n": 81,
+          "wins": 0,
+          "losses": 0,
+          "decided": 0,
+          "details": {
+            "tie": 71,
+            "both_failed": 10
+          },
+          "sign_p": 1
+        }
+      }
+    },
+    "water": {
+      "storage": {
+        "n": 19,
+        "scored": 19,
+        "missing": 0,
+        "passed": 0,
+        "unverified": 0
+      },
+      "calibrated": {
+        "n": 19,
+        "scored": 19,
+        "missing": 0,
+        "passed": 17,
+        "unverified": 0
+      },
+      "storage_vs_calibrated": {
+        "0": {
+          "n": 19,
+          "wins": 0,
+          "losses": 17,
+          "decided": 17,
+          "details": {
+            "only_pass_loss": 17,
+            "both_failed": 2
+          },
+          "sign_p": 1.52587890625e-05
+        },
+        "1": {
+          "n": 19,
+          "wins": 0,
+          "losses": 17,
+          "decided": 17,
+          "details": {
+            "only_pass_loss": 17,
+            "both_failed": 2
+          },
+          "sign_p": 1.52587890625e-05
+        },
+        "2": {
+          "n": 19,
+          "wins": 0,
+          "losses": 17,
+          "decided": 17,
+          "details": {
+            "only_pass_loss": 17,
+            "both_failed": 2
+          },
+          "sign_p": 1.52587890625e-05
+        },
+        "5": {
+          "n": 19,
+          "wins": 0,
+          "losses": 17,
+          "decided": 17,
+          "details": {
+            "only_pass_loss": 17,
+            "both_failed": 2
+          },
+          "sign_p": 1.52587890625e-05
+        }
+      }
+    }
+  }
+}

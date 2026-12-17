@@ -1,0 +1,99 @@
+{
+  "answers_sha256": "89522b8702cb0b58fa947f56a388d1d7611fd17e3ef26ff4693858249c722602",
+  "results": {
+    "direct": {
+      "by_domain": {
+        "all": {
+          "PASS": 6,
+          "FAIL": 14
+        },
+        "light": {
+          "FAIL": 14,
+          "PASS": 2
+        },
+        "water": {
+          "PASS": 4
+        }
+      },
+      "python_projects": 0,
+      "sim_projects": 0,
+      "totals": {
+        "python_calls": 0,
+        "sim_calls": 0,
+        "errors": 0,
+        "denied": 0
+      },
+      "median_calls": 0.0,
+      "median_output_tokens": 2320.5
+    },
+    "python": {
+      "by_domain": {
+        "all": {
+          "PASS": 13,
+          "FAIL": 7
+        },
+        "light": {
+          "FAIL": 7,
+          "PASS": 9
+        },
+        "water": {
+          "PASS": 4
+        }
+      },
+      "python_projects": 14,
+      "sim_projects": 0,
+      "totals": {
+        "python_calls": 51,
+        "sim_calls": 0,
+        "errors": 1,
+        "denied": 0
+      },
+      "median_calls": 3.0,
+      "median_output_tokens": 3439.0
+    },
+    "physics": {
+      "by_domain": {
+        "all": {
+          "PASS": 20
+        },
+        "light": {
+          "PASS": 16
+        },
+        "water": {
+          "PASS": 4
+        }
+      },
+      "python_projects": 10,
+      "sim_projects": 20,
+      "totals": {
+        "python_calls": 11,
+        "sim_calls": 126,
+        "errors": 0,
+        "denied": 0
+      },
+      "median_calls": 7.5,
+      "median_output_tokens": 614.5
+    },
+    "python_vs_direct": {
+      "both": 6,
+      "new_only": 7,
+      "old_only": 0,
+      "neither": 7,
+      "excluded": 0
+    },
+    "physics_vs_direct": {
+      "both": 6,
+      "new_only": 14,
+      "old_only": 0,
+      "neither": 0,
+      "excluded": 0
+    },
+    "physics_vs_python": {
+      "both": 13,
+      "new_only": 7,
+      "old_only": 0,
+      "neither": 0,
+      "excluded": 0
+    }
+  }
+}

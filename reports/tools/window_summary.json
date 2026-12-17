@@ -1,0 +1,22 @@
+{
+  "results": {
+    "pilot": {
+      "n": 16,
+      "passed": 15,
+      "unverified": 0
+    },
+    "remaining": {
+      "n": 65,
+      "passed": 56,
+      "unverified": 0
+    },
+    "all": {
+      "n": 81,
+      "passed": 71,
+      "unverified": 0
+    }
+  },
+  "source_sha256": "e78d66c7ba29a398a844c5b98c031132ff69c987c95c9a377452fd19d0c17191",
+  "answers_sha256": "1f0b8eedd2ffc678038cc0f3ccef461dbcf63a160e3de5aaab59560f55d3dbb4",
+  "calls_sha256": "ff2337af28b82a80f99c256d86ae4646a8279d73c5a68a696011455332472d6e"
+}

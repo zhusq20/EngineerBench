@@ -1,0 +1,132 @@
+{
+  "answers_sha256": "275dd60599d7bf7d60a6accb27fcbb68f21f81b9ecfa76ee1e0bee582f769251",
+  "catalog_sha256": "b03fe9f7654f9459a2becc4997f83163d34ea4c436b8465ac9a561477e6301c4",
+  "results": {
+    "Qwen3.6-35B-A3B-Q8_0": {
+      "pilot20": {
+        "total": 20,
+        "scored": 20,
+        "active_legal": 2,
+        "FORMAT": 0,
+        "BUDGET": 18,
+        "FAIL": 2,
+        "PASS": 0,
+        "UNVERIFIED": 0
+      },
+      "additional_water": {
+        "total": 15,
+        "scored": 15,
+        "active_legal": 8,
+        "FORMAT": 0,
+        "BUDGET": 7,
+        "FAIL": 8,
+        "PASS": 0,
+        "UNVERIFIED": 0
+      },
+      "light": {
+        "total": 16,
+        "scored": 16,
+        "active_legal": 1,
+        "FORMAT": 0,
+        "BUDGET": 15,
+        "FAIL": 1,
+        "PASS": 0,
+        "UNVERIFIED": 0
+      },
+      "water": {
+        "total": 19,
+        "scored": 19,
+        "active_legal": 9,
+        "FORMAT": 0,
+        "BUDGET": 10,
+        "FAIL": 9,
+        "PASS": 0,
+        "UNVERIFIED": 0
+      }
+    },
+    "gpt-6.2-astra": {
+      "pilot20": {
+        "total": 20,
+        "scored": 20,
+        "active_legal": 20,
+        "FORMAT": 0,
+        "BUDGET": 0,
+        "FAIL": 14,
+        "PASS": 6,
+        "UNVERIFIED": 0
+      },
+      "additional_water": {
+        "total": 15,
+        "scored": 15,
+        "active_legal": 15,
+        "FORMAT": 0,
+        "BUDGET": 0,
+        "FAIL": 7,
+        "PASS": 8,
+        "UNVERIFIED": 0
+      },
+      "light": {
+        "total": 16,
+        "scored": 16,
+        "active_legal": 16,
+        "FORMAT": 0,
+        "BUDGET": 0,
+        "FAIL": 14,
+        "PASS": 2,
+        "UNVERIFIED": 0
+      },
+      "water": {
+        "total": 19,
+        "scored": 19,
+        "active_legal": 19,
+        "FORMAT": 0,
+        "BUDGET": 0,
+        "FAIL": 7,
+        "PASS": 12,
+        "UNVERIFIED": 0
+      }
+    },
+    "gpt-6.3-astra": {
+      "pilot20": {
+        "total": 20,
+        "scored": 20,
+        "active_legal": 20,
+        "FORMAT": 0,
+        "BUDGET": 0,
+        "FAIL": 16,
+        "PASS": 4,
+        "UNVERIFIED": 0
+      },
+      "additional_water": {
+        "total": 15,
+        "scored": 15,
+        "active_legal": 15,
+        "FORMAT": 0,
+        "BUDGET": 0,
+        "FAIL": 9,
+        "PASS": 6,
+        "UNVERIFIED": 0
+      },
+      "light": {
+        "total": 16,
+        "scored": 16,
+        "active_legal": 16,
+        "FORMAT": 0,
+        "BUDGET": 0,
+        "FAIL": 15,
+        "PASS": 1,
+        "UNVERIFIED": 0
+      },
+      "water": {
+        "total": 19,
+        "scored": 19,
+        "active_legal": 19,
+        "FORMAT": 0,
+        "BUDGET": 0,
+        "FAIL": 10,
+        "PASS": 9,
+        "UNVERIFIED": 0
+      }
+    }
+  }
+}

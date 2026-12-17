@@ -1,0 +1,1136 @@
+{
+  "FL00040": {
+    "stock_min": 984,
+    "custom_min": 929,
+    "design": {
+      "W1": "H25",
+      "W2": "none",
+      "W3": "H65",
+      "W4": "H50",
+      "W5": "H45",
+      "W6": "none",
+      "W7": "none",
+      "W8": "B30"
+    }
+  },
+  "FL00901": {
+    "stock_min": 843,
+    "custom_min": 823,
+    "design": {
+      "W1": "none",
+      "W2": "B35",
+      "W3": "none",
+      "W4": "H90",
+      "W5": "H85",
+      "W6": "none",
+      "W7": "none",
+      "W8": "none"
+    }
+  },
+  "FL00105": {
+    "stock_min": 745,
+    "custom_min": 706,
+    "design": {
+      "W1": "H80",
+      "W2": "B35",
+      "W3": "B30",
+      "W4": "none",
+      "W5": "none",
+      "W6": "none",
+      "W7": "none",
+      "W8": "none"
+    }
+  },
+  "FL01260": {
+    "stock_min": 937,
+    "custom_min": 932,
+    "design": {
+      "W1": "H80",
+      "W2": "none",
+      "W3": "none",
+      "W4": "none",
+      "W5": "none",
+      "W6": "H95",
+      "W7": "H45",
+      "W8": "B25"
+    }
+  },
+  "FL00458": {
+    "stock_min": 756,
+    "custom_min": 738,
+    "design": {
+      "W1": "none",
+      "W2": "none",
+      "W3": "none",
+      "W4": "B35",
+      "W5": "none",
+      "W6": "none",
+      "W7": "B30",
+      "W8": "B25"
+    }
+  },
+  "FL00456": {
+    "stock_min": 639,
+    "custom_min": 616,
+    "design": {
+      "W1": "none",
+      "W2": "none",
+      "W3": "H50",
+      "W4": "H60",
+      "W5": "H60",
+      "W6": "none",
+      "W7": "R35",
+      "W8": "H65"
+    }
+  },
+  "FL00705": {
+    "stock_min": 674,
+    "custom_min": 674,
+    "design": {
+      "W1": "none",
+      "W2": "none",
+      "W3": "B35",
+      "W4": "B35",
+      "W5": "none",
+      "W6": "none",
+      "W7": "none",
+      "W8": "B35"
+    }
+  },
+  "FL00025": {
+    "stock_min": 764,
+    "custom_min": 764,
+    "design": {
+      "W1": "B20",
+      "W2": "B30",
+      "W3": "B35",
+      "W4": "B35",
+      "W5": "none",
+      "W6": "none",
+      "W7": "none",
+      "W8": "none"
+    }
+  },
+  "FL00992": {
+    "stock_min": 863,
+    "custom_min": 862,
+    "design": {
+      "W1": "B35",
+      "W2": "none",
+      "W3": "H65",
+      "W4": "H55",
+      "W5": "none",
+      "W6": "H70",
+      "W7": "none",
+      "W8": "none"
+    }
+  },
+  "FL00961": {
+    "stock_min": 870,
+    "custom_min": 828,
+    "design": {
+      "W1": "H80",
+      "W2": "none",
+      "W3": "none",
+      "W4": "H80",
+      "W5": "H35",
+      "W6": "H50",
+      "W7": "H50",
+      "W8": "none"
+    }
+  },
+  "FL00238": {
+    "stock_min": 932,
+    "custom_min": 921,
+    "design": {
+      "W1": "none",
+      "W2": "B35",
+      "W3": "H80",
+      "W4": "B30",
+      "W5": "none",
+      "W6": "H90",
+      "W7": "none",
+      "W8": "none"
+    }
+  },
+  "FL01063": {
+    "stock_min": 1041,
+    "custom_min": 988,
+    "design": {
+      "W1": "H40",
+      "W2": "B25",
+      "W3": "none",
+      "W4": "none",
+      "W5": "B35",
+      "W6": "none",
+      "W7": "none",
+      "W8": "H75"
+    }
+  },
+  "FL00745": {
+    "stock_min": 932,
+    "custom_min": 893,
+    "design": {
+      "W1": "B35",
+      "W2": "none",
+      "W3": "H25",
+      "W4": "none",
+      "W5": "none",
+      "W6": "B20",
+      "W7": "none",
+      "W8": "H55"
+    }
+  },
+  "FL00913": {
+    "stock_min": 890,
+    "custom_min": 857,
+    "design": {
+      "W1": "H45",
+      "W2": "H60",
+      "W3": "none",
+      "W4": "none",
+      "W5": "none",
+      "W6": "none",
+      "W7": "H60",
+      "W8": "B35"
+    }
+  },
+  "FL01189": {
+    "stock_min": 822,
+    "custom_min": 800,
+    "design": {
+      "W1": "H90",
+      "W2": "H50",
+      "W3": "none",
+      "W4": "none",
+      "W5": "H50",
+      "W6": "none",
+      "W7": "none",
+      "W8": "B35"
+    }
+  },
+  "FL00633": {
+    "stock_min": 847,
+    "custom_min": 846,
+    "design": {
+      "W1": "none",
+      "W2": "none",
+      "W3": "none",
+      "W4": "none",
+      "W5": "none",
+      "W6": "H75",
+      "W7": "B35",
+      "W8": "H75"
+    }
+  },
+  "FL00769": {
+    "stock_min": 601,
+    "custom_min": 565,
+    "design": {
+      "W1": "L20",
+      "W2": "none",
+      "W3": "H65",
+      "W4": "none",
+      "W5": "B25",
+      "W6": "H80",
+      "W7": "none",
+      "W8": "none"
+    }
+  },
+  "FL00898": {
+    "stock_min": 793,
+    "custom_min": 768,
+    "design": {
+      "W1": "none",
+      "W2": "none",
+      "W3": "B35",
+      "W4": "none",
+      "W5": "B25",
+      "W6": "B30",
+      "W7": "none",
+      "W8": "none"
+    }
+  },
+  "FL00083": {
+    "stock_min": 980,
+    "custom_min": 964,
+    "design": {
+      "W1": "B35",
+      "W2": "none",
+      "W3": "none",
+      "W4": "B25",
+      "W5": "none",
+      "W6": "B20",
+      "W7": "none",
+      "W8": "B25"
+    }
+  },
+  "FL01091": {
+    "stock_min": 865,
+    "custom_min": 833,
+    "design": {
+      "W1": "H70",
+      "W2": "none",
+      "W3": "none",
+      "W4": "H40",
+      "W5": "B35",
+      "W6": "B35",
+      "W7": "none",
+      "W8": "none"
+    }
+  },
+  "FL00457": {
+    "stock_min": 1074,
+    "custom_min": 987,
+    "design": {
+      "W1": "none",
+      "W2": "none",
+      "W3": "B35",
+      "W4": "none",
+      "W5": "none",
+      "W6": "H75",
+      "W7": "H85",
+      "W8": "none"
+    }
+  },
+  "FL01015": {
+    "stock_min": 761,
+    "custom_min": 732,
+    "design": {
+      "W1": "none",
+      "W2": "none",
+      "W3": "R65",
+      "W4": "none",
+      "W5": "none",
+      "W6": "H25",
+      "W7": "H90",
+      "W8": "B35"
+    }
+  },
+  "FL00709": {
+    "stock_min": 758,
+    "custom_min": 710,
+    "design": {
+      "W1": "none",
+      "W2": "none",
+      "W3": "H25",
+      "W4": "H75",
+      "W5": "R55",
+      "W6": "none",
+      "W7": "R45",
+      "W8": "H70"
+    }
+  },
+  "FL00267": {
+    "stock_min": 751,
+    "custom_min": 751,
+    "design": {
+      "W1": "none",
+      "W2": "none",
+      "W3": "none",
+      "W4": "B25",
+      "W5": "none",
+      "W6": "B35",
+      "W7": "none",
+      "W8": "B35"
+    }
+  },
+  "FL00531": {
+    "stock_min": 892,
+    "custom_min": 861,
+    "design": {
+      "W1": "H65",
+      "W2": "none",
+      "W3": "R70",
+      "W4": "none",
+      "W5": "H65",
+      "W6": "H40",
+      "W7": "H65",
+      "W8": "none"
+    }
+  },
+  "FL00315": {
+    "stock_min": 984,
+    "custom_min": 916,
+    "design": {
+      "W1": "H70",
+      "W2": "none",
+      "W3": "none",
+      "W4": "none",
+      "W5": "R40",
+      "W6": "H75",
+      "W7": "R60",
+      "W8": "R70"
+    }
+  },
+  "FL00471": {
+    "stock_min": 1141,
+    "custom_min": 1096,
+    "design": {
+      "W1": "none",
+      "W2": "H65",
+      "W3": "H75",
+      "W4": "H85",
+      "W5": "none",
+      "W6": "H55",
+      "W7": "none",
+      "W8": "none"
+    }
+  },
+  "FL00138": {
+    "stock_min": 700,
+    "custom_min": 639,
+    "design": {
+      "W1": "none",
+      "W2": "none",
+      "W3": "H80",
+      "W4": "L35",
+      "W5": "H30",
+      "W6": "none",
+      "W7": "R25",
+      "W8": "H80"
+    }
+  },
+  "FL00419": {
+    "stock_min": 685,
+    "custom_min": 667,
+    "design": {
+      "W1": "none",
+      "W2": "B35",
+      "W3": "none",
+      "W4": "none",
+      "W5": "H55",
+      "W6": "H95",
+      "W7": "H65",
+      "W8": "none"
+    }
+  },
+  "FL00969": {
+    "stock_min": 918,
+    "custom_min": 898,
+    "design": {
+      "W1": "H85",
+      "W2": "none",
+      "W3": "B20",
+      "W4": "B25",
+      "W5": "none",
+      "W6": "none",
+      "W7": "B25",
+      "W8": "none"
+    }
+  },
+  "FL01007": {
+    "stock_min": 667,
+    "custom_min": 635,
+    "design": {
+      "W1": "none",
+      "W2": "none",
+      "W3": "B25",
+      "W4": "B35",
+      "W5": "none",
+      "W6": "none",
+      "W7": "none",
+      "W8": "H75"
+    }
+  },
+  "FL01126": {
+    "stock_min": 920,
+    "custom_min": 888,
+    "design": {
+      "W1": "none",
+      "W2": "none",
+      "W3": "H45",
+      "W4": "H65",
+      "W5": "B35",
+      "W6": "none",
+      "W7": "none",
+      "W8": "B35"
+    }
+  },
+  "FL00937": {
+    "stock_min": 687,
+    "custom_min": 644,
+    "design": {
+      "W1": "none",
+      "W2": "none",
+      "W3": "B30",
+      "W4": "H35",
+      "W5": "H75",
+      "W6": "H80",
+      "W7": "none",
+      "W8": "none"
+    }
+  },
+  "FL00951": {
+    "stock_min": 834,
+    "custom_min": 827,
+    "design": {
+      "W1": "H55",
+      "W2": "none",
+      "W3": "B30",
+      "W4": "H75",
+      "W5": "none",
+      "W6": "none",
+      "W7": "B30",
+      "W8": "none"
+    }
+  },
+  "FL01127": {
+    "stock_min": 892,
+    "custom_min": 863,
+    "design": {
+      "W1": "H60",
+      "W2": "H55",
+      "W3": "none",
+      "W4": "H45",
+      "W5": "none",
+      "W6": "H55",
+      "W7": "H50",
+      "W8": "none"
+    }
+  },
+  "FL00356": {
+    "stock_min": 859,
+    "custom_min": 781,
+    "design": {
+      "W1": "B35",
+      "W2": "none",
+      "W3": "H70",
+      "W4": "B30",
+      "W5": "none",
+      "W6": "none",
+      "W7": "none",
+      "W8": "H25"
+    }
+  },
+  "FL00784": {
+    "stock_min": 771,
+    "custom_min": 731,
+    "design": {
+      "W1": "none",
+      "W2": "H35",
+      "W3": "none",
+      "W4": "B30",
+      "W5": "none",
+      "W6": "H35",
+      "W7": "H35",
+      "W8": "H85"
+    }
+  },
+  "FL00682": {
+    "stock_min": 762,
+    "custom_min": 762,
+    "design": {
+      "W1": "none",
+      "W2": "none",
+      "W3": "H65",
+      "W4": "none",
+      "W5": "none",
+      "W6": "none",
+      "W7": "B35",
+      "W8": "B35"
+    }
+  },
+  "FL00089": {
+    "stock_min": 816,
+    "custom_min": 787,
+    "design": {
+      "W1": "B30",
+      "W2": "none",
+      "W3": "none",
+      "W4": "B25",
+      "W5": "none",
+      "W6": "B35",
+      "W7": "none",
+      "W8": "none"
+    }
+  },
+  "FL00237": {
+    "stock_min": 776,
+    "custom_min": 735,
+    "design": {
+      "W1": "none",
+      "W2": "B30",
+      "W3": "B35",
+      "W4": "none",
+      "W5": "H25",
+      "W6": "none",
+      "W7": "H65",
+      "W8": "none"
+    }
+  },
+  "FL00936": {
+    "stock_min": 869,
+    "custom_min": 808,
+    "design": {
+      "W1": "none",
+      "W2": "L25",
+      "W3": "none",
+      "W4": "B35",
+      "W5": "none",
+      "W6": "none",
+      "W7": "H80",
+      "W8": "H90"
+    }
+  },
+  "FL00986": {
+    "stock_min": 1091,
+    "custom_min": 1065,
+    "design": {
+      "W1": "H55",
+      "W2": "none",
+      "W3": "H55",
+      "W4": "none",
+      "W5": "H60",
+      "W6": "B25",
+      "W7": "none",
+      "W8": "H55"
+    }
+  },
+  "FL00786": {
+    "stock_min": 690,
+    "custom_min": 685,
+    "design": {
+      "W1": "none",
+      "W2": "none",
+      "W3": "none",
+      "W4": "none",
+      "W5": "H50",
+      "W6": "B35",
+      "W7": "H75",
+      "W8": "B35"
+    }
+  },
+  "FL02247": {
+    "stock_min": 1364,
+    "custom_min": 1290,
+    "design": {
+      "W1": "H90",
+      "W2": "H90",
+      "W3": "L60",
+      "W4": "none",
+      "W5": "L60",
+      "W6": "none",
+      "W7": "H80",
+      "W8": "none"
+    }
+  },
+  "FL00929": {
+    "stock_min": 746,
+    "custom_min": 717,
+    "design": {
+      "W1": "H35",
+      "W2": "none",
+      "W3": "H75",
+      "W4": "B35",
+      "W5": "none",
+      "W6": "none",
+      "W7": "none",
+      "W8": "H85"
+    }
+  },
+  "FL00715": {
+    "stock_min": 722,
+    "custom_min": 714,
+    "design": {
+      "W1": "H60",
+      "W2": "none",
+      "W3": "H60",
+      "W4": "B35",
+      "W5": "none",
+      "W6": "H40",
+      "W7": "none",
+      "W8": "none"
+    }
+  },
+  "FL02147": {
+    "stock_min": 1024,
+    "custom_min": 1003,
+    "design": {
+      "W1": "none",
+      "W2": "none",
+      "W3": "H95",
+      "W4": "H35",
+      "W5": "none",
+      "W6": "B30",
+      "W7": "H95",
+      "W8": "none"
+    }
+  },
+  "FL00498": {
+    "stock_min": 741,
+    "custom_min": 721,
+    "design": {
+      "W1": "none",
+      "W2": "B30",
+      "W3": "none",
+      "W4": "none",
+      "W5": "none",
+      "W6": "B35",
+      "W7": "B35",
+      "W8": "H20"
+    }
+  },
+  "FL00630": {
+    "stock_min": 838,
+    "custom_min": 827,
+    "design": {
+      "W1": "none",
+      "W2": "H75",
+      "W3": "H65",
+      "W4": "none",
+      "W5": "none",
+      "W6": "H75",
+      "W7": "none",
+      "W8": "B35"
+    }
+  },
+  "FL01068": {
+    "stock_min": 786,
+    "custom_min": 777,
+    "design": {
+      "W1": "none",
+      "W2": "H80",
+      "W3": "none",
+      "W4": "none",
+      "W5": "B35",
+      "W6": "B35",
+      "W7": "none",
+      "W8": "none"
+    }
+  },
+  "FL00497": {
+    "stock_min": 829,
+    "custom_min": 782,
+    "design": {
+      "W1": "none",
+      "W2": "R70",
+      "W3": "R70",
+      "W4": "H50",
+      "W5": "none",
+      "W6": "H85",
+      "W7": "none",
+      "W8": "H25"
+    }
+  },
+  "FL00824": {
+    "stock_min": 823,
+    "custom_min": 783,
+    "design": {
+      "W1": "none",
+      "W2": "none",
+      "W3": "H80",
+      "W4": "none",
+      "W5": "H45",
+      "W6": "H75",
+      "W7": "H65",
+      "W8": "none"
+    }
+  },
+  "FL01089": {
+    "stock_min": 870,
+    "custom_min": 835,
+    "design": {
+      "W1": "none",
+      "W2": "H75",
+      "W3": "H55",
+      "W4": "none",
+      "W5": "H75",
+      "W6": "H65",
+      "W7": "none",
+      "W8": "none"
+    }
+  },
+  "FL00372": {
+    "stock_min": 897,
+    "custom_min": 875,
+    "design": {
+      "W1": "R20",
+      "W2": "none",
+      "W3": "H75",
+      "W4": "none",
+      "W5": "H90",
+      "W6": "H85",
+      "W7": "none",
+      "W8": "H40"
+    }
+  },
+  "FL01605": {
+    "stock_min": 809,
+    "custom_min": 763,
+    "design": {
+      "W1": "H50",
+      "W2": "none",
+      "W3": "none",
+      "W4": "none",
+      "W5": "H50",
+      "W6": "H50",
+      "W7": "H45",
+      "W8": "H70"
+    }
+  },
+  "FL02111": {
+    "stock_min": 1011,
+    "custom_min": 943,
+    "design": {
+      "W1": "none",
+      "W2": "L50",
+      "W3": "H70",
+      "W4": "none",
+      "W5": "L70",
+      "W6": "none",
+      "W7": "L50",
+      "W8": "B30"
+    }
+  },
+  "FL00725": {
+    "stock_min": 838,
+    "custom_min": 837,
+    "design": {
+      "W1": "H55",
+      "W2": "H80",
+      "W3": "B30",
+      "W4": "H75",
+      "W5": "none",
+      "W6": "none",
+      "W7": "none",
+      "W8": "none"
+    }
+  },
+  "FL01028": {
+    "stock_min": 923,
+    "custom_min": 889,
+    "design": {
+      "W1": "H70",
+      "W2": "none",
+      "W3": "none",
+      "W4": "none",
+      "W5": "none",
+      "W6": "H20",
+      "W7": "H55",
+      "W8": "B35"
+    }
+  },
+  "FL00658": {
+    "stock_min": 737,
+    "custom_min": 737,
+    "design": {
+      "W1": "B35",
+      "W2": "none",
+      "W3": "none",
+      "W4": "B35",
+      "W5": "B35",
+      "W6": "none",
+      "W7": "none",
+      "W8": "none"
+    }
+  },
+  "FL01134": {
+    "stock_min": 841,
+    "custom_min": 805,
+    "design": {
+      "W1": "H45",
+      "W2": "none",
+      "W3": "B30",
+      "W4": "H45",
+      "W5": "none",
+      "W6": "none",
+      "W7": "B35",
+      "W8": "none"
+    }
+  },
+  "FL01265": {
+    "stock_min": 642,
+    "custom_min": 642,
+    "design": {
+      "W1": "none",
+      "W2": "B35",
+      "W3": "none",
+      "W4": "B35",
+      "W5": "B35",
+      "W6": "none",
+      "W7": "none",
+      "W8": "none"
+    }
+  },
+  "FL01124": {
+    "stock_min": 662,
+    "custom_min": 621,
+    "design": {
+      "W1": "B35",
+      "W2": "none",
+      "W3": "none",
+      "W4": "none",
+      "W5": "none",
+      "W6": "H35",
+      "W7": "B30",
+      "W8": "H50"
+    }
+  },
+  "FL00792": {
+    "stock_min": 620,
+    "custom_min": 620,
+    "design": {
+      "W1": "B25",
+      "W2": "B35",
+      "W3": "none",
+      "W4": "none",
+      "W5": "none",
+      "W6": "none",
+      "W7": "B35",
+      "W8": "none"
+    }
+  },
+  "FL00631": {
+    "stock_min": 848,
+    "custom_min": 811,
+    "design": {
+      "W1": "H55",
+      "W2": "none",
+      "W3": "none",
+      "W4": "H60",
+      "W5": "H65",
+      "W6": "H65",
+      "W7": "H60",
+      "W8": "none"
+    }
+  },
+  "FL00781": {
+    "stock_min": 1080,
+    "custom_min": 1065,
+    "design": {
+      "W1": "B20",
+      "W2": "none",
+      "W3": "B30",
+      "W4": "none",
+      "W5": "H40",
+      "W6": "none",
+      "W7": "B30",
+      "W8": "none"
+    }
+  },
+  "FL00741": {
+    "stock_min": 1034,
+    "custom_min": 932,
+    "design": {
+      "W1": "L35",
+      "W2": "none",
+      "W3": "H50",
+      "W4": "H50",
+      "W5": "none",
+      "W6": "none",
+      "W7": "B35",
+      "W8": "H45"
+    }
+  },
+  "FL00423": {
+    "stock_min": 934,
+    "custom_min": 884,
+    "design": {
+      "W1": "H50",
+      "W2": "none",
+      "W3": "none",
+      "W4": "none",
+      "W5": "B30",
+      "W6": "B35",
+      "W7": "B35",
+      "W8": "none"
+    }
+  },
+  "FL00470": {
+    "stock_min": 589,
+    "custom_min": 583,
+    "design": {
+      "W1": "H75",
+      "W2": "B35",
+      "W3": "none",
+      "W4": "none",
+      "W5": "none",
+      "W6": "B30",
+      "W7": "none",
+      "W8": "none"
+    }
+  },
+  "FL00999": {
+    "stock_min": 1011,
+    "custom_min": 977,
+    "design": {
+      "W1": "none",
+      "W2": "H30",
+      "W3": "none",
+      "W4": "B35",
+      "W5": "none",
+      "W6": "H80",
+      "W7": "none",
+      "W8": "H65"
+    }
+  },
+  "FL00717": {
+    "stock_min": 758,
+    "custom_min": 739,
+    "design": {
+      "W1": "none",
+      "W2": "B30",
+      "W3": "B35",
+      "W4": "none",
+      "W5": "none",
+      "W6": "none",
+      "W7": "none",
+      "W8": "B35"
+    }
+  },
+  "FL00366": {
+    "stock_min": 1012,
+    "custom_min": 951,
+    "design": {
+      "W1": "none",
+      "W2": "H85",
+      "W3": "none",
+      "W4": "H85",
+      "W5": "none",
+      "W6": "H60",
+      "W7": "none",
+      "W8": "H85"
+    }
+  },
+  "FL00330": {
+    "stock_min": 930,
+    "custom_min": 916,
+    "design": {
+      "W1": "none",
+      "W2": "none",
+      "W3": "none",
+      "W4": "H95",
+      "W5": "none",
+      "W6": "H65",
+      "W7": "H55",
+      "W8": "B35"
+    }
+  },
+  "FL00959": {
+    "stock_min": 933,
+    "custom_min": 863,
+    "design": {
+      "W1": "none",
+      "W2": "R50",
+      "W3": "H65",
+      "W4": "H70",
+      "W5": "none",
+      "W6": "H70",
+      "W7": "R50",
+      "W8": "none"
+    }
+  },
+  "FL00162": {
+    "stock_min": 878,
+    "custom_min": 859,
+    "design": {
+      "W1": "none",
+      "W2": "none",
+      "W3": "none",
+      "W4": "B35",
+      "W5": "L20",
+      "W6": "none",
+      "W7": "L50",
+      "W8": "B35"
+    }
+  },
+  "FL00357": {
+    "stock_min": 896,
+    "custom_min": 896,
+    "design": {
+      "W1": "none",
+      "W2": "none",
+      "W3": "none",
+      "W4": "none",
+      "W5": "B35",
+      "W6": "none",
+      "W7": "H65",
+      "W8": "B35"
+    }
+  },
+  "FL00905": {
+    "stock_min": 813,
+    "custom_min": 791,
+    "design": {
+      "W1": "none",
+      "W2": "H65",
+      "W3": "none",
+      "W4": "none",
+      "W5": "H65",
+      "W6": "none",
+      "W7": "H90",
+      "W8": "H85"
+    }
+  },
+  "FL00964": {
+    "stock_min": 857,
+    "custom_min": 835,
+    "design": {
+      "W1": "none",
+      "W2": "none",
+      "W3": "none",
+      "W4": "B35",
+      "W5": "H70",
+      "W6": "B35",
+      "W7": "H40",
+      "W8": "none"
+    }
+  },
+  "FL00270": {
+    "stock_min": 863,
+    "custom_min": 831,
+    "design": {
+      "W1": "none",
+      "W2": "H45",
+      "W3": "none",
+      "W4": "H25",
+      "W5": "none",
+      "W6": "B30",
+      "W7": "none",
+      "W8": "B35"
+    }
+  },
+  "FL01158": {
+    "stock_min": 658,
+    "custom_min": 615,
+    "design": {
+      "W1": "none",
+      "W2": "R30",
+      "W3": "none",
+      "W4": "B20",
+      "W5": "none",
+      "W6": "H55",
+      "W7": "R35",
+      "W8": "H40"
+    }
+  },
+  "FL00827": {
+    "stock_min": 721,
+    "custom_min": 702,
+    "design": {
+      "W1": "H65",
+      "W2": "H30",
+      "W3": "H95",
+      "W4": "B30",
+      "W5": "none",
+      "W6": "none",
+      "W7": "none",
+      "W8": "none"
+    }
+  },
+  "FL01264": {
+    "stock_min": 682,
+    "custom_min": 658,
+    "design": {
+      "W1": "none",
+      "W2": "none",
+      "W3": "none",
+      "W4": "B35",
+      "W5": "none",
+      "W6": "none",
+      "W7": "B35",
+      "W8": "H80"
+    }
+  }
+}
