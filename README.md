@@ -4,6 +4,23 @@
 
 目前是**两处工程、六道关联开发题**。Loenen 管网和多伦多 DA 200 教室来自公开数据，预算、初稿、投诉和条件变更由程序构造。适合开发与回归测试，不能据此估算跨城市或跨建筑泛化。
 
+## 下载数据
+
+在仓库根目录运行以下命令（Python 3.10–3.12）。已安装项目时只需执行 `edf fetch`。
+
+```bash
+python -m pip install -e .
+edf fetch
+```
+
+六道开发题共用三份原始数据，下载到 `data/raw/`，约 152 MB。数据来自 [荷兰 Loenen 排水工程](https://doi.org/10.4121/0562e37c-5af7-41d1-9679-61880878eb46.v1)、[多伦多教室光谱采光资料](https://doi.org/10.4121/88f4eefd-cac9-4a0d-8b04-2c0e471b4128.v1) 和 [Toronto CWEC 气象](https://energyplus-weather.s3.amazonaws.com/north_and_central_america_wmo_region_4/CAN/ON/CAN_ON_Toronto.716240_CWEC/CAN_ON_Toronto.716240_CWEC.epw)。直接运行 `edf build` 也会自动下载。
+
+多地点实验另用 [瑞士住宅平面数据](https://huggingface.co/datasets/philippds/modified-swiss-dwellings-enriched)、[苏黎世气象数据](https://climate.onebuilding.org/WMO_Region_6_Europe/CHE_Switzerland/ZH_Zurich/CHE_ZH_Zurich.Affoltern.066640_TMYx.2009-2023.zip) 和 [SWMMCanada 管网](https://github.com/Zhonghao1995/SWMMCanada)。需要时另运行下面这条命令，文件会保存到 `data/batch/raw/`。
+
+```bash
+python -c "from pathlib import Path; from edf.batch.sources import fetch; fetch(Path.cwd(), 'light'); fetch(Path.cwd(), 'water')"
+```
+
 ## 直接试用
 
 在项目根目录执行。当前工作区已装好依赖并生成题包。换到新机器时请先按下一节安装。
@@ -32,7 +49,6 @@ python scripts/replay.py --jobs 3
 pytest -q
 ```
 
-- `edf fetch` 单独下载并核验三份原件。`edf build` 也包含此步骤。原件已存在且哈希匹配时可离线运行。
 - `edf build --domain water` 或 `edf build --domain light` 仅构建一个领域。普通构建可复用已校验的出题对照。`--fresh` 会重新编译、重新模拟全部对照并覆盖相应开发题。请在构建结束后再验题。
 - `edf --root /path/to/run build` 可另选数据与产物根目录。验证时也传入同一个 `--root`。配套回归脚本和集成测试使用本仓库下的默认目录。
 - `pytest -q` 做快速检查，缺少题包时跳过对应的集成测试。`python scripts/replay.py --jobs 3` 对六题各重算一个可行解和一个合法反例，再对两份额外方案重算。查看[逐题复算结果](reports/replay.md)和[机器可读摘要](reports/replay.json)。测试还会从本机回执对应的原生文件复核指标。
@@ -64,4 +80,4 @@ pytest -q
 - `build/private/` 保存对照、参考解、反例和校验记录。`build/runs/<ID>/<运行编号>/` 保存每次验收的 receipt.json 及原生证据。代码、examples、reports 和这些内部目录均留在评测端。重放记录的路径指向产生它的本地运行。
 - 当前假设评测端文件可信。受限的 JSON 输入、独立进程和哈希检查用于限制提交范围及检测误改。对外部署仍需账户隔离、资源配额与访问控制。
 
-数据来源为 [荷兰 Loenen 排水工程](https://doi.org/10.4121/0562e37c-5af7-41d1-9679-61880878eb46.v1)、[多伦多教室光谱采光资料](https://doi.org/10.4121/88f4eefd-cac9-4a0d-8b04-2c0e471b4128.v1) 和 [Toronto CWEC 气象](https://energyplus-weather.s3.amazonaws.com/north_and_central_america_wmo_region_4/CAN/ON/CAN_ON_Toronto.716240_CWEC/CAN_ON_Toronto.716240_CWEC.epw)。数据和大型产物在本地保留，Git 忽略这些目录。模拟结论只适用于给定工程假设，未经现场校准与施工审查。
+数据和大型产物在本地保留，Git 忽略这些目录。模拟结论只适用于给定工程假设，未经现场校准与施工审查。
