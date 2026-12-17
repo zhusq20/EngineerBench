@@ -70,7 +70,7 @@ def write_summary(report):
         f"本次 {len(rows)} 次独立复算中，{n} 次符合预期。生成时间为 {report['time']}。",
         "每道题都用两个合法方案重跑。正例应达标，反例应未达标。还要求每项测量结果与出题对照一致。两份额外方案未参与出题。",
         "",
-        "雨洪列给出 1 s 和 0.5 s 两档的合流溢流量。采光列给出两档采样达到 300 lx 的桌面点时。直晒列取 0.25 阈值。仅 D2 测量指定视点的眩光。点击判定可查本地回执。",
+        "雨洪列给出 1 s 和 0.5 s 两档的合流溢流量。采光列给出两档采样达到 300 lx 的桌面点时。直晒列取 0.25 阈值。仅 D2 测量指定视点的眩光。本地回执路径见 [replay.json](replay.json) 中的 `receipt` 字段。",
         "",
         "| 题号 | 提交 | 判定 | 符合预期 | 溢流量 (m³) | 采光 (点时) | 直晒 (点时) | DGP | 模拟用时 (s) |",
         "|---|---|---|---|---|---|---|---|---|",
@@ -83,7 +83,7 @@ def write_summary(report):
         sun = m["sun_hours"][1] if "sun_hours" in m else "—"
         ok = "是" if row["ok"] else "否"
         header.append(
-            f"| {row['id']} | {names[row['case']]} | [{row['status']}](../{row['receipt']}) | {ok} | {cs} | {lux} | {sun} | {m.get('dgp', '—')} | {row['seconds']} |"
+            f"| {row['id']} | {names[row['case']]} | {row['status']} | {ok} | {cs} | {lux} | {sun} | {m.get('dgp', '—')} | {row['seconds']} |"
         )
     header.extend(
         [

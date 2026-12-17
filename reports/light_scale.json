@@ -1,0 +1,103 @@
+{
+  "domain": "light",
+  "created": "2026-12-17T01:07:40.559102+00:00",
+  "stats": {
+    "id": 5372,
+    "site_id": 1130,
+    "building_id": 2550,
+    "plan_id": 5372,
+    "eligible_use": 56339,
+    "one_external_window": 37819,
+    "rectangular": 27209,
+    "sites_with_room": 1025
+  },
+  "input_sites": 1025,
+  "accepted_sites": 995,
+  "tasks": 2747,
+  "replays": 5494,
+  "task_types": {
+    "H": 940,
+    "F": 842,
+    "L": 965
+  },
+  "unmatched": [
+    "CH00044",
+    "CH00107",
+    "CH00194",
+    "CH00386",
+    "CH00554",
+    "CH00555",
+    "CH00584",
+    "CH00589",
+    "CH00671",
+    "CH00690",
+    "CH00752",
+    "CH01049",
+    "CH01218",
+    "CH01852",
+    "CH01875",
+    "CH01876",
+    "CH01913",
+    "CH02175",
+    "CH02269",
+    "CH03335",
+    "CH03964",
+    "CH03999",
+    "CH04077",
+    "CH04237",
+    "CH10308",
+    "CH10869",
+    "CH11092",
+    "CH11487",
+    "CH11664",
+    "CH11892"
+  ],
+  "errors": {},
+  "rejected": {
+    "UNVERIFIED illumination settings disagree": 59
+  },
+  "elapsed_s": 121.68,
+  "signature": {
+    "versions": {
+      "numpy": "2.2.6",
+      "pyradiance": "1.3.1",
+      "shapely": "2.1.2",
+      "pyarrow": "19.0.1"
+    },
+    "code": {
+      "runner.py": "9af6e1bd40d832a1bccad6fba29178fb09a23454dc49f2015d7f173b481f4618",
+      "sources.py": "e4bb8cfef87d7a458953946bcc87f7bce38bc729e8d1c6396639062d63c4867b",
+      "dwellings.py": "6b28455628d19c9de8c264860df686214b45dad1c67b4996509eea854c12b126",
+      "solar.py": "a998d8be5d3fc8bcad6dc93025c4e133e8d21c83f31306d28ec6196877c4908a",
+      "../sky.rad": "2c326b15304b7797ce565931971e78fb01c1204087088ebcbc420599b3a954cd",
+      "../light.py": "83ee05e695be77b058bbb8cba3611630137f53fca7ef705c3645c345d6dcae99"
+    },
+    "inputs": {
+      "train.parquet": {
+        "url": "https://huggingface.co/datasets/philippds/modified-swiss-dwellings-enriched/resolve/fcf10091b7f8133a984cd5eb7778d48579f87673/geometries/train-00000-of-00001.parquet",
+        "sha256": "39e7ef663a8f03642a35dda02210af02cd9673e0e10c663a13aca92f9f150d53"
+      },
+      "test.parquet": {
+        "url": "https://huggingface.co/datasets/philippds/modified-swiss-dwellings-enriched/resolve/fcf10091b7f8133a984cd5eb7778d48579f87673/geometries/test-00000-of-00001.parquet",
+        "sha256": "307fb472cf92fe01d15d58141e967117ef6a8a41bf5ec8181614298719a1a67b"
+      },
+      "zh.zip": {
+        "url": "https://climate.onebuilding.org/WMO_Region_6_Europe/CHE_Switzerland/ZH_Zurich/CHE_ZH_Zurich.Affoltern.066640_TMYx.2009-2023.zip",
+        "sha256": "bea51f1ef7d45d669c4294bf233f88ababa6fff37c6334aff62a5f0197b8f267"
+      }
+    }
+  },
+  "assets": {
+    "sky.rad": "2c326b15304b7797ce565931971e78fb01c1204087088ebcbc420599b3a954cd",
+    "weather.epw": "da3080bece54c41ab3021ed09eba7e268064bcbae64203a0f8ac81ca7ae340ec",
+    "weather.wea": "0d8a58675ec996ccbb416e9b73f4a4f9fa04ea213bcc867feb09d1bab05e4c93",
+    "year.smx": "2c7be0eb91225fc248c66c1f0ac17b3a0b74667ff53900cb49197113d5ed5dcf",
+    "suns.rad": "544b5ad53a52808062a50bc0dec27c1800a73b0721f81162edd979741418ab58"
+  },
+  "catalog_sha256": "fd353e5e66fe52c42cf4c2310a2b7e4f7c15306694a65d5143abba136d9495b8",
+  "evidence": {
+    "evidence.zip": "433f50b6a981b2afacea57f3ec13eec0c9559834023757d91577ceda83cdf7b3",
+    "qualifications.jsonl": "9409894d3130a9c820083c1a62cdc6d3723bab278d5d2c122b235f393eac8465",
+    "controls.jsonl": "281fcb494c2b48107aa6e9e5c37280f8ab2a0cc78fe0857fa363f34afc238595"
+  }
+}

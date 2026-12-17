@@ -1,9 +1,10 @@
 """Select one measured, nearly rectangular, exterior-window room per Swiss site."""
 
-from collections import defaultdict, Counter
+from collections import Counter, defaultdict
+
 import numpy as np
-import pyarrow.parquet as pq
 import pyarrow as pa
+import pyarrow.parquet as pq
 import shapely as sh
 
 

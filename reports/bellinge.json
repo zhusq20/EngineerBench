@@ -1,0 +1,30 @@
+{
+  "status": "excluded",
+  "doi": "10.11583/DTU.12513428.v2",
+  "sha256": "fe07d487925cef647d1657def9c6316f952c9ae75304d28f2e1798d5dd8a646b",
+  "model": "BellingeSWMM_v021_nopervious.inp",
+  "interval": "2019-08-13 00:00 to 12:00",
+  "max_trials": 80,
+  "minimum_step_s": 0.05,
+  "threads": 1,
+  "routing_steps_s": {
+    "b0.5": {
+      "report_sha256": "29d662ba8006fb9a4c16004031c78dcc7f212ed707f245162c93f0c28a8c4e10",
+      "input_sha256": "0d3fe708f79b7765d3e5be2ffc102235a313584abcb91852b68b576141d64151",
+      "nonconverging_pct": 33.77,
+      "errors_pct": [
+        -0.037,
+        0.187
+      ]
+    },
+    "b1": {
+      "report_sha256": "39336dde57e012414eed3820b75f4c4c1accf2ec02f1953e99ef803c988c5d07",
+      "input_sha256": "0d651b039d5421eb31f7746bd98e537321a9e7ffb37bf64b8baf8ea4ac63f802",
+      "nonconverging_pct": 51.25,
+      "errors_pct": [
+        -0.037,
+        0.109
+      ]
+    }
+  }
+}

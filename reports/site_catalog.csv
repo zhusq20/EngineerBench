@@ -1,0 +1,1028 @@
+domain,site,model_basis,country,source_reference,tasks,count
+water,Loenen,native_network,NL,Loenen,R1 R2 R3,3
+light,Toronto,native_room,CA,DA 200,D1 D2 D3,3
+water,CAABBOTSFORD,municipal_reach,CA,abbotsford,CAABBOTSFORD-V CAABBOTSFORD-R CAABBOTSFORD-P,3
+water,CABARRIE,municipal_reach,CA,barrie,CABARRIE-V CABARRIE-R CABARRIE-P,3
+water,CABURNABY,municipal_reach,CA,burnaby,CABURNABY-V CABURNABY-R CABURNABY-P,3
+water,CACHILLIWACK,municipal_reach,CA,chilliwack,CACHILLIWACK-V CACHILLIWACK-R CACHILLIWACK-P,3
+water,CACOQUITLAM,municipal_reach,CA,coquitlam,CACOQUITLAM-V CACOQUITLAM-R CACOQUITLAM-P,3
+water,CADELTA,municipal_reach,CA,delta,CADELTA-V CADELTA-R CADELTA-P,3
+water,CAKAMLOOPS,municipal_reach,CA,kamloops,CAKAMLOOPS-V CAKAMLOOPS-R CAKAMLOOPS-P,3
+water,CAKINGSTON,municipal_reach,CA,kingston,CAKINGSTON-V CAKINGSTON-R CAKINGSTON-P,3
+water,CAKITCHENER,municipal_reach,CA,kitchener,CAKITCHENER-V CAKITCHENER-R CAKITCHENER-P,3
+water,CALANGLEY,municipal_reach,CA,langley,CALANGLEY-V CALANGLEY-R CALANGLEY-P,3
+water,CALONDON,municipal_reach,CA,london,CALONDON-V CALONDON-R CALONDON-P,3
+water,CAMONCTON,municipal_reach,CA,moncton,CAMONCTON-V CAMONCTON-R CAMONCTON-P,3
+water,CANANAIMO,municipal_reach,CA,nanaimo,CANANAIMO-V CANANAIMO-R CANANAIMO-P,3
+water,CANEWWESTMINSTER,municipal_reach,CA,newwestminster,CANEWWESTMINSTER-V CANEWWESTMINSTER-R CANEWWESTMINSTER-P,3
+water,CANORTHVANDISTRICT,municipal_reach,CA,northvandistrict,CANORTHVANDISTRICT-V CANORTHVANDISTRICT-R CANORTHVANDISTRICT-P,3
+water,CAOTTAWA,municipal_reach,CA,ottawa,CAOTTAWA-V CAOTTAWA-R CAOTTAWA-P,3
+water,CAPENTICTON,municipal_reach,CA,penticton,CAPENTICTON-V CAPENTICTON-R CAPENTICTON-P,3
+water,CAPETERBOROUGH,municipal_reach,CA,peterborough,CAPETERBOROUGH-V CAPETERBOROUGH-R CAPETERBOROUGH-P,3
+water,CAPORTCOQUITLAM,municipal_reach,CA,portcoquitlam,CAPORTCOQUITLAM-V CAPORTCOQUITLAM-R CAPORTCOQUITLAM-P,3
+water,CAREGINA,municipal_reach,CA,regina,CAREGINA-V CAREGINA-R CAREGINA-P,3
+water,CASARNIA,municipal_reach,CA,sarnia,CASARNIA-P,1
+water,CASASKATOON,municipal_reach,CA,saskatoon,CASASKATOON-V CASASKATOON-R CASASKATOON-P,3
+water,CASTRATHCONA,municipal_reach,CA,strathcona,CASTRATHCONA-V CASTRATHCONA-R CASTRATHCONA-P,3
+water,CASUDBURY,municipal_reach,CA,sudbury,CASUDBURY-V CASUDBURY-R CASUDBURY-P,3
+water,CATORONTO,municipal_reach,CA,toronto,CATORONTO-V CATORONTO-R CATORONTO-P,3
+water,CAWATERLOO,municipal_reach,CA,waterloo,CAWATERLOO-V CAWATERLOO-R CAWATERLOO-P,3
+water,CAWHITBY,municipal_reach,CA,whitby,CAWHITBY-V CAWHITBY-R CAWHITBY-P,3
+water,CAWHITEROCK,municipal_reach,CA,whiterock,CAWHITEROCK-V CAWHITEROCK-R CAWHITEROCK-P,3
+water,CAWINDSOR,municipal_reach,CA,windsor,CAWINDSOR-V CAWINDSOR-R CAWINDSOR-P,3
+water,NLTUINDORP,native_network,NL,Tuindorp,NLTUINDORP-V NLTUINDORP-P,2
+light,CH00017,reconstructed_room,CH,building-247,CH00017-H CH00017-F CH00017-L,3
+light,CH00020,reconstructed_room,CH,building-250,CH00020-L,1
+light,CH00021,reconstructed_room,CH,building-251,CH00021-H CH00021-F CH00021-L,3
+light,CH00022,reconstructed_room,CH,building-253,CH00022-H CH00022-F CH00022-L,3
+light,CH00025,reconstructed_room,CH,building-256,CH00025-H CH00025-F CH00025-L,3
+light,CH00026,reconstructed_room,CH,building-257,CH00026-H CH00026-F CH00026-L,3
+light,CH00028,reconstructed_room,CH,building-259,CH00028-H CH00028-F CH00028-L,3
+light,CH00030,reconstructed_room,CH,building-262,CH00030-H CH00030-L,2
+light,CH00031,reconstructed_room,CH,building-263,CH00031-H CH00031-L,2
+light,CH00040,reconstructed_room,CH,building-3064,CH00040-H CH00040-F CH00040-L,3
+light,CH00045,reconstructed_room,CH,building-287,CH00045-H CH00045-L,2
+light,CH00058,reconstructed_room,CH,building-304,CH00058-H CH00058-L,2
+light,CH00061,reconstructed_room,CH,building-3418,CH00061-H CH00061-F CH00061-L,3
+light,CH00062,reconstructed_room,CH,building-308,CH00062-H CH00062-F CH00062-L,3
+light,CH00064,reconstructed_room,CH,building-115,CH00064-H CH00064-F CH00064-L,3
+light,CH00067,reconstructed_room,CH,building-118,CH00067-H CH00067-F CH00067-L,3
+light,CH00070,reconstructed_room,CH,building-21,CH00070-H CH00070-F CH00070-L,3
+light,CH00071,reconstructed_room,CH,building-105,CH00071-H CH00071-F CH00071-L,3
+light,CH00072,reconstructed_room,CH,building-22,CH00072-H CH00072-F CH00072-L,3
+light,CH00073,reconstructed_room,CH,building-12,CH00073-H CH00073-F CH00073-L,3
+light,CH00074,reconstructed_room,CH,building-28,CH00074-H CH00074-F CH00074-L,3
+light,CH00075,reconstructed_room,CH,building-130,CH00075-H CH00075-F CH00075-L,3
+light,CH00076,reconstructed_room,CH,building-35,CH00076-H CH00076-F CH00076-L,3
+light,CH00077,reconstructed_room,CH,building-15,CH00077-H CH00077-L,2
+light,CH00078,reconstructed_room,CH,building-33,CH00078-H CH00078-F CH00078-L,3
+light,CH00079,reconstructed_room,CH,building-8,CH00079-H CH00079-F CH00079-L,3
+light,CH00080,reconstructed_room,CH,building-101,CH00080-H CH00080-F CH00080-L,3
+light,CH00081,reconstructed_room,CH,building-116,CH00081-H CH00081-F CH00081-L,3
+light,CH00082,reconstructed_room,CH,building-30,CH00082-H CH00082-F CH00082-L,3
+light,CH00083,reconstructed_room,CH,building-113,CH00083-H CH00083-F CH00083-L,3
+light,CH00086,reconstructed_room,CH,building-72,CH00086-H CH00086-F CH00086-L,3
+light,CH00088,reconstructed_room,CH,building-127,CH00088-H CH00088-F CH00088-L,3
+light,CH00089,reconstructed_room,CH,building-180,CH00089-H CH00089-F CH00089-L,3
+light,CH00091,reconstructed_room,CH,building-157,CH00091-H CH00091-F CH00091-L,3
+light,CH00092,reconstructed_room,CH,building-68,CH00092-H CH00092-F CH00092-L,3
+light,CH00093,reconstructed_room,CH,building-53,CH00093-H CH00093-L,2
+light,CH00094,reconstructed_room,CH,building-109,CH00094-L,1
+light,CH00097,reconstructed_room,CH,building-52,CH00097-F CH00097-L,2
+light,CH00098,reconstructed_room,CH,building-187,CH00098-H CH00098-F,2
+light,CH00099,reconstructed_room,CH,building-88,CH00099-H CH00099-F CH00099-L,3
+light,CH00100,reconstructed_room,CH,building-171,CH00100-H CH00100-F CH00100-L,3
+light,CH00102,reconstructed_room,CH,building-66,CH00102-H CH00102-F CH00102-L,3
+light,CH00104,reconstructed_room,CH,building-39,CH00104-H CH00104-F CH00104-L,3
+light,CH00105,reconstructed_room,CH,building-16,CH00105-H CH00105-F CH00105-L,3
+light,CH00106,reconstructed_room,CH,building-92,CH00106-H CH00106-L,2
+light,CH00108,reconstructed_room,CH,building-60,CH00108-H CH00108-L,2
+light,CH00109,reconstructed_room,CH,building-178,CH00109-H CH00109-F CH00109-L,3
+light,CH00111,reconstructed_room,CH,building-111,CH00111-H CH00111-L,2
+light,CH00112,reconstructed_room,CH,building-148,CH00112-H CH00112-L,2
+light,CH00115,reconstructed_room,CH,building-106,CH00115-H CH00115-F CH00115-L,3
+light,CH00116,reconstructed_room,CH,building-48,CH00116-H CH00116-F CH00116-L,3
+light,CH00118,reconstructed_room,CH,building-208,CH00118-H CH00118-F CH00118-L,3
+light,CH00119,reconstructed_room,CH,building-91,CH00119-H CH00119-F CH00119-L,3
+light,CH00121,reconstructed_room,CH,building-34,CH00121-H CH00121-F CH00121-L,3
+light,CH00122,reconstructed_room,CH,building-9,CH00122-H CH00122-F CH00122-L,3
+light,CH00123,reconstructed_room,CH,building-117,CH00123-H CH00123-F CH00123-L,3
+light,CH00125,reconstructed_room,CH,building-31,CH00125-H CH00125-F CH00125-L,3
+light,CH00128,reconstructed_room,CH,building-125,CH00128-H CH00128-F CH00128-L,3
+light,CH00130,reconstructed_room,CH,building-47,CH00130-H CH00130-F CH00130-L,3
+light,CH00131,reconstructed_room,CH,building-210,CH00131-H CH00131-F CH00131-L,3
+light,CH00132,reconstructed_room,CH,building-81,CH00132-H CH00132-F CH00132-L,3
+light,CH00133,reconstructed_room,CH,building-155,CH00133-H CH00133-F CH00133-L,3
+light,CH00134,reconstructed_room,CH,building-161,CH00134-H CH00134-F CH00134-L,3
+light,CH00136,reconstructed_room,CH,building-27,CH00136-H CH00136-F CH00136-L,3
+light,CH00138,reconstructed_room,CH,building-139,CH00138-H CH00138-F CH00138-L,3
+light,CH00140,reconstructed_room,CH,building-17722,CH00140-H CH00140-F CH00140-L,3
+light,CH00143,reconstructed_room,CH,building-83,CH00143-H CH00143-F CH00143-L,3
+light,CH00144,reconstructed_room,CH,building-99,CH00144-H CH00144-F CH00144-L,3
+light,CH00145,reconstructed_room,CH,building-312,CH00145-H CH00145-F CH00145-L,3
+light,CH00151,reconstructed_room,CH,building-318,CH00151-F CH00151-L,2
+light,CH00156,reconstructed_room,CH,building-322,CH00156-H CH00156-F CH00156-L,3
+light,CH00157,reconstructed_room,CH,building-323,CH00157-H CH00157-F CH00157-L,3
+light,CH00158,reconstructed_room,CH,building-324,CH00158-H CH00158-F CH00158-L,3
+light,CH00159,reconstructed_room,CH,building-326,CH00159-H CH00159-F CH00159-L,3
+light,CH00160,reconstructed_room,CH,building-328,CH00160-H CH00160-F CH00160-L,3
+light,CH00161,reconstructed_room,CH,building-329,CH00161-H CH00161-L,2
+light,CH00162,reconstructed_room,CH,building-330,CH00162-H CH00162-F CH00162-L,3
+light,CH00164,reconstructed_room,CH,building-332,CH00164-H CH00164-F CH00164-L,3
+light,CH00165,reconstructed_room,CH,building-333,CH00165-H CH00165-F CH00165-L,3
+light,CH00166,reconstructed_room,CH,building-334,CH00166-H CH00166-L,2
+light,CH00172,reconstructed_room,CH,building-356,CH00172-H CH00172-L,2
+light,CH00181,reconstructed_room,CH,building-368,CH00181-H CH00181-F CH00181-L,3
+light,CH00198,reconstructed_room,CH,building-2783,CH00198-H CH00198-F CH00198-L,3
+light,CH00199,reconstructed_room,CH,building-388,CH00199-H CH00199-F CH00199-L,3
+light,CH00203,reconstructed_room,CH,building-3168,CH00203-H CH00203-F CH00203-L,3
+light,CH00205,reconstructed_room,CH,building-394,CH00205-F CH00205-L,2
+light,CH00206,reconstructed_room,CH,building-395,CH00206-H CH00206-L,2
+light,CH00207,reconstructed_room,CH,building-396,CH00207-H CH00207-F CH00207-L,3
+light,CH00208,reconstructed_room,CH,building-397,CH00208-H CH00208-F CH00208-L,3
+light,CH00210,reconstructed_room,CH,building-399,CH00210-H CH00210-F CH00210-L,3
+light,CH00211,reconstructed_room,CH,building-400,CH00211-H CH00211-F CH00211-L,3
+light,CH00213,reconstructed_room,CH,building-402,CH00213-H CH00213-F CH00213-L,3
+light,CH00214,reconstructed_room,CH,building-403,CH00214-H CH00214-L,2
+light,CH00215,reconstructed_room,CH,building-404,CH00215-H CH00215-F CH00215-L,3
+light,CH00220,reconstructed_room,CH,building-409,CH00220-F CH00220-L,2
+light,CH00221,reconstructed_room,CH,building-410,CH00221-H CH00221-F CH00221-L,3
+light,CH00223,reconstructed_room,CH,building-412,CH00223-H CH00223-F CH00223-L,3
+light,CH00225,reconstructed_room,CH,building-414,CH00225-H CH00225-L,2
+light,CH00227,reconstructed_room,CH,building-416,CH00227-H CH00227-F CH00227-L,3
+light,CH00228,reconstructed_room,CH,building-419,CH00228-H CH00228-F CH00228-L,3
+light,CH00229,reconstructed_room,CH,building-421,CH00229-H CH00229-F CH00229-L,3
+light,CH00230,reconstructed_room,CH,building-424,CH00230-H CH00230-F CH00230-L,3
+light,CH00231,reconstructed_room,CH,building-429,CH00231-H CH00231-L,2
+light,CH00233,reconstructed_room,CH,building-431,CH00233-F CH00233-L,2
+light,CH00235,reconstructed_room,CH,building-433,CH00235-H CH00235-F CH00235-L,3
+light,CH00236,reconstructed_room,CH,building-436,CH00236-H CH00236-L,2
+light,CH00237,reconstructed_room,CH,building-437,CH00237-H CH00237-F CH00237-L,3
+light,CH00238,reconstructed_room,CH,building-438,CH00238-H CH00238-L,2
+light,CH00239,reconstructed_room,CH,building-439,CH00239-H CH00239-F CH00239-L,3
+light,CH00240,reconstructed_room,CH,building-441,CH00240-H CH00240-F CH00240-L,3
+light,CH00241,reconstructed_room,CH,building-442,CH00241-H CH00241-F CH00241-L,3
+light,CH00242,reconstructed_room,CH,building-444,CH00242-H CH00242-F CH00242-L,3
+light,CH00243,reconstructed_room,CH,building-446,CH00243-H CH00243-F,2
+light,CH00244,reconstructed_room,CH,building-448,CH00244-H CH00244-F CH00244-L,3
+light,CH00245,reconstructed_room,CH,building-451,CH00245-H CH00245-F CH00245-L,3
+light,CH00246,reconstructed_room,CH,building-452,CH00246-H CH00246-L,2
+light,CH00247,reconstructed_room,CH,building-454,CH00247-H CH00247-F CH00247-L,3
+light,CH00249,reconstructed_room,CH,building-458,CH00249-H CH00249-F CH00249-L,3
+light,CH00250,reconstructed_room,CH,building-459,CH00250-H CH00250-F CH00250-L,3
+light,CH00251,reconstructed_room,CH,building-460,CH00251-H CH00251-F CH00251-L,3
+light,CH00253,reconstructed_room,CH,building-462,CH00253-H CH00253-F CH00253-L,3
+light,CH00254,reconstructed_room,CH,building-463,CH00254-H CH00254-F CH00254-L,3
+light,CH00255,reconstructed_room,CH,building-464,CH00255-H CH00255-F CH00255-L,3
+light,CH00257,reconstructed_room,CH,building-466,CH00257-H CH00257-L,2
+light,CH00258,reconstructed_room,CH,building-469,CH00258-H CH00258-F CH00258-L,3
+light,CH00260,reconstructed_room,CH,building-472,CH00260-H CH00260-F CH00260-L,3
+light,CH00261,reconstructed_room,CH,building-473,CH00261-H CH00261-F CH00261-L,3
+light,CH00262,reconstructed_room,CH,building-474,CH00262-H CH00262-F CH00262-L,3
+light,CH00263,reconstructed_room,CH,building-475,CH00263-H CH00263-F CH00263-L,3
+light,CH00264,reconstructed_room,CH,building-476,CH00264-H CH00264-F,2
+light,CH00265,reconstructed_room,CH,building-477,CH00265-H CH00265-F CH00265-L,3
+light,CH00266,reconstructed_room,CH,building-478,CH00266-H CH00266-L,2
+light,CH00267,reconstructed_room,CH,building-480,CH00267-H CH00267-L,2
+light,CH00268,reconstructed_room,CH,building-481,CH00268-H CH00268-F CH00268-L,3
+light,CH00269,reconstructed_room,CH,building-482,CH00269-F,1
+light,CH00270,reconstructed_room,CH,building-486,CH00270-H CH00270-F CH00270-L,3
+light,CH00271,reconstructed_room,CH,building-489,CH00271-H CH00271-F CH00271-L,3
+light,CH00272,reconstructed_room,CH,building-490,CH00272-H CH00272-F CH00272-L,3
+light,CH00273,reconstructed_room,CH,building-495,CH00273-H CH00273-F CH00273-L,3
+light,CH00274,reconstructed_room,CH,building-499,CH00274-L,1
+light,CH00275,reconstructed_room,CH,building-502,CH00275-H CH00275-F CH00275-L,3
+light,CH00276,reconstructed_room,CH,building-504,CH00276-H CH00276-F CH00276-L,3
+light,CH00277,reconstructed_room,CH,building-505,CH00277-H CH00277-F CH00277-L,3
+light,CH00278,reconstructed_room,CH,building-509,CH00278-H CH00278-F CH00278-L,3
+light,CH00279,reconstructed_room,CH,building-517,CH00279-H CH00279-F CH00279-L,3
+light,CH00280,reconstructed_room,CH,building-518,CH00280-H CH00280-F CH00280-L,3
+light,CH00281,reconstructed_room,CH,building-521,CH00281-H CH00281-F CH00281-L,3
+light,CH00284,reconstructed_room,CH,building-526,CH00284-H CH00284-L,2
+light,CH00285,reconstructed_room,CH,building-527,CH00285-H CH00285-F CH00285-L,3
+light,CH00286,reconstructed_room,CH,building-529,CH00286-H CH00286-F CH00286-L,3
+light,CH00287,reconstructed_room,CH,building-531,CH00287-H CH00287-F CH00287-L,3
+light,CH00288,reconstructed_room,CH,building-530,CH00288-H CH00288-F CH00288-L,3
+light,CH00289,reconstructed_room,CH,building-534,CH00289-H CH00289-F CH00289-L,3
+light,CH00290,reconstructed_room,CH,building-538,CH00290-H CH00290-F CH00290-L,3
+light,CH00291,reconstructed_room,CH,building-541,CH00291-H CH00291-L,2
+light,CH00292,reconstructed_room,CH,building-547,CH00292-H CH00292-F CH00292-L,3
+light,CH00294,reconstructed_room,CH,building-554,CH00294-H CH00294-F CH00294-L,3
+light,CH00295,reconstructed_room,CH,building-557,CH00295-H CH00295-L,2
+light,CH00296,reconstructed_room,CH,building-562,CH00296-H CH00296-F CH00296-L,3
+light,CH00297,reconstructed_room,CH,building-561,CH00297-H CH00297-F CH00297-L,3
+light,CH00298,reconstructed_room,CH,building-565,CH00298-H CH00298-F CH00298-L,3
+light,CH00299,reconstructed_room,CH,building-567,CH00299-H CH00299-L,2
+light,CH00300,reconstructed_room,CH,building-573,CH00300-H CH00300-L,2
+light,CH00301,reconstructed_room,CH,building-575,CH00301-H CH00301-F CH00301-L,3
+light,CH00302,reconstructed_room,CH,building-580,CH00302-H CH00302-F CH00302-L,3
+light,CH00303,reconstructed_room,CH,building-585,CH00303-H CH00303-F CH00303-L,3
+light,CH00304,reconstructed_room,CH,building-601,CH00304-H CH00304-F CH00304-L,3
+light,CH00305,reconstructed_room,CH,building-599,CH00305-L,1
+light,CH00306,reconstructed_room,CH,building-609,CH00306-H CH00306-F CH00306-L,3
+light,CH00307,reconstructed_room,CH,building-610,CH00307-H CH00307-F CH00307-L,3
+light,CH00308,reconstructed_room,CH,building-611,CH00308-H CH00308-F CH00308-L,3
+light,CH00309,reconstructed_room,CH,building-614,CH00309-H CH00309-F CH00309-L,3
+light,CH00310,reconstructed_room,CH,building-618,CH00310-F CH00310-L,2
+light,CH00311,reconstructed_room,CH,building-623,CH00311-H CH00311-F CH00311-L,3
+light,CH00312,reconstructed_room,CH,building-625,CH00312-H CH00312-F CH00312-L,3
+light,CH00313,reconstructed_room,CH,building-2921,CH00313-H CH00313-L,2
+light,CH00314,reconstructed_room,CH,building-638,CH00314-H CH00314-F CH00314-L,3
+light,CH00315,reconstructed_room,CH,building-639,CH00315-H CH00315-F CH00315-L,3
+light,CH00317,reconstructed_room,CH,building-646,CH00317-H CH00317-F CH00317-L,3
+light,CH00318,reconstructed_room,CH,building-648,CH00318-H CH00318-F CH00318-L,3
+light,CH00319,reconstructed_room,CH,building-649,CH00319-H CH00319-F CH00319-L,3
+light,CH00320,reconstructed_room,CH,building-650,CH00320-H CH00320-F CH00320-L,3
+light,CH00325,reconstructed_room,CH,building-662,CH00325-H CH00325-F CH00325-L,3
+light,CH00326,reconstructed_room,CH,building-658,CH00326-H CH00326-F CH00326-L,3
+light,CH00327,reconstructed_room,CH,building-665,CH00327-H CH00327-F CH00327-L,3
+light,CH00328,reconstructed_room,CH,building-668,CH00328-H CH00328-F CH00328-L,3
+light,CH00329,reconstructed_room,CH,building-669,CH00329-H CH00329-F CH00329-L,3
+light,CH00330,reconstructed_room,CH,building-674,CH00330-H CH00330-L,2
+light,CH00331,reconstructed_room,CH,building-686,CH00331-H CH00331-L,2
+light,CH00332,reconstructed_room,CH,building-689,CH00332-H CH00332-F CH00332-L,3
+light,CH00333,reconstructed_room,CH,building-692,CH00333-H CH00333-F CH00333-L,3
+light,CH00334,reconstructed_room,CH,building-700,CH00334-H CH00334-F CH00334-L,3
+light,CH00336,reconstructed_room,CH,building-707,CH00336-H CH00336-L,2
+light,CH00337,reconstructed_room,CH,building-708,CH00337-H CH00337-F CH00337-L,3
+light,CH00339,reconstructed_room,CH,building-713,CH00339-H CH00339-F CH00339-L,3
+light,CH00340,reconstructed_room,CH,building-718,CH00340-H CH00340-F CH00340-L,3
+light,CH00341,reconstructed_room,CH,building-720,CH00341-H CH00341-F CH00341-L,3
+light,CH00342,reconstructed_room,CH,building-721,CH00342-H CH00342-F CH00342-L,3
+light,CH00344,reconstructed_room,CH,building-724,CH00344-H CH00344-F CH00344-L,3
+light,CH00345,reconstructed_room,CH,building-726,CH00345-H CH00345-F CH00345-L,3
+light,CH00346,reconstructed_room,CH,building-732,CH00346-H CH00346-F CH00346-L,3
+light,CH00348,reconstructed_room,CH,building-737,CH00348-H CH00348-L,2
+light,CH00349,reconstructed_room,CH,building-744,CH00349-H CH00349-F CH00349-L,3
+light,CH00350,reconstructed_room,CH,building-741,CH00350-H CH00350-F CH00350-L,3
+light,CH00351,reconstructed_room,CH,building-746,CH00351-H CH00351-F CH00351-L,3
+light,CH00352,reconstructed_room,CH,building-758,CH00352-H CH00352-F CH00352-L,3
+light,CH00353,reconstructed_room,CH,building-750,CH00353-H CH00353-F CH00353-L,3
+light,CH00354,reconstructed_room,CH,building-761,CH00354-H CH00354-F CH00354-L,3
+light,CH00355,reconstructed_room,CH,building-762,CH00355-H CH00355-F CH00355-L,3
+light,CH00356,reconstructed_room,CH,building-765,CH00356-H CH00356-F CH00356-L,3
+light,CH00357,reconstructed_room,CH,building-769,CH00357-H CH00357-F CH00357-L,3
+light,CH00358,reconstructed_room,CH,building-773,CH00358-H CH00358-F CH00358-L,3
+light,CH00361,reconstructed_room,CH,building-1021,CH00361-F,1
+light,CH00362,reconstructed_room,CH,building-792,CH00362-H CH00362-F CH00362-L,3
+light,CH00363,reconstructed_room,CH,building-794,CH00363-H CH00363-F CH00363-L,3
+light,CH00364,reconstructed_room,CH,building-796,CH00364-H CH00364-F CH00364-L,3
+light,CH00366,reconstructed_room,CH,building-806,CH00366-H CH00366-F CH00366-L,3
+light,CH00368,reconstructed_room,CH,building-817,CH00368-H CH00368-F CH00368-L,3
+light,CH00369,reconstructed_room,CH,building-821,CH00369-H CH00369-F CH00369-L,3
+light,CH00370,reconstructed_room,CH,building-824,CH00370-F CH00370-L,2
+light,CH00372,reconstructed_room,CH,building-827,CH00372-H CH00372-F CH00372-L,3
+light,CH00373,reconstructed_room,CH,building-828,CH00373-H CH00373-F CH00373-L,3
+light,CH00374,reconstructed_room,CH,building-829,CH00374-H CH00374-F CH00374-L,3
+light,CH00375,reconstructed_room,CH,building-830,CH00375-H CH00375-F CH00375-L,3
+light,CH00376,reconstructed_room,CH,building-831,CH00376-H CH00376-F CH00376-L,3
+light,CH00377,reconstructed_room,CH,building-834,CH00377-H CH00377-F CH00377-L,3
+light,CH00378,reconstructed_room,CH,building-835,CH00378-H CH00378-L,2
+light,CH00379,reconstructed_room,CH,building-837,CH00379-H CH00379-F CH00379-L,3
+light,CH00380,reconstructed_room,CH,building-838,CH00380-H CH00380-L,2
+light,CH00381,reconstructed_room,CH,building-840,CH00381-H CH00381-F CH00381-L,3
+light,CH00382,reconstructed_room,CH,building-844,CH00382-H CH00382-F CH00382-L,3
+light,CH00383,reconstructed_room,CH,building-846,CH00383-H CH00383-F CH00383-L,3
+light,CH00384,reconstructed_room,CH,building-899,CH00384-H CH00384-L,2
+light,CH00387,reconstructed_room,CH,building-918,CH00387-H CH00387-L,2
+light,CH00389,reconstructed_room,CH,building-930,CH00389-H CH00389-F CH00389-L,3
+light,CH00390,reconstructed_room,CH,building-2545,CH00390-H CH00390-F CH00390-L,3
+light,CH00391,reconstructed_room,CH,building-947,CH00391-H CH00391-F CH00391-L,3
+light,CH00392,reconstructed_room,CH,building-951,CH00392-H CH00392-F CH00392-L,3
+light,CH00398,reconstructed_room,CH,building-997,CH00398-H CH00398-F CH00398-L,3
+light,CH00399,reconstructed_room,CH,building-1000,CH00399-H CH00399-F CH00399-L,3
+light,CH00400,reconstructed_room,CH,building-1006,CH00400-H CH00400-L,2
+light,CH00401,reconstructed_room,CH,building-1017,CH00401-H CH00401-F CH00401-L,3
+light,CH00403,reconstructed_room,CH,building-1024,CH00403-H CH00403-F CH00403-L,3
+light,CH00405,reconstructed_room,CH,building-1032,CH00405-H CH00405-F CH00405-L,3
+light,CH00408,reconstructed_room,CH,building-1038,CH00408-H CH00408-F CH00408-L,3
+light,CH00412,reconstructed_room,CH,building-1050,CH00412-H CH00412-F CH00412-L,3
+light,CH00414,reconstructed_room,CH,building-1055,CH00414-H CH00414-F CH00414-L,3
+light,CH00416,reconstructed_room,CH,building-1058,CH00416-H CH00416-F CH00416-L,3
+light,CH00417,reconstructed_room,CH,building-1060,CH00417-H CH00417-F CH00417-L,3
+light,CH00418,reconstructed_room,CH,building-1079,CH00418-F CH00418-L,2
+light,CH00419,reconstructed_room,CH,building-1062,CH00419-H CH00419-F CH00419-L,3
+light,CH00420,reconstructed_room,CH,building-1064,CH00420-H CH00420-F CH00420-L,3
+light,CH00421,reconstructed_room,CH,building-1067,CH00421-H CH00421-F CH00421-L,3
+light,CH00422,reconstructed_room,CH,building-1068,CH00422-H CH00422-F CH00422-L,3
+light,CH00423,reconstructed_room,CH,building-1072,CH00423-H CH00423-F CH00423-L,3
+light,CH00424,reconstructed_room,CH,building-1074,CH00424-H CH00424-L,2
+light,CH00425,reconstructed_room,CH,building-1081,CH00425-H CH00425-F CH00425-L,3
+light,CH00426,reconstructed_room,CH,building-1083,CH00426-H CH00426-F CH00426-L,3
+light,CH00427,reconstructed_room,CH,building-1087,CH00427-H CH00427-L,2
+light,CH00429,reconstructed_room,CH,building-1090,CH00429-H CH00429-F CH00429-L,3
+light,CH00454,reconstructed_room,CH,building-1103,CH00454-H CH00454-F CH00454-L,3
+light,CH00455,reconstructed_room,CH,building-1104,CH00455-F,1
+light,CH00456,reconstructed_room,CH,building-1105,CH00456-H CH00456-F CH00456-L,3
+light,CH00457,reconstructed_room,CH,building-1106,CH00457-H CH00457-F CH00457-L,3
+light,CH00458,reconstructed_room,CH,building-1108,CH00458-H CH00458-F CH00458-L,3
+light,CH00459,reconstructed_room,CH,building-1110,CH00459-H CH00459-F CH00459-L,3
+light,CH00460,reconstructed_room,CH,building-1112,CH00460-H CH00460-F CH00460-L,3
+light,CH00467,reconstructed_room,CH,building-1117,CH00467-H CH00467-F CH00467-L,3
+light,CH00468,reconstructed_room,CH,building-1118,CH00468-H CH00468-F CH00468-L,3
+light,CH00469,reconstructed_room,CH,building-1119,CH00469-H CH00469-L,2
+light,CH00470,reconstructed_room,CH,building-1120,CH00470-H CH00470-F CH00470-L,3
+light,CH00471,reconstructed_room,CH,building-1121,CH00471-H CH00471-F CH00471-L,3
+light,CH00472,reconstructed_room,CH,building-1124,CH00472-H CH00472-F CH00472-L,3
+light,CH00477,reconstructed_room,CH,building-1128,CH00477-H CH00477-F CH00477-L,3
+light,CH00479,reconstructed_room,CH,building-1130,CH00479-H CH00479-F CH00479-L,3
+light,CH00484,reconstructed_room,CH,building-1141,CH00484-H CH00484-F CH00484-L,3
+light,CH00485,reconstructed_room,CH,building-1149,CH00485-H CH00485-L,2
+light,CH00487,reconstructed_room,CH,building-1160,CH00487-H CH00487-F CH00487-L,3
+light,CH00488,reconstructed_room,CH,building-1164,CH00488-H CH00488-L,2
+light,CH00489,reconstructed_room,CH,building-1171,CH00489-H CH00489-L,2
+light,CH00491,reconstructed_room,CH,building-1174,CH00491-H CH00491-F CH00491-L,3
+light,CH00492,reconstructed_room,CH,building-1175,CH00492-H CH00492-F CH00492-L,3
+light,CH00494,reconstructed_room,CH,building-1178,CH00494-H CH00494-F CH00494-L,3
+light,CH00495,reconstructed_room,CH,building-1179,CH00495-H CH00495-F CH00495-L,3
+light,CH00496,reconstructed_room,CH,building-1182,CH00496-H CH00496-F CH00496-L,3
+light,CH00497,reconstructed_room,CH,building-1183,CH00497-H CH00497-F CH00497-L,3
+light,CH00498,reconstructed_room,CH,building-1185,CH00498-H CH00498-F CH00498-L,3
+light,CH00499,reconstructed_room,CH,building-1186,CH00499-H CH00499-F CH00499-L,3
+light,CH00500,reconstructed_room,CH,building-1190,CH00500-H CH00500-F CH00500-L,3
+light,CH00502,reconstructed_room,CH,building-1193,CH00502-H CH00502-F CH00502-L,3
+light,CH00503,reconstructed_room,CH,building-1195,CH00503-H CH00503-F CH00503-L,3
+light,CH00526,reconstructed_room,CH,building-1212,CH00526-H CH00526-L,2
+light,CH00529,reconstructed_room,CH,building-1215,CH00529-H CH00529-F CH00529-L,3
+light,CH00530,reconstructed_room,CH,building-1214,CH00530-H CH00530-F CH00530-L,3
+light,CH00531,reconstructed_room,CH,building-1217,CH00531-H CH00531-F CH00531-L,3
+light,CH00532,reconstructed_room,CH,building-1219,CH00532-H CH00532-L,2
+light,CH00533,reconstructed_room,CH,building-1220,CH00533-H CH00533-F CH00533-L,3
+light,CH00534,reconstructed_room,CH,building-1224,CH00534-H CH00534-F CH00534-L,3
+light,CH00535,reconstructed_room,CH,building-1226,CH00535-H CH00535-F CH00535-L,3
+light,CH00536,reconstructed_room,CH,building-1229,CH00536-H CH00536-F,2
+light,CH00538,reconstructed_room,CH,building-1231,CH00538-H CH00538-F CH00538-L,3
+light,CH00539,reconstructed_room,CH,building-1234,CH00539-H CH00539-F CH00539-L,3
+light,CH00540,reconstructed_room,CH,building-1237,CH00540-H CH00540-F CH00540-L,3
+light,CH00541,reconstructed_room,CH,building-1235,CH00541-H CH00541-F CH00541-L,3
+light,CH00542,reconstructed_room,CH,building-1239,CH00542-H CH00542-L,2
+light,CH00543,reconstructed_room,CH,building-1241,CH00543-H CH00543-F CH00543-L,3
+light,CH00544,reconstructed_room,CH,building-1242,CH00544-H CH00544-L,2
+light,CH00546,reconstructed_room,CH,building-1252,CH00546-H CH00546-F CH00546-L,3
+light,CH00547,reconstructed_room,CH,building-1255,CH00547-H CH00547-F CH00547-L,3
+light,CH00559,reconstructed_room,CH,building-1267,CH00559-H CH00559-L,2
+light,CH00560,reconstructed_room,CH,building-1265,CH00560-H CH00560-F CH00560-L,3
+light,CH00562,reconstructed_room,CH,building-1279,CH00562-H CH00562-F CH00562-L,3
+light,CH00563,reconstructed_room,CH,building-1268,CH00563-H CH00563-F CH00563-L,3
+light,CH00564,reconstructed_room,CH,building-1272,CH00564-L,1
+light,CH00566,reconstructed_room,CH,building-1273,CH00566-H CH00566-L,2
+light,CH00568,reconstructed_room,CH,building-1276,CH00568-H CH00568-F CH00568-L,3
+light,CH00572,reconstructed_room,CH,building-1284,CH00572-H CH00572-F CH00572-L,3
+light,CH00574,reconstructed_room,CH,building-1287,CH00574-H CH00574-F CH00574-L,3
+light,CH00575,reconstructed_room,CH,building-3753,CH00575-H CH00575-F CH00575-L,3
+light,CH00578,reconstructed_room,CH,building-1292,CH00578-F CH00578-L,2
+light,CH00582,reconstructed_room,CH,building-1295,CH00582-F CH00582-L,2
+light,CH00585,reconstructed_room,CH,building-1301,CH00585-H CH00585-F CH00585-L,3
+light,CH00587,reconstructed_room,CH,building-1300,CH00587-H CH00587-F CH00587-L,3
+light,CH00599,reconstructed_room,CH,building-1314,CH00599-H CH00599-F CH00599-L,3
+light,CH00600,reconstructed_room,CH,building-1316,CH00600-H CH00600-F CH00600-L,3
+light,CH00610,reconstructed_room,CH,building-1324,CH00610-H CH00610-L,2
+light,CH00615,reconstructed_room,CH,building-1329,CH00615-H CH00615-F CH00615-L,3
+light,CH00624,reconstructed_room,CH,building-3315,CH00624-H CH00624-F CH00624-L,3
+light,CH00625,reconstructed_room,CH,building-1342,CH00625-H CH00625-F CH00625-L,3
+light,CH00627,reconstructed_room,CH,building-1349,CH00627-H CH00627-F,2
+light,CH00628,reconstructed_room,CH,building-1353,CH00628-H CH00628-F CH00628-L,3
+light,CH00629,reconstructed_room,CH,building-1356,CH00629-H CH00629-L,2
+light,CH00630,reconstructed_room,CH,building-1361,CH00630-H CH00630-F CH00630-L,3
+light,CH00631,reconstructed_room,CH,building-1375,CH00631-H CH00631-F CH00631-L,3
+light,CH00632,reconstructed_room,CH,building-1359,CH00632-H CH00632-F CH00632-L,3
+light,CH00633,reconstructed_room,CH,building-1368,CH00633-H CH00633-F CH00633-L,3
+light,CH00634,reconstructed_room,CH,building-2790,CH00634-H CH00634-L,2
+light,CH00635,reconstructed_room,CH,building-1371,CH00635-H CH00635-L,2
+light,CH00637,reconstructed_room,CH,building-1378,CH00637-H CH00637-F CH00637-L,3
+light,CH00638,reconstructed_room,CH,building-3373,CH00638-H CH00638-F CH00638-L,3
+light,CH00639,reconstructed_room,CH,building-3095,CH00639-H CH00639-F CH00639-L,3
+light,CH00640,reconstructed_room,CH,building-1387,CH00640-H CH00640-F CH00640-L,3
+light,CH00643,reconstructed_room,CH,building-3068,CH00643-H CH00643-L,2
+light,CH00644,reconstructed_room,CH,building-1389,CH00644-H CH00644-F CH00644-L,3
+light,CH00645,reconstructed_room,CH,building-1396,CH00645-H CH00645-F CH00645-L,3
+light,CH00646,reconstructed_room,CH,building-1392,CH00646-H CH00646-F CH00646-L,3
+light,CH00648,reconstructed_room,CH,building-1404,CH00648-H CH00648-F CH00648-L,3
+light,CH00649,reconstructed_room,CH,building-2946,CH00649-H CH00649-F CH00649-L,3
+light,CH00653,reconstructed_room,CH,building-3337,CH00653-H CH00653-F CH00653-L,3
+light,CH00654,reconstructed_room,CH,building-1408,CH00654-H CH00654-F CH00654-L,3
+light,CH00656,reconstructed_room,CH,building-1411,CH00656-H CH00656-F CH00656-L,3
+light,CH00657,reconstructed_room,CH,building-3090,CH00657-H CH00657-F CH00657-L,3
+light,CH00658,reconstructed_room,CH,building-1412,CH00658-H CH00658-F CH00658-L,3
+light,CH00664,reconstructed_room,CH,building-1418,CH00664-H CH00664-F CH00664-L,3
+light,CH00667,reconstructed_room,CH,building-1423,CH00667-H CH00667-F CH00667-L,3
+light,CH00668,reconstructed_room,CH,building-1427,CH00668-H CH00668-L,2
+light,CH00673,reconstructed_room,CH,building-1432,CH00673-H CH00673-L,2
+light,CH00674,reconstructed_room,CH,building-1435,CH00674-H CH00674-F CH00674-L,3
+light,CH00675,reconstructed_room,CH,building-1433,CH00675-H CH00675-L,2
+light,CH00676,reconstructed_room,CH,building-1436,CH00676-H CH00676-F CH00676-L,3
+light,CH00677,reconstructed_room,CH,building-1439,CH00677-H CH00677-F CH00677-L,3
+light,CH00680,reconstructed_room,CH,building-1441,CH00680-H CH00680-F CH00680-L,3
+light,CH00681,reconstructed_room,CH,building-1442,CH00681-H CH00681-F,2
+light,CH00682,reconstructed_room,CH,building-1447,CH00682-H CH00682-F CH00682-L,3
+light,CH00683,reconstructed_room,CH,building-1449,CH00683-H CH00683-F CH00683-L,3
+light,CH00684,reconstructed_room,CH,building-1451,CH00684-H CH00684-F CH00684-L,3
+light,CH00685,reconstructed_room,CH,building-2465,CH00685-H CH00685-F CH00685-L,3
+light,CH00686,reconstructed_room,CH,building-1453,CH00686-H,1
+light,CH00687,reconstructed_room,CH,building-1454,CH00687-H CH00687-F CH00687-L,3
+light,CH00688,reconstructed_room,CH,building-1461,CH00688-H CH00688-L,2
+light,CH00689,reconstructed_room,CH,building-1456,CH00689-H CH00689-F CH00689-L,3
+light,CH00691,reconstructed_room,CH,building-1458,CH00691-H CH00691-F CH00691-L,3
+light,CH00693,reconstructed_room,CH,building-1463,CH00693-H CH00693-F CH00693-L,3
+light,CH00695,reconstructed_room,CH,building-1470,CH00695-H CH00695-F CH00695-L,3
+light,CH00696,reconstructed_room,CH,building-1467,CH00696-H CH00696-F CH00696-L,3
+light,CH00698,reconstructed_room,CH,building-1469,CH00698-H CH00698-F CH00698-L,3
+light,CH00700,reconstructed_room,CH,building-1479,CH00700-H CH00700-F CH00700-L,3
+light,CH00702,reconstructed_room,CH,building-1485,CH00702-H CH00702-F CH00702-L,3
+light,CH00704,reconstructed_room,CH,building-2353,CH00704-H CH00704-F CH00704-L,3
+light,CH00705,reconstructed_room,CH,building-1500,CH00705-H CH00705-F CH00705-L,3
+light,CH00706,reconstructed_room,CH,building-1501,CH00706-H CH00706-F CH00706-L,3
+light,CH00707,reconstructed_room,CH,building-1502,CH00707-H CH00707-F CH00707-L,3
+light,CH00709,reconstructed_room,CH,building-1521,CH00709-H CH00709-F CH00709-L,3
+light,CH00710,reconstructed_room,CH,building-1638,CH00710-H CH00710-F CH00710-L,3
+light,CH00712,reconstructed_room,CH,building-1527,CH00712-H CH00712-F CH00712-L,3
+light,CH00713,reconstructed_room,CH,building-1530,CH00713-H CH00713-F CH00713-L,3
+light,CH00714,reconstructed_room,CH,building-1529,CH00714-H CH00714-F CH00714-L,3
+light,CH00715,reconstructed_room,CH,building-1532,CH00715-H CH00715-F CH00715-L,3
+light,CH00716,reconstructed_room,CH,building-2398,CH00716-H CH00716-F CH00716-L,3
+light,CH00717,reconstructed_room,CH,building-1535,CH00717-H CH00717-L,2
+light,CH00718,reconstructed_room,CH,building-1536,CH00718-H CH00718-F CH00718-L,3
+light,CH00719,reconstructed_room,CH,building-1540,CH00719-H CH00719-F CH00719-L,3
+light,CH00720,reconstructed_room,CH,building-1543,CH00720-H CH00720-L,2
+light,CH00721,reconstructed_room,CH,building-1544,CH00721-H CH00721-F CH00721-L,3
+light,CH00722,reconstructed_room,CH,building-3051,CH00722-H CH00722-F CH00722-L,3
+light,CH00723,reconstructed_room,CH,building-1552,CH00723-H CH00723-F CH00723-L,3
+light,CH00724,reconstructed_room,CH,building-1555,CH00724-H CH00724-F CH00724-L,3
+light,CH00725,reconstructed_room,CH,building-2148,CH00725-H CH00725-F CH00725-L,3
+light,CH00726,reconstructed_room,CH,building-1559,CH00726-H CH00726-F CH00726-L,3
+light,CH00727,reconstructed_room,CH,building-1563,CH00727-H CH00727-F CH00727-L,3
+light,CH00728,reconstructed_room,CH,building-1567,CH00728-H CH00728-F CH00728-L,3
+light,CH00729,reconstructed_room,CH,building-1575,CH00729-H CH00729-F CH00729-L,3
+light,CH00730,reconstructed_room,CH,building-1579,CH00730-H CH00730-F CH00730-L,3
+light,CH00733,reconstructed_room,CH,building-1582,CH00733-H CH00733-L,2
+light,CH00734,reconstructed_room,CH,building-1583,CH00734-H CH00734-L,2
+light,CH00735,reconstructed_room,CH,building-1587,CH00735-H CH00735-F CH00735-L,3
+light,CH00737,reconstructed_room,CH,building-3307,CH00737-H CH00737-F CH00737-L,3
+light,CH00739,reconstructed_room,CH,building-1609,CH00739-H CH00739-L,2
+light,CH00740,reconstructed_room,CH,building-1613,CH00740-H CH00740-F CH00740-L,3
+light,CH00741,reconstructed_room,CH,building-1628,CH00741-H CH00741-F CH00741-L,3
+light,CH00744,reconstructed_room,CH,building-18014,CH00744-H CH00744-F CH00744-L,3
+light,CH00745,reconstructed_room,CH,building-1634,CH00745-H CH00745-F CH00745-L,3
+light,CH00753,reconstructed_room,CH,building-1637,CH00753-H CH00753-F CH00753-L,3
+light,CH00758,reconstructed_room,CH,building-1648,CH00758-H CH00758-F CH00758-L,3
+light,CH00760,reconstructed_room,CH,building-1652,CH00760-H CH00760-F CH00760-L,3
+light,CH00761,reconstructed_room,CH,building-1650,CH00761-L,1
+light,CH00762,reconstructed_room,CH,building-1651,CH00762-H CH00762-L,2
+light,CH00763,reconstructed_room,CH,building-1653,CH00763-H CH00763-F CH00763-L,3
+light,CH00764,reconstructed_room,CH,building-1654,CH00764-H CH00764-F CH00764-L,3
+light,CH00765,reconstructed_room,CH,building-1658,CH00765-H CH00765-F CH00765-L,3
+light,CH00768,reconstructed_room,CH,building-1664,CH00768-H CH00768-F CH00768-L,3
+light,CH00769,reconstructed_room,CH,building-1667,CH00769-H CH00769-F CH00769-L,3
+light,CH00770,reconstructed_room,CH,building-2414,CH00770-H CH00770-F CH00770-L,3
+light,CH00772,reconstructed_room,CH,building-1671,CH00772-H CH00772-F CH00772-L,3
+light,CH00774,reconstructed_room,CH,building-1675,CH00774-H CH00774-L,2
+light,CH00775,reconstructed_room,CH,building-1677,CH00775-H CH00775-F CH00775-L,3
+light,CH00776,reconstructed_room,CH,building-1676,CH00776-H CH00776-F CH00776-L,3
+light,CH00777,reconstructed_room,CH,building-3175,CH00777-H CH00777-F CH00777-L,3
+light,CH00778,reconstructed_room,CH,building-1774,CH00778-H CH00778-F CH00778-L,3
+light,CH00779,reconstructed_room,CH,building-1775,CH00779-H CH00779-F CH00779-L,3
+light,CH00781,reconstructed_room,CH,building-1689,CH00781-H CH00781-F CH00781-L,3
+light,CH00784,reconstructed_room,CH,building-1699,CH00784-H CH00784-F CH00784-L,3
+light,CH00786,reconstructed_room,CH,building-1777,CH00786-H CH00786-F CH00786-L,3
+light,CH00788,reconstructed_room,CH,building-1714,CH00788-H CH00788-F CH00788-L,3
+light,CH00789,reconstructed_room,CH,building-1729,CH00789-H CH00789-F CH00789-L,3
+light,CH00790,reconstructed_room,CH,building-1731,CH00790-H CH00790-F CH00790-L,3
+light,CH00792,reconstructed_room,CH,building-1730,CH00792-H CH00792-F CH00792-L,3
+light,CH00794,reconstructed_room,CH,building-1735,CH00794-H CH00794-F CH00794-L,3
+light,CH00795,reconstructed_room,CH,building-1738,CH00795-H CH00795-F CH00795-L,3
+light,CH00796,reconstructed_room,CH,building-1737,CH00796-H CH00796-L,2
+light,CH00797,reconstructed_room,CH,building-1741,CH00797-H CH00797-F CH00797-L,3
+light,CH00798,reconstructed_room,CH,building-1742,CH00798-H CH00798-L,2
+light,CH00799,reconstructed_room,CH,building-1745,CH00799-H CH00799-F CH00799-L,3
+light,CH00821,reconstructed_room,CH,building-1748,CH00821-H CH00821-F CH00821-L,3
+light,CH00824,reconstructed_room,CH,building-2379,CH00824-H CH00824-F CH00824-L,3
+light,CH00825,reconstructed_room,CH,building-2395,CH00825-H CH00825-F CH00825-L,3
+light,CH00827,reconstructed_room,CH,building-1756,CH00827-H CH00827-F CH00827-L,3
+light,CH00828,reconstructed_room,CH,building-2973,CH00828-H CH00828-F CH00828-L,3
+light,CH00832,reconstructed_room,CH,building-1761,CH00832-H CH00832-F CH00832-L,3
+light,CH00834,reconstructed_room,CH,building-1763,CH00834-F CH00834-L,2
+light,CH00835,reconstructed_room,CH,building-1764,CH00835-H CH00835-F CH00835-L,3
+light,CH00839,reconstructed_room,CH,building-1765,CH00839-H CH00839-F CH00839-L,3
+light,CH00846,reconstructed_room,CH,building-1781,CH00846-H CH00846-F CH00846-L,3
+light,CH00847,reconstructed_room,CH,building-1782,CH00847-H CH00847-F,2
+light,CH00848,reconstructed_room,CH,building-1792,CH00848-H CH00848-F CH00848-L,3
+light,CH00849,reconstructed_room,CH,building-1801,CH00849-H CH00849-F CH00849-L,3
+light,CH00850,reconstructed_room,CH,building-1803,CH00850-H CH00850-F CH00850-L,3
+light,CH00852,reconstructed_room,CH,building-2030,CH00852-H CH00852-F CH00852-L,3
+light,CH00853,reconstructed_room,CH,building-1813,CH00853-H CH00853-L,2
+light,CH00855,reconstructed_room,CH,building-1808,CH00855-H CH00855-F CH00855-L,3
+light,CH00857,reconstructed_room,CH,building-1818,CH00857-H CH00857-F CH00857-L,3
+light,CH00858,reconstructed_room,CH,building-2032,CH00858-H CH00858-F CH00858-L,3
+light,CH00859,reconstructed_room,CH,building-1823,CH00859-H CH00859-F CH00859-L,3
+light,CH00861,reconstructed_room,CH,building-1827,CH00861-H CH00861-F CH00861-L,3
+light,CH00862,reconstructed_room,CH,building-1825,CH00862-H CH00862-F CH00862-L,3
+light,CH00865,reconstructed_room,CH,building-1832,CH00865-H CH00865-F CH00865-L,3
+light,CH00867,reconstructed_room,CH,building-1831,CH00867-H CH00867-L,2
+light,CH00868,reconstructed_room,CH,building-1842,CH00868-H CH00868-F CH00868-L,3
+light,CH00869,reconstructed_room,CH,building-1834,CH00869-H CH00869-F CH00869-L,3
+light,CH00870,reconstructed_room,CH,building-1869,CH00870-H CH00870-F CH00870-L,3
+light,CH00872,reconstructed_room,CH,building-1836,CH00872-H CH00872-F CH00872-L,3
+light,CH00873,reconstructed_room,CH,building-1847,CH00873-H CH00873-F CH00873-L,3
+light,CH00874,reconstructed_room,CH,building-1857,CH00874-H CH00874-L,2
+light,CH00875,reconstructed_room,CH,building-1853,CH00875-H CH00875-F CH00875-L,3
+light,CH00876,reconstructed_room,CH,building-1860,CH00876-H CH00876-F CH00876-L,3
+light,CH00877,reconstructed_room,CH,building-1871,CH00877-H CH00877-F CH00877-L,3
+light,CH00879,reconstructed_room,CH,building-1872,CH00879-L,1
+light,CH00880,reconstructed_room,CH,building-1877,CH00880-H CH00880-F CH00880-L,3
+light,CH00881,reconstructed_room,CH,building-1886,CH00881-H CH00881-F CH00881-L,3
+light,CH00883,reconstructed_room,CH,building-1883,CH00883-H CH00883-F CH00883-L,3
+light,CH00884,reconstructed_room,CH,building-1885,CH00884-H CH00884-F CH00884-L,3
+light,CH00887,reconstructed_room,CH,building-1896,CH00887-H CH00887-F CH00887-L,3
+light,CH00888,reconstructed_room,CH,building-1897,CH00888-H CH00888-F CH00888-L,3
+light,CH00889,reconstructed_room,CH,building-1898,CH00889-H CH00889-F CH00889-L,3
+light,CH00891,reconstructed_room,CH,building-1900,CH00891-H CH00891-F CH00891-L,3
+light,CH00892,reconstructed_room,CH,building-1901,CH00892-F CH00892-L,2
+light,CH00893,reconstructed_room,CH,building-1904,CH00893-H CH00893-F CH00893-L,3
+light,CH00894,reconstructed_room,CH,building-1910,CH00894-H CH00894-F CH00894-L,3
+light,CH00895,reconstructed_room,CH,building-1912,CH00895-H CH00895-F CH00895-L,3
+light,CH00896,reconstructed_room,CH,building-1913,CH00896-H CH00896-F CH00896-L,3
+light,CH00897,reconstructed_room,CH,building-1970,CH00897-H CH00897-F CH00897-L,3
+light,CH00898,reconstructed_room,CH,building-1914,CH00898-H CH00898-F CH00898-L,3
+light,CH00900,reconstructed_room,CH,building-1919,CH00900-H CH00900-F CH00900-L,3
+light,CH00901,reconstructed_room,CH,building-1921,CH00901-H CH00901-F CH00901-L,3
+light,CH00902,reconstructed_room,CH,building-1922,CH00902-H CH00902-F CH00902-L,3
+light,CH00903,reconstructed_room,CH,building-1923,CH00903-H CH00903-F CH00903-L,3
+light,CH00905,reconstructed_room,CH,building-1924,CH00905-H CH00905-F CH00905-L,3
+light,CH00911,reconstructed_room,CH,building-1930,CH00911-H CH00911-F CH00911-L,3
+light,CH00912,reconstructed_room,CH,building-1949,CH00912-H CH00912-F CH00912-L,3
+light,CH00913,reconstructed_room,CH,building-1933,CH00913-H CH00913-F CH00913-L,3
+light,CH00914,reconstructed_room,CH,building-1947,CH00914-H CH00914-F CH00914-L,3
+light,CH00915,reconstructed_room,CH,building-1939,CH00915-H CH00915-F CH00915-L,3
+light,CH00919,reconstructed_room,CH,building-1945,CH00919-H CH00919-F CH00919-L,3
+light,CH00922,reconstructed_room,CH,building-1952,CH00922-H CH00922-F CH00922-L,3
+light,CH00923,reconstructed_room,CH,building-1954,CH00923-H CH00923-L,2
+light,CH00924,reconstructed_room,CH,building-1956,CH00924-H CH00924-F,2
+light,CH00925,reconstructed_room,CH,building-1957,CH00925-H CH00925-F CH00925-L,3
+light,CH00926,reconstructed_room,CH,building-1958,CH00926-H CH00926-F CH00926-L,3
+light,CH00929,reconstructed_room,CH,building-1959,CH00929-H CH00929-F CH00929-L,3
+light,CH00933,reconstructed_room,CH,building-1966,CH00933-H CH00933-F CH00933-L,3
+light,CH00934,reconstructed_room,CH,building-1967,CH00934-H CH00934-L,2
+light,CH00935,reconstructed_room,CH,building-1968,CH00935-H CH00935-F CH00935-L,3
+light,CH00936,reconstructed_room,CH,building-1976,CH00936-H CH00936-F CH00936-L,3
+light,CH00937,reconstructed_room,CH,building-1977,CH00937-H CH00937-F CH00937-L,3
+light,CH00938,reconstructed_room,CH,building-1978,CH00938-H CH00938-F CH00938-L,3
+light,CH00939,reconstructed_room,CH,building-1979,CH00939-H CH00939-F CH00939-L,3
+light,CH00940,reconstructed_room,CH,building-1980,CH00940-H CH00940-F CH00940-L,3
+light,CH00941,reconstructed_room,CH,building-1984,CH00941-H CH00941-F CH00941-L,3
+light,CH00942,reconstructed_room,CH,building-1982,CH00942-H CH00942-F CH00942-L,3
+light,CH00943,reconstructed_room,CH,building-1985,CH00943-H CH00943-F CH00943-L,3
+light,CH00944,reconstructed_room,CH,building-1986,CH00944-H CH00944-F CH00944-L,3
+light,CH00949,reconstructed_room,CH,building-1991,CH00949-H CH00949-F CH00949-L,3
+light,CH00951,reconstructed_room,CH,building-2003,CH00951-H CH00951-F CH00951-L,3
+light,CH00952,reconstructed_room,CH,building-1994,CH00952-H CH00952-F CH00952-L,3
+light,CH00954,reconstructed_room,CH,building-1998,CH00954-H CH00954-F CH00954-L,3
+light,CH00955,reconstructed_room,CH,building-2000,CH00955-H CH00955-F CH00955-L,3
+light,CH00956,reconstructed_room,CH,building-2007,CH00956-H CH00956-F CH00956-L,3
+light,CH00959,reconstructed_room,CH,building-2017,CH00959-H CH00959-F CH00959-L,3
+light,CH00961,reconstructed_room,CH,building-2020,CH00961-H CH00961-F CH00961-L,3
+light,CH00963,reconstructed_room,CH,building-2023,CH00963-H CH00963-F CH00963-L,3
+light,CH00964,reconstructed_room,CH,building-2445,CH00964-H CH00964-F CH00964-L,3
+light,CH00965,reconstructed_room,CH,building-2024,CH00965-H CH00965-F CH00965-L,3
+light,CH00966,reconstructed_room,CH,building-2026,CH00966-H CH00966-F CH00966-L,3
+light,CH00967,reconstructed_room,CH,building-2027,CH00967-H CH00967-F CH00967-L,3
+light,CH00968,reconstructed_room,CH,building-2029,CH00968-H CH00968-F CH00968-L,3
+light,CH00969,reconstructed_room,CH,building-2040,CH00969-H CH00969-F CH00969-L,3
+light,CH00970,reconstructed_room,CH,building-2037,CH00970-H CH00970-F CH00970-L,3
+light,CH00971,reconstructed_room,CH,building-2034,CH00971-H CH00971-F CH00971-L,3
+light,CH00972,reconstructed_room,CH,building-2041,CH00972-H CH00972-F CH00972-L,3
+light,CH00973,reconstructed_room,CH,building-2043,CH00973-H CH00973-L,2
+light,CH00974,reconstructed_room,CH,building-2046,CH00974-H CH00974-F CH00974-L,3
+light,CH00976,reconstructed_room,CH,building-2048,CH00976-H CH00976-F CH00976-L,3
+light,CH00977,reconstructed_room,CH,building-2049,CH00977-H CH00977-F CH00977-L,3
+light,CH00979,reconstructed_room,CH,building-2054,CH00979-H CH00979-F CH00979-L,3
+light,CH00981,reconstructed_room,CH,building-2057,CH00981-H CH00981-F CH00981-L,3
+light,CH00982,reconstructed_room,CH,building-2061,CH00982-H CH00982-F CH00982-L,3
+light,CH00983,reconstructed_room,CH,building-2062,CH00983-F,1
+light,CH00984,reconstructed_room,CH,building-2063,CH00984-H CH00984-F CH00984-L,3
+light,CH00985,reconstructed_room,CH,building-2065,CH00985-H CH00985-L,2
+light,CH00986,reconstructed_room,CH,building-2066,CH00986-H CH00986-F CH00986-L,3
+light,CH00987,reconstructed_room,CH,building-2067,CH00987-H CH00987-F CH00987-L,3
+light,CH00989,reconstructed_room,CH,building-2070,CH00989-H CH00989-L,2
+light,CH00990,reconstructed_room,CH,building-2071,CH00990-H CH00990-F CH00990-L,3
+light,CH00991,reconstructed_room,CH,building-2072,CH00991-H CH00991-F CH00991-L,3
+light,CH00992,reconstructed_room,CH,building-2073,CH00992-H CH00992-F CH00992-L,3
+light,CH00994,reconstructed_room,CH,building-2075,CH00994-H CH00994-F CH00994-L,3
+light,CH00995,reconstructed_room,CH,building-2076,CH00995-H CH00995-F CH00995-L,3
+light,CH00996,reconstructed_room,CH,building-2077,CH00996-H CH00996-F CH00996-L,3
+light,CH00997,reconstructed_room,CH,building-2080,CH00997-H CH00997-F CH00997-L,3
+light,CH00998,reconstructed_room,CH,building-2079,CH00998-H CH00998-F CH00998-L,3
+light,CH00999,reconstructed_room,CH,building-2081,CH00999-H CH00999-F CH00999-L,3
+light,CH01000,reconstructed_room,CH,building-2082,CH01000-H CH01000-F CH01000-L,3
+light,CH01001,reconstructed_room,CH,building-2083,CH01001-H CH01001-F CH01001-L,3
+light,CH01002,reconstructed_room,CH,building-2084,CH01002-H CH01002-F CH01002-L,3
+light,CH01005,reconstructed_room,CH,building-2087,CH01005-H CH01005-F CH01005-L,3
+light,CH01006,reconstructed_room,CH,building-2088,CH01006-H CH01006-F CH01006-L,3
+light,CH01007,reconstructed_room,CH,building-2089,CH01007-H CH01007-F CH01007-L,3
+light,CH01009,reconstructed_room,CH,building-2091,CH01009-H CH01009-F CH01009-L,3
+light,CH01010,reconstructed_room,CH,building-2092,CH01010-H CH01010-F CH01010-L,3
+light,CH01014,reconstructed_room,CH,building-2093,CH01014-H CH01014-F CH01014-L,3
+light,CH01015,reconstructed_room,CH,building-2113,CH01015-H CH01015-F CH01015-L,3
+light,CH01016,reconstructed_room,CH,building-2095,CH01016-H CH01016-L,2
+light,CH01017,reconstructed_room,CH,building-2096,CH01017-H CH01017-L,2
+light,CH01019,reconstructed_room,CH,building-2098,CH01019-H CH01019-F CH01019-L,3
+light,CH01020,reconstructed_room,CH,building-2100,CH01020-L,1
+light,CH01021,reconstructed_room,CH,building-2101,CH01021-H CH01021-L,2
+light,CH01022,reconstructed_room,CH,building-2102,CH01022-H CH01022-F CH01022-L,3
+light,CH01023,reconstructed_room,CH,building-2103,CH01023-F CH01023-L,2
+light,CH01024,reconstructed_room,CH,building-2108,CH01024-H CH01024-F CH01024-L,3
+light,CH01025,reconstructed_room,CH,building-2109,CH01025-H CH01025-F CH01025-L,3
+light,CH01026,reconstructed_room,CH,building-2110,CH01026-H CH01026-F CH01026-L,3
+light,CH01028,reconstructed_room,CH,building-2114,CH01028-H CH01028-F CH01028-L,3
+light,CH01029,reconstructed_room,CH,building-2116,CH01029-H CH01029-F CH01029-L,3
+light,CH01030,reconstructed_room,CH,building-2119,CH01030-H CH01030-F CH01030-L,3
+light,CH01032,reconstructed_room,CH,building-2124,CH01032-F CH01032-L,2
+light,CH01035,reconstructed_room,CH,building-2127,CH01035-H CH01035-L,2
+light,CH01037,reconstructed_room,CH,building-2129,CH01037-F CH01037-L,2
+light,CH01038,reconstructed_room,CH,building-2130,CH01038-H CH01038-L,2
+light,CH01039,reconstructed_room,CH,building-2131,CH01039-H CH01039-F CH01039-L,3
+light,CH01040,reconstructed_room,CH,building-2139,CH01040-H CH01040-F CH01040-L,3
+light,CH01041,reconstructed_room,CH,building-2143,CH01041-H CH01041-F CH01041-L,3
+light,CH01042,reconstructed_room,CH,building-2144,CH01042-H CH01042-F CH01042-L,3
+light,CH01043,reconstructed_room,CH,building-2145,CH01043-H CH01043-L,2
+light,CH01044,reconstructed_room,CH,building-3371,CH01044-H CH01044-F CH01044-L,3
+light,CH01045,reconstructed_room,CH,building-2151,CH01045-H CH01045-F CH01045-L,3
+light,CH01046,reconstructed_room,CH,building-2153,CH01046-H CH01046-F CH01046-L,3
+light,CH01050,reconstructed_room,CH,building-2156,CH01050-H CH01050-F,2
+light,CH01051,reconstructed_room,CH,building-2157,CH01051-H CH01051-F CH01051-L,3
+light,CH01052,reconstructed_room,CH,building-2158,CH01052-H CH01052-F CH01052-L,3
+light,CH01053,reconstructed_room,CH,building-2159,CH01053-H CH01053-F CH01053-L,3
+light,CH01054,reconstructed_room,CH,building-2161,CH01054-H CH01054-F CH01054-L,3
+light,CH01055,reconstructed_room,CH,building-2170,CH01055-H CH01055-L,2
+light,CH01056,reconstructed_room,CH,building-2171,CH01056-H CH01056-F CH01056-L,3
+light,CH01058,reconstructed_room,CH,building-2173,CH01058-H CH01058-F CH01058-L,3
+light,CH01060,reconstructed_room,CH,building-2175,CH01060-H CH01060-F CH01060-L,3
+light,CH01061,reconstructed_room,CH,building-2176,CH01061-H CH01061-F CH01061-L,3
+light,CH01062,reconstructed_room,CH,building-2178,CH01062-H CH01062-L,2
+light,CH01063,reconstructed_room,CH,building-2181,CH01063-H CH01063-F CH01063-L,3
+light,CH01064,reconstructed_room,CH,building-2182,CH01064-H CH01064-F CH01064-L,3
+light,CH01066,reconstructed_room,CH,building-2186,CH01066-H CH01066-F CH01066-L,3
+light,CH01067,reconstructed_room,CH,building-2190,CH01067-H CH01067-F CH01067-L,3
+light,CH01068,reconstructed_room,CH,building-2191,CH01068-H CH01068-F CH01068-L,3
+light,CH01069,reconstructed_room,CH,building-2192,CH01069-H CH01069-F CH01069-L,3
+light,CH01070,reconstructed_room,CH,building-2193,CH01070-H CH01070-F CH01070-L,3
+light,CH01071,reconstructed_room,CH,building-2194,CH01071-H CH01071-F CH01071-L,3
+light,CH01073,reconstructed_room,CH,building-2197,CH01073-H CH01073-F CH01073-L,3
+light,CH01074,reconstructed_room,CH,building-2198,CH01074-H CH01074-L,2
+light,CH01076,reconstructed_room,CH,building-2210,CH01076-H CH01076-F CH01076-L,3
+light,CH01077,reconstructed_room,CH,building-2200,CH01077-H CH01077-F CH01077-L,3
+light,CH01078,reconstructed_room,CH,building-2201,CH01078-H CH01078-F CH01078-L,3
+light,CH01079,reconstructed_room,CH,building-2202,CH01079-H CH01079-L,2
+light,CH01081,reconstructed_room,CH,building-2206,CH01081-H CH01081-F CH01081-L,3
+light,CH01082,reconstructed_room,CH,building-2209,CH01082-H CH01082-L,2
+light,CH01085,reconstructed_room,CH,building-2213,CH01085-H CH01085-F CH01085-L,3
+light,CH01086,reconstructed_room,CH,building-2214,CH01086-H CH01086-F CH01086-L,3
+light,CH01087,reconstructed_room,CH,building-2215,CH01087-F,1
+light,CH01088,reconstructed_room,CH,building-2216,CH01088-F CH01088-L,2
+light,CH01089,reconstructed_room,CH,building-2217,CH01089-H CH01089-F CH01089-L,3
+light,CH01090,reconstructed_room,CH,building-2219,CH01090-H CH01090-F CH01090-L,3
+light,CH01091,reconstructed_room,CH,building-2222,CH01091-H CH01091-F CH01091-L,3
+light,CH01092,reconstructed_room,CH,building-2223,CH01092-H CH01092-F CH01092-L,3
+light,CH01093,reconstructed_room,CH,building-2224,CH01093-H CH01093-F CH01093-L,3
+light,CH01094,reconstructed_room,CH,building-2226,CH01094-H CH01094-F CH01094-L,3
+light,CH01095,reconstructed_room,CH,building-2228,CH01095-H CH01095-F CH01095-L,3
+light,CH01096,reconstructed_room,CH,building-2229,CH01096-H CH01096-F CH01096-L,3
+light,CH01098,reconstructed_room,CH,building-2234,CH01098-H CH01098-F CH01098-L,3
+light,CH01099,reconstructed_room,CH,building-2236,CH01099-H CH01099-F CH01099-L,3
+light,CH01100,reconstructed_room,CH,building-2238,CH01100-H CH01100-F CH01100-L,3
+light,CH01102,reconstructed_room,CH,building-2242,CH01102-H CH01102-F CH01102-L,3
+light,CH01103,reconstructed_room,CH,building-2243,CH01103-H CH01103-F CH01103-L,3
+light,CH01104,reconstructed_room,CH,building-2244,CH01104-H CH01104-F CH01104-L,3
+light,CH01105,reconstructed_room,CH,building-2245,CH01105-H CH01105-F CH01105-L,3
+light,CH01106,reconstructed_room,CH,building-2246,CH01106-H CH01106-F CH01106-L,3
+light,CH01107,reconstructed_room,CH,building-2247,CH01107-H CH01107-F CH01107-L,3
+light,CH01109,reconstructed_room,CH,building-2249,CH01109-H CH01109-F CH01109-L,3
+light,CH01110,reconstructed_room,CH,building-2250,CH01110-H CH01110-F CH01110-L,3
+light,CH01112,reconstructed_room,CH,building-2252,CH01112-H CH01112-F CH01112-L,3
+light,CH01113,reconstructed_room,CH,building-2253,CH01113-H CH01113-F CH01113-L,3
+light,CH01114,reconstructed_room,CH,building-2255,CH01114-H CH01114-F CH01114-L,3
+light,CH01115,reconstructed_room,CH,building-2256,CH01115-H CH01115-F CH01115-L,3
+light,CH01116,reconstructed_room,CH,building-2257,CH01116-H CH01116-F CH01116-L,3
+light,CH01117,reconstructed_room,CH,building-2259,CH01117-H CH01117-F CH01117-L,3
+light,CH01118,reconstructed_room,CH,building-2261,CH01118-H CH01118-F CH01118-L,3
+light,CH01119,reconstructed_room,CH,building-2262,CH01119-H CH01119-F CH01119-L,3
+light,CH01120,reconstructed_room,CH,building-2263,CH01120-F CH01120-L,2
+light,CH01121,reconstructed_room,CH,building-2264,CH01121-F,1
+light,CH01122,reconstructed_room,CH,building-2265,CH01122-H CH01122-F CH01122-L,3
+light,CH01123,reconstructed_room,CH,building-2266,CH01123-H CH01123-F CH01123-L,3
+light,CH01124,reconstructed_room,CH,building-2267,CH01124-H CH01124-F CH01124-L,3
+light,CH01125,reconstructed_room,CH,building-2268,CH01125-H CH01125-F CH01125-L,3
+light,CH01126,reconstructed_room,CH,building-2269,CH01126-H CH01126-F CH01126-L,3
+light,CH01127,reconstructed_room,CH,building-2270,CH01127-H CH01127-F CH01127-L,3
+light,CH01128,reconstructed_room,CH,building-2271,CH01128-H CH01128-F CH01128-L,3
+light,CH01129,reconstructed_room,CH,building-2272,CH01129-H CH01129-F CH01129-L,3
+light,CH01130,reconstructed_room,CH,building-2273,CH01130-H CH01130-F CH01130-L,3
+light,CH01131,reconstructed_room,CH,building-2277,CH01131-H CH01131-F CH01131-L,3
+light,CH01133,reconstructed_room,CH,building-2280,CH01133-H CH01133-L,2
+light,CH01134,reconstructed_room,CH,building-2285,CH01134-H CH01134-F CH01134-L,3
+light,CH01138,reconstructed_room,CH,building-2292,CH01138-H CH01138-F CH01138-L,3
+light,CH01142,reconstructed_room,CH,building-2293,CH01142-H CH01142-F CH01142-L,3
+light,CH01144,reconstructed_room,CH,building-2295,CH01144-H CH01144-F CH01144-L,3
+light,CH01146,reconstructed_room,CH,building-2297,CH01146-H CH01146-F CH01146-L,3
+light,CH01147,reconstructed_room,CH,building-2298,CH01147-H CH01147-F CH01147-L,3
+light,CH01150,reconstructed_room,CH,building-2300,CH01150-H CH01150-L,2
+light,CH01151,reconstructed_room,CH,building-2303,CH01151-H CH01151-F CH01151-L,3
+light,CH01157,reconstructed_room,CH,building-2313,CH01157-H CH01157-F CH01157-L,3
+light,CH01158,reconstructed_room,CH,building-2317,CH01158-H CH01158-F CH01158-L,3
+light,CH01159,reconstructed_room,CH,building-2318,CH01159-H CH01159-F CH01159-L,3
+light,CH01163,reconstructed_room,CH,building-2320,CH01163-H CH01163-F CH01163-L,3
+light,CH01168,reconstructed_room,CH,building-2322,CH01168-H CH01168-F CH01168-L,3
+light,CH01169,reconstructed_room,CH,building-2323,CH01169-H CH01169-F CH01169-L,3
+light,CH01171,reconstructed_room,CH,building-2329,CH01171-H CH01171-F CH01171-L,3
+light,CH01172,reconstructed_room,CH,building-2334,CH01172-H CH01172-F CH01172-L,3
+light,CH01174,reconstructed_room,CH,building-2339,CH01174-H CH01174-F CH01174-L,3
+light,CH01176,reconstructed_room,CH,building-2341,CH01176-H CH01176-F CH01176-L,3
+light,CH01185,reconstructed_room,CH,building-2357,CH01185-H CH01185-F CH01185-L,3
+light,CH01186,reconstructed_room,CH,building-2359,CH01186-H CH01186-F CH01186-L,3
+light,CH01189,reconstructed_room,CH,building-3156,CH01189-H CH01189-F CH01189-L,3
+light,CH01194,reconstructed_room,CH,building-3124,CH01194-H CH01194-F CH01194-L,3
+light,CH01206,reconstructed_room,CH,building-2373,CH01206-H CH01206-F CH01206-L,3
+light,CH01208,reconstructed_room,CH,building-2375,CH01208-H CH01208-F CH01208-L,3
+light,CH01209,reconstructed_room,CH,building-2378,CH01209-H CH01209-F CH01209-L,3
+light,CH01210,reconstructed_room,CH,building-2380,CH01210-H CH01210-F CH01210-L,3
+light,CH01211,reconstructed_room,CH,building-2381,CH01211-H CH01211-F CH01211-L,3
+light,CH01212,reconstructed_room,CH,building-2382,CH01212-H CH01212-F CH01212-L,3
+light,CH01213,reconstructed_room,CH,building-2383,CH01213-H CH01213-F CH01213-L,3
+light,CH01214,reconstructed_room,CH,building-2385,CH01214-H CH01214-L,2
+light,CH01215,reconstructed_room,CH,building-2386,CH01215-H CH01215-F CH01215-L,3
+light,CH01216,reconstructed_room,CH,building-2389,CH01216-H CH01216-F CH01216-L,3
+light,CH01217,reconstructed_room,CH,building-2390,CH01217-H CH01217-L,2
+light,CH01220,reconstructed_room,CH,building-2393,CH01220-H CH01220-F CH01220-L,3
+light,CH01222,reconstructed_room,CH,building-3317,CH01222-H CH01222-F CH01222-L,3
+light,CH01257,reconstructed_room,CH,building-2451,CH01257-H CH01257-F CH01257-L,3
+light,CH01258,reconstructed_room,CH,building-3137,CH01258-H CH01258-F CH01258-L,3
+light,CH01260,reconstructed_room,CH,building-2455,CH01260-H CH01260-F CH01260-L,3
+light,CH01264,reconstructed_room,CH,building-2456,CH01264-H CH01264-L,2
+light,CH01265,reconstructed_room,CH,building-3166,CH01265-H CH01265-F CH01265-L,3
+light,CH01274,reconstructed_room,CH,building-2476,CH01274-H CH01274-F CH01274-L,3
+light,CH01275,reconstructed_room,CH,building-2477,CH01275-H CH01275-F CH01275-L,3
+light,CH01276,reconstructed_room,CH,building-2480,CH01276-H CH01276-F CH01276-L,3
+light,CH01278,reconstructed_room,CH,building-2493,CH01278-H CH01278-F CH01278-L,3
+light,CH01280,reconstructed_room,CH,building-2497,CH01280-H CH01280-F CH01280-L,3
+light,CH01282,reconstructed_room,CH,building-3113,CH01282-H CH01282-F CH01282-L,3
+light,CH01287,reconstructed_room,CH,building-2506,CH01287-H CH01287-F CH01287-L,3
+light,CH01301,reconstructed_room,CH,building-2549,CH01301-H CH01301-F CH01301-L,3
+light,CH01584,reconstructed_room,CH,building-2779,CH01584-H CH01584-F CH01584-L,3
+light,CH01599,reconstructed_room,CH,building-2792,CH01599-H CH01599-F CH01599-L,3
+light,CH01601,reconstructed_room,CH,building-2794,CH01601-H CH01601-F CH01601-L,3
+light,CH01605,reconstructed_room,CH,building-2797,CH01605-H CH01605-F CH01605-L,3
+light,CH01606,reconstructed_room,CH,building-2798,CH01606-H CH01606-F,2
+light,CH01607,reconstructed_room,CH,building-2799,CH01607-H CH01607-F CH01607-L,3
+light,CH01608,reconstructed_room,CH,building-2803,CH01608-H CH01608-F CH01608-L,3
+light,CH01628,reconstructed_room,CH,building-2805,CH01628-F CH01628-L,2
+light,CH01631,reconstructed_room,CH,building-2806,CH01631-H CH01631-F CH01631-L,3
+light,CH01671,reconstructed_room,CH,building-2807,CH01671-H CH01671-F CH01671-L,3
+light,CH01673,reconstructed_room,CH,building-2829,CH01673-H CH01673-F CH01673-L,3
+light,CH01675,reconstructed_room,CH,building-2831,CH01675-H CH01675-F CH01675-L,3
+light,CH01676,reconstructed_room,CH,building-2832,CH01676-H CH01676-F CH01676-L,3
+light,CH01683,reconstructed_room,CH,building-2835,CH01683-H CH01683-F CH01683-L,3
+light,CH01685,reconstructed_room,CH,building-2837,CH01685-H CH01685-F CH01685-L,3
+light,CH01686,reconstructed_room,CH,building-2838,CH01686-H CH01686-F CH01686-L,3
+light,CH01689,reconstructed_room,CH,building-2841,CH01689-H CH01689-F CH01689-L,3
+light,CH01702,reconstructed_room,CH,building-2854,CH01702-H CH01702-F CH01702-L,3
+light,CH01750,reconstructed_room,CH,building-2858,CH01750-H CH01750-F CH01750-L,3
+light,CH01788,reconstructed_room,CH,building-2875,CH01788-H CH01788-F CH01788-L,3
+light,CH01793,reconstructed_room,CH,building-2887,CH01793-L,1
+light,CH01796,reconstructed_room,CH,building-2893,CH01796-L,1
+light,CH01851,reconstructed_room,CH,building-2898,CH01851-H CH01851-F,2
+light,CH01870,reconstructed_room,CH,building-2904,CH01870-H CH01870-F CH01870-L,3
+light,CH01871,reconstructed_room,CH,building-2907,CH01871-H,1
+light,CH01872,reconstructed_room,CH,building-2917,CH01872-F CH01872-L,2
+light,CH01907,reconstructed_room,CH,building-2912,CH01907-H CH01907-L,2
+light,CH01912,reconstructed_room,CH,building-2920,CH01912-F CH01912-L,2
+light,CH01917,reconstructed_room,CH,building-2925,CH01917-H CH01917-F CH01917-L,3
+light,CH01938,reconstructed_room,CH,building-2928,CH01938-H CH01938-F CH01938-L,3
+light,CH01939,reconstructed_room,CH,building-2933,CH01939-H CH01939-F CH01939-L,3
+light,CH01995,reconstructed_room,CH,building-3446,CH01995-H CH01995-F CH01995-L,3
+light,CH02012,reconstructed_room,CH,building-2965,CH02012-H CH02012-F CH02012-L,3
+light,CH02049,reconstructed_room,CH,building-2969,CH02049-H CH02049-F CH02049-L,3
+light,CH02050,reconstructed_room,CH,building-2971,CH02050-H CH02050-F CH02050-L,3
+light,CH02111,reconstructed_room,CH,building-2974,CH02111-H CH02111-F CH02111-L,3
+light,CH02134,reconstructed_room,CH,building-2977,CH02134-H CH02134-L,2
+light,CH02140,reconstructed_room,CH,building-2983,CH02140-H CH02140-L,2
+light,CH02143,reconstructed_room,CH,building-2986,CH02143-H CH02143-F CH02143-L,3
+light,CH02144,reconstructed_room,CH,building-2988,CH02144-H CH02144-F CH02144-L,3
+light,CH02145,reconstructed_room,CH,building-2989,CH02145-H CH02145-F CH02145-L,3
+light,CH02147,reconstructed_room,CH,building-2991,CH02147-H CH02147-F CH02147-L,3
+light,CH02148,reconstructed_room,CH,building-2994,CH02148-H CH02148-F CH02148-L,3
+light,CH02149,reconstructed_room,CH,building-2997,CH02149-H CH02149-F CH02149-L,3
+light,CH02150,reconstructed_room,CH,building-3001,CH02150-H CH02150-F CH02150-L,3
+light,CH02156,reconstructed_room,CH,building-3007,CH02156-H CH02156-F CH02156-L,3
+light,CH02157,reconstructed_room,CH,building-3008,CH02157-H CH02157-F CH02157-L,3
+light,CH02161,reconstructed_room,CH,building-3016,CH02161-H CH02161-F CH02161-L,3
+light,CH02162,reconstructed_room,CH,building-3024,CH02162-H CH02162-F CH02162-L,3
+light,CH02164,reconstructed_room,CH,building-3052,CH02164-H CH02164-F CH02164-L,3
+light,CH02167,reconstructed_room,CH,building-3059,CH02167-H CH02167-L,2
+light,CH02228,reconstructed_room,CH,building-3076,CH02228-H CH02228-L,2
+light,CH02246,reconstructed_room,CH,building-3132,CH02246-H CH02246-F CH02246-L,3
+light,CH02247,reconstructed_room,CH,building-3157,CH02247-H CH02247-F CH02247-L,3
+light,CH02248,reconstructed_room,CH,building-3183,CH02248-H CH02248-F CH02248-L,3
+light,CH02249,reconstructed_room,CH,building-3184,CH02249-H CH02249-F CH02249-L,3
+light,CH02250,reconstructed_room,CH,building-3185,CH02250-H CH02250-F CH02250-L,3
+light,CH02252,reconstructed_room,CH,building-3190,CH02252-H CH02252-F CH02252-L,3
+light,CH02253,reconstructed_room,CH,building-3191,CH02253-H CH02253-F CH02253-L,3
+light,CH02254,reconstructed_room,CH,building-3192,CH02254-H CH02254-F CH02254-L,3
+light,CH02255,reconstructed_room,CH,building-3193,CH02255-H CH02255-F CH02255-L,3
+light,CH02256,reconstructed_room,CH,building-3194,CH02256-H CH02256-F CH02256-L,3
+light,CH02257,reconstructed_room,CH,building-3195,CH02257-H CH02257-F CH02257-L,3
+light,CH02258,reconstructed_room,CH,building-3196,CH02258-H CH02258-F CH02258-L,3
+light,CH02259,reconstructed_room,CH,building-3197,CH02259-H CH02259-F CH02259-L,3
+light,CH02260,reconstructed_room,CH,building-3198,CH02260-H CH02260-F CH02260-L,3
+light,CH02261,reconstructed_room,CH,building-3256,CH02261-H CH02261-F CH02261-L,3
+light,CH02262,reconstructed_room,CH,building-3255,CH02262-H CH02262-F CH02262-L,3
+light,CH02264,reconstructed_room,CH,building-3258,CH02264-H CH02264-F CH02264-L,3
+light,CH02265,reconstructed_room,CH,building-3260,CH02265-F CH02265-L,2
+light,CH02270,reconstructed_room,CH,building-3278,CH02270-H CH02270-L,2
+light,CH02271,reconstructed_room,CH,building-3279,CH02271-H CH02271-F CH02271-L,3
+light,CH02272,reconstructed_room,CH,building-3321,CH02272-H CH02272-F CH02272-L,3
+light,CH02274,reconstructed_room,CH,building-3346,CH02274-H CH02274-L,2
+light,CH02275,reconstructed_room,CH,building-3354,CH02275-H CH02275-F CH02275-L,3
+light,CH02276,reconstructed_room,CH,building-3355,CH02276-H CH02276-F CH02276-L,3
+light,CH02279,reconstructed_room,CH,building-3357,CH02279-H CH02279-F CH02279-L,3
+light,CH02281,reconstructed_room,CH,building-3362,CH02281-H CH02281-F CH02281-L,3
+light,CH02291,reconstructed_room,CH,building-3378,CH02291-H CH02291-F CH02291-L,3
+light,CH02293,reconstructed_room,CH,building-3382,CH02293-H CH02293-F CH02293-L,3
+light,CH02295,reconstructed_room,CH,building-3386,CH02295-H CH02295-F CH02295-L,3
+light,CH02296,reconstructed_room,CH,building-3391,CH02296-H CH02296-F CH02296-L,3
+light,CH02297,reconstructed_room,CH,building-3392,CH02297-H CH02297-F CH02297-L,3
+light,CH02299,reconstructed_room,CH,building-3393,CH02299-H CH02299-F CH02299-L,3
+light,CH02300,reconstructed_room,CH,building-3395,CH02300-H CH02300-F CH02300-L,3
+light,CH02317,reconstructed_room,CH,building-3402,CH02317-H CH02317-F CH02317-L,3
+light,CH02326,reconstructed_room,CH,building-3404,CH02326-H CH02326-F CH02326-L,3
+light,CH02419,reconstructed_room,CH,building-3417,CH02419-H CH02419-L,2
+light,CH02420,reconstructed_room,CH,building-3410,CH02420-H CH02420-F CH02420-L,3
+light,CH03202,reconstructed_room,CH,building-4854,CH03202-L,1
+light,CH03209,reconstructed_room,CH,building-4870,CH03209-H CH03209-F CH03209-L,3
+light,CH03220,reconstructed_room,CH,building-4883,CH03220-F CH03220-L,2
+light,CH03323,reconstructed_room,CH,building-5043,CH03323-H CH03323-F CH03323-L,3
+light,CH03330,reconstructed_room,CH,building-5079,CH03330-H CH03330-F CH03330-L,3
+light,CH03342,reconstructed_room,CH,building-5116,CH03342-H CH03342-F CH03342-L,3
+light,CH03348,reconstructed_room,CH,building-5143,CH03348-H CH03348-F CH03348-L,3
+light,CH03354,reconstructed_room,CH,building-5160,CH03354-H CH03354-L,2
+light,CH03363,reconstructed_room,CH,building-5184,CH03363-H CH03363-F CH03363-L,3
+light,CH03370,reconstructed_room,CH,building-5198,CH03370-H CH03370-F CH03370-L,3
+light,CH03372,reconstructed_room,CH,building-5204,CH03372-H CH03372-F CH03372-L,3
+light,CH03377,reconstructed_room,CH,building-5218,CH03377-H CH03377-F CH03377-L,3
+light,CH03383,reconstructed_room,CH,building-5233,CH03383-H CH03383-L,2
+light,CH03387,reconstructed_room,CH,building-5238,CH03387-H CH03387-L,2
+light,CH03397,reconstructed_room,CH,building-5257,CH03397-H CH03397-L,2
+light,CH03401,reconstructed_room,CH,building-5275,CH03401-H CH03401-F CH03401-L,3
+light,CH03406,reconstructed_room,CH,building-5276,CH03406-H CH03406-F CH03406-L,3
+light,CH03411,reconstructed_room,CH,building-5284,CH03411-H CH03411-F CH03411-L,3
+light,CH03418,reconstructed_room,CH,building-5292,CH03418-H CH03418-F CH03418-L,3
+light,CH03425,reconstructed_room,CH,building-5299,CH03425-H CH03425-F CH03425-L,3
+light,CH03440,reconstructed_room,CH,building-5316,CH03440-F CH03440-L,2
+light,CH03475,reconstructed_room,CH,building-5354,CH03475-H CH03475-F CH03475-L,3
+light,CH03494,reconstructed_room,CH,building-5374,CH03494-H CH03494-L,2
+light,CH03496,reconstructed_room,CH,building-5377,CH03496-H CH03496-F CH03496-L,3
+light,CH03503,reconstructed_room,CH,building-5385,CH03503-H CH03503-F CH03503-L,3
+light,CH03535,reconstructed_room,CH,building-5417,CH03535-H CH03535-F CH03535-L,3
+light,CH03565,reconstructed_room,CH,building-5449,CH03565-H CH03565-F CH03565-L,3
+light,CH03598,reconstructed_room,CH,building-5490,CH03598-H CH03598-F CH03598-L,3
+light,CH03611,reconstructed_room,CH,building-5533,CH03611-H CH03611-L,2
+light,CH03614,reconstructed_room,CH,building-5541,CH03614-H CH03614-L,2
+light,CH03621,reconstructed_room,CH,building-5555,CH03621-H CH03621-L,2
+light,CH03625,reconstructed_room,CH,building-5574,CH03625-H CH03625-F CH03625-L,3
+light,CH03630,reconstructed_room,CH,building-5590,CH03630-H CH03630-F CH03630-L,3
+light,CH03634,reconstructed_room,CH,building-5596,CH03634-H CH03634-F CH03634-L,3
+light,CH03641,reconstructed_room,CH,building-5604,CH03641-H CH03641-F CH03641-L,3
+light,CH03644,reconstructed_room,CH,building-5611,CH03644-H CH03644-F CH03644-L,3
+light,CH03654,reconstructed_room,CH,building-5623,CH03654-H CH03654-L,2
+light,CH03656,reconstructed_room,CH,building-5636,CH03656-H CH03656-F CH03656-L,3
+light,CH03660,reconstructed_room,CH,building-5641,CH03660-H CH03660-F CH03660-L,3
+light,CH03664,reconstructed_room,CH,building-5647,CH03664-H CH03664-F,2
+light,CH03667,reconstructed_room,CH,building-5654,CH03667-H CH03667-L,2
+light,CH03681,reconstructed_room,CH,building-5669,CH03681-H CH03681-L,2
+light,CH03682,reconstructed_room,CH,building-5680,CH03682-F CH03682-L,2
+light,CH03692,reconstructed_room,CH,building-5690,CH03692-H CH03692-F CH03692-L,3
+light,CH03699,reconstructed_room,CH,building-5700,CH03699-H CH03699-F CH03699-L,3
+light,CH03702,reconstructed_room,CH,building-5707,CH03702-H CH03702-L,2
+light,CH03708,reconstructed_room,CH,building-5717,CH03708-H CH03708-F CH03708-L,3
+light,CH03711,reconstructed_room,CH,building-5722,CH03711-H CH03711-F CH03711-L,3
+light,CH03715,reconstructed_room,CH,building-5726,CH03715-H CH03715-F CH03715-L,3
+light,CH03736,reconstructed_room,CH,building-5760,CH03736-F,1
+light,CH03764,reconstructed_room,CH,building-5789,CH03764-H CH03764-F CH03764-L,3
+light,CH03771,reconstructed_room,CH,building-5799,CH03771-H CH03771-L,2
+light,CH03779,reconstructed_room,CH,building-5809,CH03779-H CH03779-F CH03779-L,3
+light,CH03796,reconstructed_room,CH,building-5826,CH03796-H CH03796-F CH03796-L,3
+light,CH03838,reconstructed_room,CH,building-5901,CH03838-H CH03838-F,2
+light,CH03845,reconstructed_room,CH,building-5920,CH03845-H CH03845-F CH03845-L,3
+light,CH03850,reconstructed_room,CH,building-5948,CH03850-H CH03850-L,2
+light,CH03855,reconstructed_room,CH,building-5981,CH03855-H CH03855-L,2
+light,CH03863,reconstructed_room,CH,building-6018,CH03863-H CH03863-L,2
+light,CH03867,reconstructed_room,CH,building-6036,CH03867-H CH03867-F CH03867-L,3
+light,CH03872,reconstructed_room,CH,building-6044,CH03872-H CH03872-F CH03872-L,3
+light,CH03879,reconstructed_room,CH,building-6054,CH03879-F CH03879-L,2
+light,CH03882,reconstructed_room,CH,building-6063,CH03882-F,1
+light,CH03892,reconstructed_room,CH,building-6085,CH03892-H CH03892-F CH03892-L,3
+light,CH03907,reconstructed_room,CH,building-6116,CH03907-H CH03907-F CH03907-L,3
+light,CH03916,reconstructed_room,CH,building-6128,CH03916-F,1
+light,CH03944,reconstructed_room,CH,building-6159,CH03944-F,1
+light,CH03958,reconstructed_room,CH,building-6208,CH03958-H CH03958-F CH03958-L,3
+light,CH03976,reconstructed_room,CH,building-6245,CH03976-H CH03976-F CH03976-L,3
+light,CH03984,reconstructed_room,CH,building-6262,CH03984-H CH03984-L,2
+light,CH03988,reconstructed_room,CH,building-6275,CH03988-H CH03988-F CH03988-L,3
+light,CH04011,reconstructed_room,CH,building-6315,CH04011-H CH04011-L,2
+light,CH04016,reconstructed_room,CH,building-6327,CH04016-H CH04016-F CH04016-L,3
+light,CH04019,reconstructed_room,CH,building-6334,CH04019-H CH04019-F CH04019-L,3
+light,CH04032,reconstructed_room,CH,building-6352,CH04032-H CH04032-F CH04032-L,3
+light,CH04038,reconstructed_room,CH,building-6362,CH04038-H CH04038-F CH04038-L,3
+light,CH04042,reconstructed_room,CH,building-6382,CH04042-H CH04042-F CH04042-L,3
+light,CH04065,reconstructed_room,CH,building-6465,CH04065-H CH04065-F CH04065-L,3
+light,CH04068,reconstructed_room,CH,building-6486,CH04068-H CH04068-F CH04068-L,3
+light,CH04089,reconstructed_room,CH,building-6556,CH04089-H CH04089-F CH04089-L,3
+light,CH04096,reconstructed_room,CH,building-6571,CH04096-H CH04096-L,2
+light,CH04106,reconstructed_room,CH,building-6602,CH04106-H CH04106-F CH04106-L,3
+light,CH04114,reconstructed_room,CH,building-6635,CH04114-H CH04114-F CH04114-L,3
+light,CH04119,reconstructed_room,CH,building-6646,CH04119-H CH04119-F CH04119-L,3
+light,CH04125,reconstructed_room,CH,building-6669,CH04125-H CH04125-F CH04125-L,3
+light,CH04130,reconstructed_room,CH,building-6675,CH04130-H CH04130-F CH04130-L,3
+light,CH04147,reconstructed_room,CH,building-6757,CH04147-H CH04147-F CH04147-L,3
+light,CH04161,reconstructed_room,CH,building-6848,CH04161-H CH04161-F CH04161-L,3
+light,CH04193,reconstructed_room,CH,building-6986,CH04193-H CH04193-F CH04193-L,3
+light,CH04209,reconstructed_room,CH,building-7124,CH04209-H CH04209-F CH04209-L,3
+light,CH04215,reconstructed_room,CH,building-7174,CH04215-H CH04215-F,2
+light,CH04216,reconstructed_room,CH,building-7200,CH04216-H CH04216-F CH04216-L,3
+light,CH04222,reconstructed_room,CH,building-7250,CH04222-H CH04222-L,2
+light,CH04230,reconstructed_room,CH,building-7317,CH04230-H CH04230-F CH04230-L,3
+light,CH04233,reconstructed_room,CH,building-7333,CH04233-H CH04233-L,2
+light,CH04248,reconstructed_room,CH,building-7454,CH04248-H CH04248-F CH04248-L,3
+light,CH04249,reconstructed_room,CH,building-7483,CH04249-H CH04249-F CH04249-L,3
+light,CH04250,reconstructed_room,CH,building-7489,CH04250-H CH04250-F CH04250-L,3
+light,CH10089,reconstructed_room,CH,building-14683,CH10089-H CH10089-F CH10089-L,3
+light,CH10187,reconstructed_room,CH,building-14796,CH10187-H CH10187-F CH10187-L,3
+light,CH10257,reconstructed_room,CH,building-14870,CH10257-H CH10257-F CH10257-L,3
+light,CH10346,reconstructed_room,CH,building-14965,CH10346-H CH10346-F CH10346-L,3
+light,CH10377,reconstructed_room,CH,building-15008,CH10377-H CH10377-L,2
+light,CH10386,reconstructed_room,CH,building-15018,CH10386-F,1
+light,CH10462,reconstructed_room,CH,building-15110,CH10462-F CH10462-L,2
+light,CH10535,reconstructed_room,CH,building-15215,CH10535-H CH10535-F CH10535-L,3
+light,CH10652,reconstructed_room,CH,building-15364,CH10652-H CH10652-F CH10652-L,3
+light,CH10708,reconstructed_room,CH,building-15449,CH10708-H CH10708-F CH10708-L,3
+light,CH10892,reconstructed_room,CH,building-15745,CH10892-H CH10892-L,2
+light,CH10917,reconstructed_room,CH,building-15792,CH10917-H CH10917-F CH10917-L,3
+light,CH10943,reconstructed_room,CH,building-15837,CH10943-L,1
+light,CH10981,reconstructed_room,CH,building-15949,CH10981-H CH10981-F CH10981-L,3
+light,CH11053,reconstructed_room,CH,building-16088,CH11053-H CH11053-F CH11053-L,3
+light,CH11068,reconstructed_room,CH,building-16130,CH11068-H CH11068-L,2
+light,CH11111,reconstructed_room,CH,building-16292,CH11111-H CH11111-F CH11111-L,3
+light,CH11119,reconstructed_room,CH,building-16312,CH11119-H CH11119-L,2
+light,CH11126,reconstructed_room,CH,building-16350,CH11126-H CH11126-F CH11126-L,3
+light,CH11137,reconstructed_room,CH,building-16397,CH11137-H CH11137-F CH11137-L,3
+light,CH11149,reconstructed_room,CH,building-16420,CH11149-H CH11149-F CH11149-L,3
+light,CH11163,reconstructed_room,CH,building-16528,CH11163-F CH11163-L,2
+light,CH11176,reconstructed_room,CH,building-16595,CH11176-H CH11176-F CH11176-L,3
+light,CH11203,reconstructed_room,CH,building-16689,CH11203-H CH11203-F CH11203-L,3
+light,CH11237,reconstructed_room,CH,building-16888,CH11237-H CH11237-F CH11237-L,3
+light,CH11249,reconstructed_room,CH,building-16924,CH11249-H CH11249-F CH11249-L,3
+light,CH11254,reconstructed_room,CH,building-16989,CH11254-H CH11254-F CH11254-L,3
+light,CH11262,reconstructed_room,CH,building-17021,CH11262-H CH11262-F CH11262-L,3
+light,CH11265,reconstructed_room,CH,building-17055,CH11265-H CH11265-F CH11265-L,3
+light,CH11271,reconstructed_room,CH,building-17105,CH11271-H CH11271-L,2
+light,CH11277,reconstructed_room,CH,building-17185,CH11277-H CH11277-F CH11277-L,3
+light,CH11279,reconstructed_room,CH,building-17186,CH11279-H CH11279-F CH11279-L,3
+light,CH11364,reconstructed_room,CH,building-17522,CH11364-F CH11364-L,2
+light,CH11406,reconstructed_room,CH,building-17729,CH11406-H CH11406-F CH11406-L,3
+light,CH11419,reconstructed_room,CH,building-17734,CH11419-H CH11419-L,2
+light,CH11420,reconstructed_room,CH,building-17738,CH11420-H CH11420-F CH11420-L,3
+light,CH11485,reconstructed_room,CH,building-17989,CH11485-H CH11485-F CH11485-L,3
+light,CH11488,reconstructed_room,CH,building-18005,CH11488-H CH11488-F CH11488-L,3
+light,CH11653,reconstructed_room,CH,building-18201,CH11653-H CH11653-L,2
+light,CH11663,reconstructed_room,CH,building-18211,CH11663-L,1
+light,CH11667,reconstructed_room,CH,building-18215,CH11667-H CH11667-F CH11667-L,3
+light,CH11671,reconstructed_room,CH,building-18219,CH11671-H CH11671-L,2
+light,CH11674,reconstructed_room,CH,building-18222,CH11674-H CH11674-F CH11674-L,3
+light,CH11677,reconstructed_room,CH,building-18225,CH11677-H CH11677-F CH11677-L,3
+light,CH11680,reconstructed_room,CH,building-18228,CH11680-H CH11680-F CH11680-L,3
+light,CH11690,reconstructed_room,CH,building-18238,CH11690-H CH11690-F CH11690-L,3
+light,CH11696,reconstructed_room,CH,building-18244,CH11696-H CH11696-F,2
+light,CH11699,reconstructed_room,CH,building-18251,CH11699-H CH11699-F CH11699-L,3
+light,CH11701,reconstructed_room,CH,building-18255,CH11701-F CH11701-L,2
+light,CH11702,reconstructed_room,CH,building-18256,CH11702-H CH11702-F CH11702-L,3
+light,CH11704,reconstructed_room,CH,building-18259,CH11704-H CH11704-F CH11704-L,3
+light,CH11711,reconstructed_room,CH,building-18268,CH11711-H CH11711-F CH11711-L,3
+light,CH11712,reconstructed_room,CH,building-18269,CH11712-H CH11712-F CH11712-L,3
+light,CH11714,reconstructed_room,CH,building-18272,CH11714-H CH11714-L,2
+light,CH11719,reconstructed_room,CH,building-18277,CH11719-H CH11719-F CH11719-L,3
+light,CH11720,reconstructed_room,CH,building-18282,CH11720-H CH11720-F,2
+light,CH11723,reconstructed_room,CH,building-18292,CH11723-H CH11723-L,2
+light,CH11726,reconstructed_room,CH,building-18299,CH11726-H CH11726-L,2
+light,CH11730,reconstructed_room,CH,building-18303,CH11730-H CH11730-F CH11730-L,3
+light,CH11731,reconstructed_room,CH,building-18318,CH11731-H CH11731-F CH11731-L,3
+light,CH11732,reconstructed_room,CH,building-18312,CH11732-H CH11732-F CH11732-L,3
+light,CH11733,reconstructed_room,CH,building-18301,CH11733-H CH11733-F CH11733-L,3
+light,CH11736,reconstructed_room,CH,building-18321,CH11736-H CH11736-F CH11736-L,3
+light,CH11737,reconstructed_room,CH,building-18322,CH11737-H CH11737-F CH11737-L,3
+light,CH11739,reconstructed_room,CH,building-18326,CH11739-H CH11739-F CH11739-L,3
+light,CH11743,reconstructed_room,CH,building-18329,CH11743-H CH11743-L,2
+light,CH11744,reconstructed_room,CH,building-18330,CH11744-H CH11744-F CH11744-L,3
+light,CH11745,reconstructed_room,CH,building-18335,CH11745-H CH11745-F CH11745-L,3
+light,CH11748,reconstructed_room,CH,building-18338,CH11748-H CH11748-L,2
+light,CH11750,reconstructed_room,CH,building-18340,CH11750-H CH11750-F CH11750-L,3
+light,CH11781,reconstructed_room,CH,building-18517,CH11781-H CH11781-F CH11781-L,3
+light,CH11785,reconstructed_room,CH,building-18363,CH11785-H CH11785-L,2
+light,CH11786,reconstructed_room,CH,building-18362,CH11786-H CH11786-F CH11786-L,3
+light,CH11788,reconstructed_room,CH,building-18359,CH11788-H CH11788-L,2
+light,CH11789,reconstructed_room,CH,building-18366,CH11789-H CH11789-F CH11789-L,3
+light,CH11790,reconstructed_room,CH,building-18367,CH11790-H CH11790-F CH11790-L,3
+light,CH11861,reconstructed_room,CH,building-18510,CH11861-H CH11861-F,2
+light,CH11862,reconstructed_room,CH,building-18513,CH11862-H CH11862-F CH11862-L,3
+light,CH11865,reconstructed_room,CH,building-18518,CH11865-L,1
+light,CH11869,reconstructed_room,CH,building-18531,CH11869-H CH11869-F CH11869-L,3
+light,CH11877,reconstructed_room,CH,building-18544,CH11877-H CH11877-F CH11877-L,3
+light,CH11879,reconstructed_room,CH,building-18547,CH11879-H CH11879-L,2
+light,CH11880,reconstructed_room,CH,building-18548,CH11880-H CH11880-F CH11880-L,3
+light,CH11884,reconstructed_room,CH,building-18553,CH11884-H CH11884-F CH11884-L,3
+light,CH11887,reconstructed_room,CH,building-18554,CH11887-H CH11887-F CH11887-L,3
+light,CH11888,reconstructed_room,CH,building-18555,CH11888-F CH11888-L,2
+light,CH11891,reconstructed_room,CH,building-18565,CH11891-H CH11891-F CH11891-L,3
+light,CH11893,reconstructed_room,CH,building-18568,CH11893-H CH11893-F CH11893-L,3
+light,CH11894,reconstructed_room,CH,building-18573,CH11894-H CH11894-F CH11894-L,3
+light,CH11895,reconstructed_room,CH,building-18583,CH11895-H CH11895-F CH11895-L,3
+light,CH11907,reconstructed_room,CH,building-18611,CH11907-H CH11907-F CH11907-L,3
+light,CH11908,reconstructed_room,CH,building-18613,CH11908-H CH11908-F CH11908-L,3
+light,CH11923,reconstructed_room,CH,building-18655,CH11923-H CH11923-F CH11923-L,3

@@ -1,0 +1,234 @@
+{
+  "domain": "water",
+  "created": "2026-12-17T01:09:01.085301+00:00",
+  "stats": {
+    "abbotsford": {
+      "features": 214,
+      "usable": 111,
+      "path": 11
+    },
+    "barrie": {
+      "features": 295,
+      "usable": 177,
+      "path": 11
+    },
+    "burnaby": {
+      "features": 215,
+      "usable": 155,
+      "path": 10
+    },
+    "calgary": {
+      "features": 38,
+      "usable": 25,
+      "path": 4,
+      "excluded": "fewer than 5 contiguous gravity conduits"
+    },
+    "chilliwack": {
+      "features": 973,
+      "usable": 288,
+      "path": 8
+    },
+    "coquitlam": {
+      "features": 137,
+      "usable": 106,
+      "path": 8
+    },
+    "delta": {
+      "features": 674,
+      "usable": 215,
+      "path": 10
+    },
+    "esquimalt": {
+      "features": 347,
+      "excluded": "missing paired invert fields"
+    },
+    "kamloops": {
+      "features": 1064,
+      "usable": 470,
+      "path": 9
+    },
+    "kelowna": {
+      "features": 46,
+      "usable": 39,
+      "path": 1,
+      "excluded": "fewer than 5 contiguous gravity conduits"
+    },
+    "kingston": {
+      "features": 187,
+      "usable": 71,
+      "path": 9
+    },
+    "kitchener": {
+      "features": 55,
+      "usable": 35,
+      "path": 6
+    },
+    "langley": {
+      "features": 479,
+      "usable": 253,
+      "path": 5
+    },
+    "london": {
+      "features": 44,
+      "usable": 32,
+      "path": 5
+    },
+    "moncton": {
+      "features": 330,
+      "usable": 163,
+      "path": 13
+    },
+    "nanaimo": {
+      "features": 331,
+      "usable": 149,
+      "path": 9
+    },
+    "newwestminster": {
+      "features": 163,
+      "usable": 80,
+      "path": 6
+    },
+    "northvandistrict": {
+      "features": 2289,
+      "usable": 726,
+      "path": 16
+    },
+    "ottawa": {
+      "features": 400,
+      "usable": 298,
+      "path": 13
+    },
+    "penticton": {
+      "features": 187,
+      "usable": 141,
+      "path": 12
+    },
+    "peterborough": {
+      "features": 815,
+      "usable": 336,
+      "path": 9
+    },
+    "portcoquitlam": {
+      "features": 615,
+      "usable": 307,
+      "path": 10
+    },
+    "regina": {
+      "features": 178,
+      "usable": 121,
+      "path": 8
+    },
+    "reykjavik": {
+      "features": 2,
+      "excluded": "missing paired invert fields"
+    },
+    "sarnia": {
+      "features": 429,
+      "usable": 292,
+      "path": 9
+    },
+    "saskatoon": {
+      "features": 162,
+      "usable": 129,
+      "path": 7
+    },
+    "strathcona": {
+      "features": 325,
+      "usable": 135,
+      "path": 10
+    },
+    "sudbury": {
+      "features": 1584,
+      "usable": 539,
+      "path": 15
+    },
+    "surrey": {
+      "features": 35,
+      "usable": 22,
+      "path": 3,
+      "excluded": "fewer than 5 contiguous gravity conduits"
+    },
+    "toronto": {
+      "features": 307,
+      "usable": 194,
+      "path": 10
+    },
+    "vancouver": {
+      "features": 137,
+      "excluded": "missing paired invert fields"
+    },
+    "victoria": {
+      "features": 50,
+      "usable": 38,
+      "path": 3,
+      "excluded": "fewer than 5 contiguous gravity conduits"
+    },
+    "waterloo": {
+      "features": 194,
+      "usable": 120,
+      "path": 6
+    },
+    "whitby": {
+      "features": 731,
+      "usable": 154,
+      "path": 8
+    },
+    "whiterock": {
+      "features": 616,
+      "usable": 173,
+      "path": 7
+    },
+    "windsor": {
+      "features": 1514,
+      "usable": 397,
+      "path": 8
+    }
+  },
+  "input_sites": 30,
+  "accepted_sites": 30,
+  "tasks": 87,
+  "replays": 174,
+  "task_types": {
+    "V": 29,
+    "R": 28,
+    "P": 30
+  },
+  "unmatched": [],
+  "errors": {},
+  "rejected": {
+    "UNVERIFIED continuity, convergence or warning": 2
+  },
+  "elapsed_s": 182.3,
+  "signature": {
+    "versions": {
+      "swmm-toolkit": "0.15.5",
+      "shapely": "2.1.2"
+    },
+    "code": {
+      "runner.py": "9af6e1bd40d832a1bccad6fba29178fb09a23454dc49f2015d7f173b481f4618",
+      "sources.py": "e4bb8cfef87d7a458953946bcc87f7bce38bc729e8d1c6396639062d63c4867b",
+      "drainage.py": "56048e4b5cfed191adfa28588c6940acdc2e86b2003dbfb5590d89115c38c2c4",
+      "pipes.py": "ffbac59bb6a77567faa3a58b8b67f7212e36959e1aa4a3b599557add8f074c0f",
+      "../water.py": "bcb7427224fbe8baea1d409a164938763dd9b80a41945ae05490d1f890fd9ce4"
+    },
+    "inputs": {
+      "Tuindorp.inp": {
+        "url": "https://data.4tu.nl/file/7408b922-3916-4cf2-9fad-afcbabb08bb4/3b660f94-fa95-4e90-889a-0943acf7d6ec",
+        "sha256": "18e105e3ce84adfdde8bbeba8057eb031b6a93de8b52072c8a27d2946a6cf39b"
+      },
+      "canada.zip": {
+        "url": "https://codeload.github.com/Zhonghao1995/SWMMCanada/zip/70658dada223cab139dbfe33f8ef9c4285a38057",
+        "sha256": "d0bdd585de9b6c600dc9ed53c7cdb4740029212b686986f54d1ce4f19a8107a9"
+      }
+    }
+  },
+  "assets": {
+    "Tuindorp.inp": "18e105e3ce84adfdde8bbeba8057eb031b6a93de8b52072c8a27d2946a6cf39b"
+  },
+  "catalog_sha256": "96f0958f98ebeb3110ce23bc17d3e5272d47d8324af99f7095cd6852c98c6e28",
+  "evidence": {
+    "evidence.zip": "7f820a859558d38d1be56ee80eca6c819a1ac35036040aba6ef8399e3ad102a6",
+    "qualifications.jsonl": "bc7554bab231d4c5bd9677a0ee90aa2f0af05b0b5137c4435160ccf06d3743f1",
+    "controls.jsonl": "d9ecc12590347734c63b1f5aa143c8b77210cc09c0f7cba53772245f8f861ec5"
+  }
+}
